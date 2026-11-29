@@ -5,23 +5,23 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: stable
 Codename: stable
-Date: Sun, 29 Nov 2026 21:25:33 UTC
+Date: Sun, 29 Nov 2026 21:34:12 UTC
 Architectures: amd64
 Components: main
 Description: Fihri OS update repository (stable)
 MD5Sum:
- f28e5c3fa7062d68f754672e1ea1694a 511679 main/binary-amd64/Packages
- 5c68ad4387dcb4de805fe25e4930a772 66630 main/binary-amd64/Packages.gz
+ 0587526c18253ab48d6e731cec00386d 511679 main/binary-amd64/Packages
+ 7aadf05a9c424d3954929e6f17a23071 66630 main/binary-amd64/Packages.gz
 SHA1:
- 2ca10a4e44487eb9954877c14de17ee92544e9d9 511679 main/binary-amd64/Packages
- 4081a3edc3460853d40d3731a0606311f7cd84ed 66630 main/binary-amd64/Packages.gz
+ 66ab000a6f3efa987f11573ba15b91748ee05851 511679 main/binary-amd64/Packages
+ bd0788aa143d8cbeb9f7f1d885a2830ee35bd55e 66630 main/binary-amd64/Packages.gz
 SHA256:
- a046ab9edeb456ce47e3b98d5f0c9f4107500686d5fa70ebebbb80c19e1f81ea 511679 main/binary-amd64/Packages
- 42dc25daf18040d46f393a84f38d1750615766bb6291accfd715382057b81e03 66630 main/binary-amd64/Packages.gz
+ 379acfbc22e1ac738dbc788214d465eb81ded53555ddca6a9e4bbbb876617cae 511679 main/binary-amd64/Packages
+ 7f54f7a7d16b49c3ed146b300ed0511f05aa80138fe6191b1fe9d1054d92f521 66630 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCawyYTRYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwWlYA/3jmf51CepKtHFZLB4uQInpNQXKS
-PNRO40Zl6AMz8cc9AP4rX41E45ngPgzxgPvHX/prvG3vAM2GF8AcI22D9HLsDA==
-=jS3Y
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCawyaVBYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwbskBAKkugBO/sqoTr6dUfVm2tLCf+YCl
+6ekSqVRH92O2pXriAP9D51KtL+08dJcB8Re5r/zqMzzEF7+jYVe9XjvfVMgIDA==
+=ykWa
 -----END PGP SIGNATURE-----

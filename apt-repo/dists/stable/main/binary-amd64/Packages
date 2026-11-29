@@ -3562,10 +3562,10 @@ Recommends: dcc-network-plugin (>= 2.0.34-1+canlinux1), libdde-network-core (>= 
 Replaces: fihri-update-bootstrap (<< 1.1.0), fihri-macbook-support (<< 1.2.4)
 Provides: fihri-update-bootstrap
 Filename: pool/main/fihri-service-pack-1_1.5.16_all.deb
-Size: 1060892
-MD5sum: 480c0d9f8a5666ac38b866e66474e300
-SHA1: d4db42e96405a8b4ff4b2afe444980e556e322f2
-SHA256: 89e99199b54fc45dcdb5a9639f61ab6b209d3990bd9339d7aca44d49f488879a
+Size: 1061182
+MD5sum: f64e37d98329db75a5f46690ef85b8c6
+SHA1: 5b296e10e684acacc194fbe6e85a7aadaf9a702e
+SHA256: d2c7828821039430ad0574ed6d9743385864367492670399565793284312ac40
 Section: admin
 Priority: optional
 Description: Fihri OS 1.0 Service Pack 1 — update feed, P1 parity, network, dock, launcher and visual fixes
