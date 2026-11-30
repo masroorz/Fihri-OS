@@ -1,0 +1,56 @@
+Package: fihri-macbook-support
+Version: 1.2.4
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: canlinux-laptop-hotkeys (>= 1.0.1)
+Recommends: msr-tools, bcmwl-kernel-source | broadcom-sta-dkms
+Replaces: fihri-service-pack-1 (<< 1.4.0)
+Filename: hw-pool/apple-macbook/fihri-macbook-support_1.2.4_all.deb
+Size: 20296
+MD5sum: 91a7bd1c257d7bb970ff4ff3c9368da8
+SHA1: 891005e30dbc39286dff18d40e1899ba8ade24f3
+SHA256: 4b85e190f008812cc08c5e1741ab3f8de953f8802cbb0482e1806e785f1e9bab
+Section: admin
+Priority: optional
+Description: Fihri OS MacBook Hardware Support Pack — CPU, backlight, Fn keys, GPU, audio, WiFi & HiDPI RDP fixes
+ Hardware-detected support package for Apple MacBook / MacBookPro systems running Fihri OS 1.0:
+   1. BD PROCHOT CPU throttle fix (canlinux-bdprochot-fix.service clearing MSR 0x1fc
+      bit 0 at boot so faulty battery sensors do not pin the CPU at 1.2 GHz).
+   2. Display & keyboard backlight permissions are provided by the generic
+      canlinux-laptop-hotkeys package (90-canlinux-backlight.rules for every
+      /sys/class/backlight device and every *kbd_backlight* LED, mode 0660
+      root:video).  Since 1.2.0 this package no longer ships its own udev rule.
+   3. Keyboard backlight: /usr/local/bin/fihri-kbd-backlight is kept as the
+      DMI-gated compatibility entry point and delegates to the generic
+      /usr/local/bin/canlinux-kbd-backlight helper (XF86KbdBrightnessDown/Up
+      and XF86KbdLightOnOff are bound generically, working around the unwired
+      KbdLightController in dde-session-daemon 6.0.43).  Since 1.2.1 the
+      generic package is required at >= 1.0.1: only that version actually
+      ships the custom.ini fragment, so only that version really binds the
+      three keyboard-backlight keysyms (finding D1 of the SP1 1.4.0 reprobe).
+   4. F3 (Mission Control / XF86LaunchA -> multitasking/expose-all-windows) and
+      F4 (Launchpad / XF86LaunchB -> DDE Launcher) bindings in kglobalshortcutsrc
+      & DDE keybinding — Apple-scoped only, never installed globally.
+   5. Apple keyboard Fn mode (/etc/modprobe.d/fihri-macbook-hid-apple.conf with
+      fnmode=1, macOS-like per the 2026-11-17 operator decision: the F-row
+      directly gives the special brightness / keyboard-backlight / Mission
+      Control / Launchpad / media functions, Fn+F-row gives plain F1..F12).
+   6. Dual-GPU stability on Intel+NVIDIA MacBooks (/etc/X11/xorg.conf.d/20-intel-primary.conf
+      when Intel i915 is at PCI:0:2:0 alongside NVIDIA, plus kwinrc blurEnabled=false
+      and scissorEnabled=true to prevent nouveau GL crashes while keeping rounded
+      corners, plus since 1.2.2 /etc/modprobe.d/fihri-macbook-nouveau-guard.conf
+      with "options nouveau modeset=0" so a nouveau CTXSW_TIMEOUT can never crash
+      Xorg again).
+   7. PipeWire audio readiness (human users in audio/video groups, lightdm greeter
+      audio masked, pulseaudio masked in favor of PipeWire).
+   8. Broadcom BCM4331/BCM43xx STA (wl) module activation when present.
+   9. (since 1.2.3 the HiDPI-aware /usr/local/bin/freerdp-shadow-start.sh ships in
+      fihri-service-pack-1 on EVERY machine — this package no longer ships it,
+      avoiding the dpkg file conflict) and apport crash-storm guard.
+ Since 1.2.0 this package does NOT ship, install, replace or restart
+ canlinux-session-owner any more: the RDP session-owner arbiter and its
+ privacy lock (xinput keyboard detaching, chmod 000 on the backlight
+ attributes) are left exactly as the base system provides them.
+ Includes /usr/local/bin/fihri-hw-detect for Updates UI hardware gating and defensive
+ postinst detection: on non-MacBook hardware, MacBook-specific tweaks safely no-op.
+
