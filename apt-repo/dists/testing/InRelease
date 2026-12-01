@@ -5,23 +5,23 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: testing
 Codename: testing
-Date: Tue, 01 Dec 2026 16:34:01 UTC
+Date: Tue, 01 Dec 2026 16:47:01 UTC
 Architectures: amd64
 Components: main
 Description: Fihri OS update repository (testing)
 MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
- 312f0f415d7ab034272fcfb83fd0db88 29 main/binary-amd64/Packages.gz
+ 16826b3bff2cdd4c9c776c5d6ef0f864 29 main/binary-amd64/Packages.gz
 SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
- 2e9b4ce9efbb25f8bb6259250bc0a3cd3c1095f7 29 main/binary-amd64/Packages.gz
+ 1fa89579543fe5147727a249433c006a8d399219 29 main/binary-amd64/Packages.gz
 SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
- fc5e5738b85557a92338fea46d9d41d270f18b350ac7401c4fbde38a788ceb28 29 main/binary-amd64/Packages.gz
+ 1c17898f3019f39dc957a726fb65e59f75a2ff870878eb720454de0d3fd1027e 29 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaw72+RYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUw1kgBAJBeemv3Rfzpgy8PlVbnECoGZQpm
-7nWCpS4yXHjWStT3AP9X/M4/qJjeQRI+Wir3ER9bevykxa2q7BVI109M48kICw==
-=T0po
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaw76BRYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwZf8A/2uNtEupS/THNDFP3L41P+69HtZy
+6MdQ0fcB1HDmn6QAAQCsliOVD85VryEquaGO9Um77GCga+amNfuM5S90W8aoAg==
+=sAVt
 -----END PGP SIGNATURE-----
