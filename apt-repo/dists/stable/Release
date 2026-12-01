@@ -1,14 +1,8 @@
-Origin: Fihri OS
-Label: Fihri OS Updates
-Suite: stable
-Codename: stable
-Date: Tue, 01 Dec 2026 20:02:01 UTC
-Architectures: amd64
 Components: main hw-apple-macbook hw-lenovo-thinkpad hw-lenovo-other hw-dell-laptop hw-hp-laptop hw-asus-laptop hw-generic-laptop hw-desktop 
 Description: Fihri OS update repository (stable + per-hardware suites)
 MD5Sum:
  6763a0e659e07e5d02027c80e5e1257b 3698 hw-apple-macbook/binary-amd64/Packages
- 0e56aeb5eca0ccf4f3e26edc7d02b006 1990 hw-apple-macbook/binary-amd64/Packages.gz
+ 8583a031668fb77a4207af6c1c8d1c86 1990 hw-apple-macbook/binary-amd64/Packages.gz
  240ca8fb4acdef3dc4f79e2de219baec 86 hw-asus-laptop/binary-amd64/Packages
  41457967505cf30172d70158fff37adb 107 hw-asus-laptop/binary-amd64/Packages.gz
  8b7f372b9262a9b07a6806bfbf8a861b 86 hw-dell-laptop/binary-amd64/Packages
@@ -27,7 +21,7 @@ MD5Sum:
  6eb38b68eafca6477a906a85912917bd 205181 main/binary-amd64/Packages.gz
 SHA1:
  8bccff8d2cc4b5015a2ca51df7c573049f44a232 3698 hw-apple-macbook/binary-amd64/Packages
- 0b073e13ed7996ad0ba91f07617b051493b7379b 1990 hw-apple-macbook/binary-amd64/Packages.gz
+ 377467463ab5027e43f42a7aea08f2fed218c33d 1990 hw-apple-macbook/binary-amd64/Packages.gz
  7db3dd792e88f3cd6d0354e69ea55a15de66be90 86 hw-asus-laptop/binary-amd64/Packages
  1ef0bce9ca287467a8bcb94b9b4c9e4101c04ff3 107 hw-asus-laptop/binary-amd64/Packages.gz
  3b8607868f186011e5948d4b7a37586d53642aa1 86 hw-dell-laptop/binary-amd64/Packages
@@ -46,7 +40,7 @@ SHA1:
  31c0dc83696100aa98339ee3649c3f788147386b 205181 main/binary-amd64/Packages.gz
 SHA256:
  cda6cbd7596ea6ab0479301033f135f5d8850aae982728aad869eeb05858739c 3698 hw-apple-macbook/binary-amd64/Packages
- 759447be89c188427a12dbefde8a75c79ba67937c4fbb4c62779cb4a256b571c 1990 hw-apple-macbook/binary-amd64/Packages.gz
+ fae288f0a7d9553b62f915f19f73c67254201a25f29ae41d3b0ab2cd2cc71c33 1990 hw-apple-macbook/binary-amd64/Packages.gz
  8e45595cd7fa1ea2f54b007ede2a7447e8d4c8254c1049cab5878b4a00f3d644 86 hw-asus-laptop/binary-amd64/Packages
  9e1518db877ba302c8d0aa5112220d2f1c36660bd6599e7b5f8facf0333c40f2 107 hw-asus-laptop/binary-amd64/Packages.gz
  58338518a738df12b16f7ddeed404b2386482ec35d54398d11a6af17c87433fc 86 hw-dell-laptop/binary-amd64/Packages
