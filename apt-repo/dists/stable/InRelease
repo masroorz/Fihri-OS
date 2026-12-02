@@ -1,69 +1,75 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
+Origin: Fihri OS
+Label: Fihri OS Updates
+Suite: stable
+Codename: stable
+Date: Wed, 02 Dec 2026 14:23:56 UTC
+Architectures: amd64
 Components: main hw-apple-macbook hw-lenovo-thinkpad hw-lenovo-other hw-dell-laptop hw-hp-laptop hw-asus-laptop hw-generic-laptop hw-desktop 
 Description: Fihri OS update repository (stable + per-hardware suites)
 MD5Sum:
  6763a0e659e07e5d02027c80e5e1257b 3698 hw-apple-macbook/binary-amd64/Packages
- 8583a031668fb77a4207af6c1c8d1c86 1990 hw-apple-macbook/binary-amd64/Packages.gz
+ c77a16a7469c8503503ab8536fc91ea6 1990 hw-apple-macbook/binary-amd64/Packages.gz
  240ca8fb4acdef3dc4f79e2de219baec 86 hw-asus-laptop/binary-amd64/Packages
- 41457967505cf30172d70158fff37adb 107 hw-asus-laptop/binary-amd64/Packages.gz
+ f904da56c02f70f20a2f616eebf1dcc8 107 hw-asus-laptop/binary-amd64/Packages.gz
  8b7f372b9262a9b07a6806bfbf8a861b 86 hw-dell-laptop/binary-amd64/Packages
- 8343be325bf4061407eba5d9f0306800 107 hw-dell-laptop/binary-amd64/Packages.gz
+ 5529b0197f44178cbcc785991bb0ea36 107 hw-dell-laptop/binary-amd64/Packages.gz
  16c92aa88f891e484a13e0652f8cc751 82 hw-desktop/binary-amd64/Packages
- bb3942ab76c1cea3719fdc1c3ad6512a 103 hw-desktop/binary-amd64/Packages.gz
+ 860793dffd1cd9953643c51a7d931248 103 hw-desktop/binary-amd64/Packages.gz
  2275d85d9276b358b4836f3cba945eca 89 hw-generic-laptop/binary-amd64/Packages
- 7a2248e1e17b26ec365f8ce3caeb6cf0 107 hw-generic-laptop/binary-amd64/Packages.gz
+ e08185da675b65aeb6894457d518fb19 107 hw-generic-laptop/binary-amd64/Packages.gz
  1b2774430b9ec9d567df15ac13631825 84 hw-hp-laptop/binary-amd64/Packages
- e6313d4ee37fec5a05edc61fd2d8fc2d 106 hw-hp-laptop/binary-amd64/Packages.gz
+ 4782b740be8ab3f3fcd8fce0cb3c0916 106 hw-hp-laptop/binary-amd64/Packages.gz
  4448a6eae27de601c4ba41c00b9c2e28 87 hw-lenovo-other/binary-amd64/Packages
- 6b5a447b9633028d0ec94696a2fb6b62 108 hw-lenovo-other/binary-amd64/Packages.gz
+ a4a5985690bc97a9c35fe89bd19d5a3b 108 hw-lenovo-other/binary-amd64/Packages.gz
  aebc9f2ea5d03ed0668c282da37bf0bf 887 hw-lenovo-thinkpad/binary-amd64/Packages
- 693ddab9196e3fa3d8b58b27dd9fbe01 592 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- 4acf4b603bb99e7e4dd96389caba67a7 982481 main/binary-amd64/Packages
- 6eb38b68eafca6477a906a85912917bd 205181 main/binary-amd64/Packages.gz
+ 6a7291d69890960863c0b73d4df0ee27 592 hw-lenovo-thinkpad/binary-amd64/Packages.gz
+ 8516b4dd1f9b7ebbfbc185bcd7a97c01 1034671 main/binary-amd64/Packages
+ 11039596625722552fbef6461982daf2 224786 main/binary-amd64/Packages.gz
 SHA1:
  8bccff8d2cc4b5015a2ca51df7c573049f44a232 3698 hw-apple-macbook/binary-amd64/Packages
- 377467463ab5027e43f42a7aea08f2fed218c33d 1990 hw-apple-macbook/binary-amd64/Packages.gz
+ d1067ea5118d41b950f9ac1d0aa84874322eb385 1990 hw-apple-macbook/binary-amd64/Packages.gz
  7db3dd792e88f3cd6d0354e69ea55a15de66be90 86 hw-asus-laptop/binary-amd64/Packages
- 1ef0bce9ca287467a8bcb94b9b4c9e4101c04ff3 107 hw-asus-laptop/binary-amd64/Packages.gz
+ f2dac0a2ce4b41b9d8954504a3dc246f5935b2ac 107 hw-asus-laptop/binary-amd64/Packages.gz
  3b8607868f186011e5948d4b7a37586d53642aa1 86 hw-dell-laptop/binary-amd64/Packages
- 1049f01fe59e7f980e812de6746fbed499c409d7 107 hw-dell-laptop/binary-amd64/Packages.gz
+ 0d8aa29d40def3588c644633d258c52675fe59b9 107 hw-dell-laptop/binary-amd64/Packages.gz
  a536f63645289d8f6bc5fdd8f9d0a1fb03ac59cc 82 hw-desktop/binary-amd64/Packages
- 13f64f0a46aedfd7d3655f9e74fda2bf4581ea8e 103 hw-desktop/binary-amd64/Packages.gz
+ 37872f1b0bb1042cb2aa3050bd90b6d2782f8398 103 hw-desktop/binary-amd64/Packages.gz
  5f598838c1759d83cff890104b0a758177ca0d73 89 hw-generic-laptop/binary-amd64/Packages
- 66034406b657455fd39fbd06ceb1cf4ad0a3bf94 107 hw-generic-laptop/binary-amd64/Packages.gz
+ 89ea8cf3555dfa60a8731203984475b3a0c12ad0 107 hw-generic-laptop/binary-amd64/Packages.gz
  775d5d4642603149b1b93b48b0fece3779f00954 84 hw-hp-laptop/binary-amd64/Packages
- df4fc38ac9577c9aed7a08bd64a8be231161b7e4 106 hw-hp-laptop/binary-amd64/Packages.gz
+ 8f3696609caf2144b044efa8ac8c2b82891522bb 106 hw-hp-laptop/binary-amd64/Packages.gz
  c04fd52fb69087aa5399b019d2e5a7ed1346dbc1 87 hw-lenovo-other/binary-amd64/Packages
- 9fbcb4ce48a27780ef3d9a2216f657e369e22c00 108 hw-lenovo-other/binary-amd64/Packages.gz
+ dde9f1f20bd01c1586db7780ef153fb42b04a2d9 108 hw-lenovo-other/binary-amd64/Packages.gz
  8ed9d317b36985bf9a3fd03f281c6fb5fb9b11b9 887 hw-lenovo-thinkpad/binary-amd64/Packages
- 72653caab0b4f9627425e226bed343211dd93669 592 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- 349b503dd51309259499ec7042f32d5089acabf0 982481 main/binary-amd64/Packages
- 31c0dc83696100aa98339ee3649c3f788147386b 205181 main/binary-amd64/Packages.gz
+ 8421741381f08fc29a6492ee5b768b4c4a9bdec4 592 hw-lenovo-thinkpad/binary-amd64/Packages.gz
+ d69c8a1673542f43075e3f2ca22dc15d1139e551 1034671 main/binary-amd64/Packages
+ 28880ee48ef7767ca086b6380e74e4aeeb11cb59 224786 main/binary-amd64/Packages.gz
 SHA256:
  cda6cbd7596ea6ab0479301033f135f5d8850aae982728aad869eeb05858739c 3698 hw-apple-macbook/binary-amd64/Packages
- fae288f0a7d9553b62f915f19f73c67254201a25f29ae41d3b0ab2cd2cc71c33 1990 hw-apple-macbook/binary-amd64/Packages.gz
+ bd4e7323aa4b9033ac550e0451ecee903c0eb58b2a993976ef15124270b16876 1990 hw-apple-macbook/binary-amd64/Packages.gz
  8e45595cd7fa1ea2f54b007ede2a7447e8d4c8254c1049cab5878b4a00f3d644 86 hw-asus-laptop/binary-amd64/Packages
- 9e1518db877ba302c8d0aa5112220d2f1c36660bd6599e7b5f8facf0333c40f2 107 hw-asus-laptop/binary-amd64/Packages.gz
+ 9d4216cb1bff1d45dec08081639609e5760c699d548ece05b6c20ca21f8c5be2 107 hw-asus-laptop/binary-amd64/Packages.gz
  58338518a738df12b16f7ddeed404b2386482ec35d54398d11a6af17c87433fc 86 hw-dell-laptop/binary-amd64/Packages
- 5f2a5e485967c48662cdcce96f550877f2709b06c13b7d0134595dd86653b25c 107 hw-dell-laptop/binary-amd64/Packages.gz
+ eeb25f22b563cf329bffeea264e2147c5903ed21b7dbd85031f45465a8a32935 107 hw-dell-laptop/binary-amd64/Packages.gz
  2c00f885db7691c710ce06065e7724d953d29fd73f03416c27e22418b522ae47 82 hw-desktop/binary-amd64/Packages
- 7d8ecd98808224c793af03493ea0ee868de350ec235ca2caf17d06cd02b8f283 103 hw-desktop/binary-amd64/Packages.gz
+ 8a2982900ab7cfdc9195a8d8c2174e82126617f4197726f744657e45fa4d9556 103 hw-desktop/binary-amd64/Packages.gz
  135addbf87f741db3d0ae65521fcbb8f1be104321a9de87b175a0add98d3e09c 89 hw-generic-laptop/binary-amd64/Packages
- 8ee0c8963dbeb1c049369fbf3eef134a3454ee04ad2f68dade713bb61a8eba22 107 hw-generic-laptop/binary-amd64/Packages.gz
+ 46485a21740a9fe39668fdd70d84e266dd6706745296924440e4be9bbed90c3f 107 hw-generic-laptop/binary-amd64/Packages.gz
  a7eac33e3bfe1e23022a5d7a5072bc2abc66e7335dfc9a0bba0b40d8a67aa0d4 84 hw-hp-laptop/binary-amd64/Packages
- dbda6587e73249f68dcbe6eb7b30720e160ee2e0bd272b565e50039d9201bf5e 106 hw-hp-laptop/binary-amd64/Packages.gz
+ ddb23f4c6fe39375967695e97deb86eb2f2b32b587fbf9743fb8e7b594f14111 106 hw-hp-laptop/binary-amd64/Packages.gz
  187e0f6bfda53dbe7635ce85ffcb8f1fc0045c1a2f209a5041659ac4e9c60c92 87 hw-lenovo-other/binary-amd64/Packages
- 8019cdbc9ece9ff9abfd739a025f96487f8dbd9ed31aedc9c14b8693e7f8d9ae 108 hw-lenovo-other/binary-amd64/Packages.gz
+ fce96de4361bb7fe7ce72dc7a22d5c8e0699b92518e112c387fbed945c09ce49 108 hw-lenovo-other/binary-amd64/Packages.gz
  f6f184c210e6b1e8bd178a1a3ce5dad737b426d672163925cf5c601012271fd7 887 hw-lenovo-thinkpad/binary-amd64/Packages
- 443a26e25c6613ca204eb8c3305df14f4c9f811174bc2df57432ff35fe722b3c 592 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- c65521656160be53a8729b2453d796023ec61d02285b218d98881e9040872b75 982481 main/binary-amd64/Packages
- 7749de7bfb2d76188673fc8aeb9fda99aed92b4c2ac59305452ead6876094165 205181 main/binary-amd64/Packages.gz
+ 762b145da6903246dcced1f484132ee13d2d3d4d7e786b337c28a4efc96c0d25 592 hw-lenovo-thinkpad/binary-amd64/Packages.gz
+ 33023c25cd213f2b7f2ca5a1180f4b0a4224a30fefe610a664e0e2b01009f2d1 1034671 main/binary-amd64/Packages
+ c30020b6228d8e959322a2e5092ae59591c8a94490af3515c99b609773dcabbf 224786 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaw8tEhYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwqoQA/3ARdvYQ41JnvVPE/NuYWrdmXp6d
-1rDI1O5WXYAzHO8hAQCin8qYv/Qdzr9sAGUTVjOd3+Q2X4CqqvwBo0Z3kz5QCQ==
-=WYkQ
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxAp/BYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwNC0A/05xhuJBfU2lfAFACmNtwEKivjrB
+a/gRcW8Thm9vrhyvAQCZgqdDUumaZzPJlSzaIz4Efr2XckoJTkL+8tL/KzDTCw==
+=DfMR
 -----END PGP SIGNATURE-----
