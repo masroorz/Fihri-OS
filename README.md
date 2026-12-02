@@ -4,8 +4,14 @@
 
 Fihri OS 1.0 is a free, open-source (GPLv3) desktop operating system built on Ubuntu 24.04 LTS with the Deepin Desktop Environment. It pairs a polished, modern interface with privacy-respecting defaults, an encrypted office suite, enterprise-friendly domain tools, and a remote desktop experience designed for real work — all at no cost.
 
-- 📦 **Download:** [Releases](../../releases) — pick the build for your machine:
-  - **Fihri OS 1.0 SP1** *(recommended)* — the full desktop with **Service Pack 1 pre-installed** — [v1.0-sp1](../../releases/tag/v1.0-sp1). `fihri-os-1.0-amd64-sp1.iso` ships as three 7z volumes (`fihri-os-1.0-amd64-sp1.7z.001/.002/.003`; GitHub's 2 GiB asset cap). Extract by opening `.7z.001` with [7-Zip](https://www.7-zip.org/) on Windows, or `7z x fihri-os-1.0-amd64-sp1.7z.001` on Linux. ISO: 5,620,156,416 bytes (5.23 GiB), SHA-256 `96f9ccc11de12adf67cacfebf9b4a9a42aef29b7cc1107169896846e5acae46d`; Full acceptance-tested 2026-11-19 (rev11 2026-11-24: dock tooltips fixed (true tooltip windows, matches Deepin VM reference), selftest/heal false-notification fixed, all SP1 1.5.6 content baked; rev10 2026-11-22: RDP client fix (TLX segfault demoted, distro xfreerdp preferred, auto-fallback + collapsible connection log), Update Center held-package fix (exit-100), wireless panel widened 330->390px, Update Center terminal sync; WiFi & tray fixes (`dde-tray-loader` canlinux17–19); File Manager "Folder is empty" fix (`dde-file-manager` canlinux1); MacBook hardware support 1.2.3 (WiFi, trackpad, fn-mode, nouveau guard); laptop hot-keys; printer setup with online driver search; screen recorder 6.5.18; USB-tethering support
+- 📦 **Download Fihri OS 1.0 SP1 (rev15, latest)** — the full desktop with **Service Pack 1 1.5.33 pre-installed**:
+  - [v1.0-sp1](../../releases/tag/v1.0-sp1) — `fihri-os-1.0-amd64-sp1.iso` ships as three 7z volumes (GitHub's 2 GiB asset cap). Download all three + checksums:
+    - [fihri-os-1.0-amd64-sp1.7z.001](../../releases/download/v1.0-sp1/fihri-os-1.0-amd64-sp1.7z.001)
+    - [fihri-os-1.0-amd64-sp1.7z.002](../../releases/download/v1.0-sp1/fihri-os-1.0-amd64-sp1.7z.002)
+    - [fihri-os-1.0-amd64-sp1.7z.003](../../releases/download/v1.0-sp1/fihri-os-1.0-amd64-sp1.7z.003)
+    - [SHA256SUMS](../../releases/download/v1.0-sp1/SHA256SUMS) · [SHA256SUMS.asc](../../releases/download/v1.0-sp1/SHA256SUMS.asc) · [release key](../../releases/download/v1.0-sp1/fihri-release-key.pub)
+  - Extract by opening `.7z.001` with [7-Zip](https://www.7-zip.org/) on Windows, or `7z x fihri-os-1.0-amd64-sp1.7z.001` on Linux. Verify: `sha256sum -c SHA256SUMS` (ISO: 5636800512 bytes, SHA-256 `921c184c017d10158e0ae98b3f7a1552d25db97e661646391397e6eecb687500`). Rev15: instant Set Wallpaper parity with Deepin 25 VM (116ms T14), SP1 1.5.33 baked, selftest 261/0/4.
+  - [All releases](../../releases) — pick the build for your machine (SP1 recommended; Lean for small machines).
 - 📋 **What's in 1.0:** [RELEASE-NOTES.md](RELEASE-NOTES.md) · **Lean vs full 1.0:** [RELEASE-NOTES-LEAN.md](RELEASE-NOTES-LEAN.md)
 - 📊 **Full release report** (requirements, Windows 11 comparison, measurements, clean-profile audit): [docs/FIHRI-OS-1.0-REPORT.md](docs/FIHRI-OS-1.0-REPORT.md)
 
