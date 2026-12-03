@@ -4,20 +4,22 @@
 
 Fihri OS 1.0 is a free, open-source (GPLv3) desktop operating system built on Ubuntu 24.04 LTS with the Deepin Desktop Environment. It pairs a polished, modern interface with privacy-respecting defaults, an encrypted office suite, enterprise-friendly domain tools, and a remote desktop experience designed for real work — all at no cost.
 
-- 📦 **Download Fihri OS 1.0 SP1 (rev15, latest)** — the full desktop with **Service Pack 1 1.5.33 pre-installed**:
-  - [v1.0-sp1](../../releases/tag/v1.0-sp1) — `fihri-os-1.0-amd64-sp1.iso` ships as three 7z volumes (GitHub's 2 GiB asset cap). Download all three + checksums:
-    - [fihri-os-1.0-amd64-sp1.7z.001](../../releases/download/v1.0-sp1/fihri-os-1.0-amd64-sp1.7z.001)
-    - [fihri-os-1.0-amd64-sp1.7z.002](../../releases/download/v1.0-sp1/fihri-os-1.0-amd64-sp1.7z.002)
-    - [fihri-os-1.0-amd64-sp1.7z.003](../../releases/download/v1.0-sp1/fihri-os-1.0-amd64-sp1.7z.003)
-    - [SHA256SUMS](../../releases/download/v1.0-sp1/SHA256SUMS) · [SHA256SUMS.asc](../../releases/download/v1.0-sp1/SHA256SUMS.asc) · [release key](../../releases/download/v1.0-sp1/fihri-release-key.pub)
-  - Extract by opening `.7z.001` with [7-Zip](https://www.7-zip.org/) on Windows, or `7z x fihri-os-1.0-amd64-sp1.7z.001` on Linux. Verify: `sha256sum -c SHA256SUMS` (ISO: 5636800512 bytes, SHA-256 `921c184c017d10158e0ae98b3f7a1552d25db97e661646391397e6eecb687500`). Rev15: instant Set Wallpaper parity with Deepin 25 VM (116ms T14), SP1 1.5.33 baked, selftest 261/0/4.
-  - [All releases](../../releases) — pick the build for your machine (SP1 recommended; Lean for small machines).
+- 📦 **Download — pick your edition (one click each, no Releases page needed)**
+
+  | Edition | What you get | Download (all three parts + checksums) | SHA-256 |
+  |---|---|---|---|
+  | **Full SP1 rev16** (recommended, 4 GB+ RAM) | Full desktop, **SP1 1.5.36 baked in**, hardware drivers auto-picked on first boot | [part 1](../../releases/download/v1.0-sp1/fihri-os-1.0-amd64-sp1.7z.001) · [part 2](../../releases/download/v1.0-sp1/fihri-os-1.0-amd64-sp1.7z.002) · [part 3](../../releases/download/v1.0-sp1/fihri-os-1.0-amd64-sp1.7z.003) · [SHA256SUMS](../../releases/download/v1.0-sp1/SHA256SUMS) · [signature](../../releases/download/v1.0-sp1/SHA256SUMS.asc) · [key](../../releases/download/v1.0-sp1/fihri-release-key.pub) | `201ca36f52a949542d94e4c5d4ff675171afa1dba4a2001522e779a9805194c3` |
+  | **Lean r12** (small machines, 2 GB RAM, no animations) | Same base, basic GUI only, SP1 1.5.35, `edition lean` | [part 1](../../releases/download/v1.0-lean/fihri-os-lean-1.0-amd64-r12.7z.001) · [part 2](../../releases/download/v1.0-lean/fihri-os-lean-1.0-amd64-r12.7z.002) · [part 3](../../releases/download/v1.0-lean/fihri-os-lean-1.0-amd64-r12.7z.003) · [SHA256SUMS](../../releases/download/v1.0-lean/SHA256SUMS) · [signature](../../releases/download/v1.0-lean/SHA256SUMS.asc) · [key](../../releases/download/v1.0-lean/fihri-release-key.pub) | `16a174a8732c9ce6b65834f153c5de818bd56c6655dc086b144f4bc9ffdc855d` |
+  | **MacBook NVIDIA 470** (GT 330M/650M-class) | 21 legacy driver debs, on demand via `sudo fihri-nv470-install` after installing `fihri-macbook-support 1.2.5` | [release assets](../../releases/tag/nv470-stack-20261127) (`nvidia-driver-470_470.256.02` + stack, SHA-pinned at install) | see release |
+
+  Extract by opening `.7z.001` with [7-Zip](https://www.7-zip.org/) on Windows, or `7z x <file>.7z.001` on Linux, then verify with `sha256sum -c SHA256SUMS` (ISO: 5636800512 bytes each). Already on Fihri OS 1.0? No reinstall — `sudo apt-get update && sudo apt-get install fihri-service-pack-1` (feed carries `1.5.5 → 1.5.36`; your machine picks its hardware drivers automatically). [All releases](../../releases).
+
 - 📋 **What's in 1.0:** [RELEASE-NOTES.md](RELEASE-NOTES.md) · **Lean vs full 1.0:** [RELEASE-NOTES-LEAN.md](RELEASE-NOTES-LEAN.md)
 - 📊 **Full release report** (requirements, Windows 11 comparison, measurements, clean-profile audit): [docs/FIHRI-OS-1.0-REPORT.md](docs/FIHRI-OS-1.0-REPORT.md)
 
-## Fihri OS Lean 1.0 r11 — the same desktop for small machines
+## Fihri OS Lean 1.0 r12 — the same desktop for small machines
 
-**Current Lean release: r11**, published under [v1.0-lean](../../releases/tag/v1.0-lean). The ISO ships as three 7z volumes (`fihri-os-lean-1.0-amd64-r11.7z.001/.002/.003`) — download all three plus the signed checksums and extract with 7-Zip ([download & verify instructions](RELEASE-NOTES-LEAN.md#download--verify)). Reassembled ISO SHA-256: `be8bb8966eacaffa6750006e6aca20719c4414bce33c05a1e99adb990efb612b`.
+**Current Lean release: r12**, published under [v1.0-lean](../../releases/tag/v1.0-lean). The ISO ships as three 7z volumes (`fihri-os-lean-1.0-amd64-r12.7z.001/.002/.003`) — download from the table above plus the signed checksums and extract with 7-Zip ([download & verify instructions](RELEASE-NOTES-LEAN.md#download--verify)). Reassembled ISO SHA-256: `16a174a8732c9ce6b65834f153c5de818bd56c6655dc086b144f4bc9ffdc855d`.
 
 r11 fixes dock/tray **tooltips** (no more window frames with X buttons) and a **Files app memory leak**, adds **MacBook Pro support** (BCM4331 WiFi, macOS-like trackpad scrolling, dark-mode icons), and trims the live session to ≈ 1400 MB idle RAM with ~17–18 s boots. It carries all prior fixes: **Auto (erase disk) is the default** on the single-disk path, live-session automount is suppressed, dual-boot is enabled, **USB-Ethernet is fixed**, the installer's packages backend is fixed, and the **22 GB storage floor** is retained.
 
