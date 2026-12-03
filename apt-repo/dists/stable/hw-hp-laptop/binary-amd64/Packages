@@ -1,0 +1,18 @@
+Package: fihri-hp-support
+Version: 1.0.0
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: canlinux-laptop-hotkeys (>= 1.0.1)
+Filename: hw-pool/hp-laptop/fihri-hp-support_1.0.0_all.deb
+Size: 1122
+MD5sum: edee829aca8a702032a6f130546385bb
+SHA1: 8dd38531b070b6c0dc1f4b1f20b0ce13b48fc5bc
+SHA256: c5bc46d24a552bcec4eef562ccfbf27a13be634968f00347ccfcb98678e4cb48
+Section: admin
+Priority: optional
+Description: Fihri OS hardware support pack — HP laptop (profile-gated, generic laptop hotkeys)
+ Hardware-detected support package for profile hp-laptop. Installed from the
+ Fihri OS update feed hw-hp-laptop suite; the suite is selected automatically
+ by hardware profile on first boot (fihri-hw-profile + fihri-hw-updates).
+ Safe no-op on non-matching hardware (postinst gates on the DMI profile).
+

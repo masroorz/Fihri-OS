@@ -1,0 +1,18 @@
+Package: fihri-desktop-support
+Version: 1.0.0
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: canlinux-laptop-hotkeys (>= 1.0.1)
+Filename: hw-pool/desktop/fihri-desktop-support_1.0.0_all.deb
+Size: 1102
+MD5sum: 6fc8079adc3d8feba60a9be6f7be0bf9
+SHA1: d9e327815d5d5807e7727ed1858a6d83395377cc
+SHA256: fcea11df577452306a98cc4ab39872843dc414490e695e476d9769d42248834e
+Section: admin
+Priority: optional
+Description: Fihri OS hardware support pack — desktop fallback (always safe)
+ Hardware-detected support package for profile desktop. Installed from the
+ Fihri OS update feed hw-desktop suite; the suite is selected automatically
+ by hardware profile on first boot (fihri-hw-profile + fihri-hw-updates).
+ Safe no-op on non-matching hardware (postinst gates on the DMI profile).
+

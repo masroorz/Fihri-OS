@@ -19,3 +19,26 @@ Description: Fihri OS ThinkPad / DisplayLink dock support
  Installed from the Fihri OS update feed's hw-lenovo-thinkpad suite; the
  suite is selected automatically by hardware profile on first boot.
 
+Package: fihri-thinkpad-support
+Version: 1.0.1
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: udev
+Filename: hw-pool/lenovo-thinkpad/fihri-thinkpad-support_1.0.1_all.deb
+Size: 1616
+MD5sum: 0a7630ed8445a8560f8ad4dcf153c505
+SHA1: 955b523a986560090671141229ac2ceac184a367
+SHA256: 50c3e5aeccf30775461e47a3980e6a1bbdc4e57da0738e245eb2bb8fc6ac3f16
+Section: admin
+Priority: optional
+Description: Fihri OS ThinkPad / DisplayLink dock support
+ DisplayLink docking-station quirk for Lenovo ThinkPad laptops: keeps
+ DisplayLink devices (USB vendor 17e9) out of USB runtime autosuspend so a
+ docked external display cannot drop and re-train mid-session (the periodic
+ flicker pattern seen on the T14 with the GIQ D3908 dock).
+ .
+ Installed from the Fihri OS update feed's hw-lenovo-thinkpad suite; the
+ suite is selected automatically by hardware profile on first boot.
+   1.0.1: same DisplayLink 17e9 autosuspend quirk; control-field hygiene for the
+   unified hw-suite publish (no behavioural change, keeps T14 dock fix).
+

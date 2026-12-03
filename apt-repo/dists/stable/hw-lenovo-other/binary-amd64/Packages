@@ -1,0 +1,18 @@
+Package: fihri-lenovo-support
+Version: 1.0.0
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: canlinux-laptop-hotkeys (>= 1.0.1)
+Filename: hw-pool/lenovo-other/fihri-lenovo-support_1.0.0_all.deb
+Size: 1152
+MD5sum: 4d61e4f17c34bff65cbca5765778ce25
+SHA1: 6fbece69060c37c3806f17abb9082ce5148c2515
+SHA256: 0209cc8d5de235762a2dbb74d8458df9272608e602f3d1b491c014e21a2cd2fa
+Section: admin
+Priority: optional
+Description: Fihri OS hardware support pack — Lenovo non-ThinkPad (profile-gated, generic laptop hotkeys)
+ Hardware-detected support package for profile lenovo-other. Installed from the
+ Fihri OS update feed hw-lenovo-other suite; the suite is selected automatically
+ by hardware profile on first boot (fihri-hw-profile + fihri-hw-updates).
+ Safe no-op on non-matching hardware (postinst gates on the DMI profile).
+

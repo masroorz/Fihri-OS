@@ -1,0 +1,18 @@
+Package: fihri-generic-laptop-support
+Version: 1.0.0
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: canlinux-laptop-hotkeys (>= 1.0.1)
+Filename: hw-pool/generic-laptop/fihri-generic-laptop-support_1.0.0_all.deb
+Size: 1116
+MD5sum: cadcfda70929b338f228f55880fcdbca
+SHA1: 8e3b6be591e5f2a2f2810097a857d6d0496a03d4
+SHA256: 990742605692670cf921e89b06033012b72f2b76a5a46cb306da959d6b21469c
+Section: admin
+Priority: optional
+Description: Fihri OS hardware support pack — generic laptop fallback (always safe)
+ Hardware-detected support package for profile generic-laptop. Installed from the
+ Fihri OS update feed hw-generic-laptop suite; the suite is selected automatically
+ by hardware profile on first boot (fihri-hw-profile + fihri-hw-updates).
+ Safe no-op on non-matching hardware (postinst gates on the DMI profile).
+

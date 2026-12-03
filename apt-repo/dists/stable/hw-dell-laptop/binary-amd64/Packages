@@ -1,0 +1,18 @@
+Package: fihri-dell-support
+Version: 1.0.0
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: canlinux-laptop-hotkeys (>= 1.0.1)
+Filename: hw-pool/dell-laptop/fihri-dell-support_1.0.0_all.deb
+Size: 1124
+MD5sum: f11e4fcfd32c79023924033feabb6db9
+SHA1: 476f700675736059da0a2a8f1e76368a7e993c9b
+SHA256: 488791190b6498d36544dab3cba77d2ece785b40ff7c261de346d230781ebe76
+Section: admin
+Priority: optional
+Description: Fihri OS hardware support pack — Dell laptop (profile-gated, generic laptop hotkeys)
+ Hardware-detected support package for profile dell-laptop. Installed from the
+ Fihri OS update feed hw-dell-laptop suite; the suite is selected automatically
+ by hardware profile on first boot (fihri-hw-profile + fihri-hw-updates).
+ Safe no-op on non-matching hardware (postinst gates on the DMI profile).
+

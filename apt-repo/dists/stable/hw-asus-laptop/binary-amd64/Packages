@@ -1,0 +1,18 @@
+Package: fihri-asus-support
+Version: 1.0.0
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: canlinux-laptop-hotkeys (>= 1.0.1)
+Filename: hw-pool/asus-laptop/fihri-asus-support_1.0.0_all.deb
+Size: 1128
+MD5sum: fdff7b9ec0f789c44e434f3ae50e8de7
+SHA1: 8ee1e406c259a8a0c8224467a5d2535466d8b419
+SHA256: 8ef7a1f1e02534c8f56708f7a0da1513e4c30653ca761d4f730c9b87215c7832
+Section: admin
+Priority: optional
+Description: Fihri OS hardware support pack — ASUS laptop (profile-gated, generic laptop hotkeys)
+ Hardware-detected support package for profile asus-laptop. Installed from the
+ Fihri OS update feed hw-asus-laptop suite; the suite is selected automatically
+ by hardware profile on first boot (fihri-hw-profile + fihri-hw-updates).
+ Safe no-op on non-matching hardware (postinst gates on the DMI profile).
+
