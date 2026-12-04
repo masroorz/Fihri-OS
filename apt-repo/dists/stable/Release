@@ -2,13 +2,17 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: stable
 Codename: stable
-Date: Fri, 04 Dec 2026 15:12:29 UTC
+Date: Fri, 04 Dec 2026 16:04:22 UTC
 Architectures: amd64
 Components: main hw-apple-macbook hw-lenovo-thinkpad hw-lenovo-other hw-dell-laptop hw-hp-laptop hw-asus-laptop hw-generic-laptop hw-desktop apps 
 Description: Fihri OS update repository (stable + per-hardware suites + smart-store apps)
 MD5Sum:
  b410b04b1f495e0b4936deba45085616 1662 apps/binary-amd64/Packages
- ab6b438eed8552160d6362d3e4444159 935 apps/binary-amd64/Packages.gz
+ 688191fdf1718ee4e1b34300d3fa79e8 935 apps/binary-amd64/Packages.gz
+ 986bbc2d29bdaac03644be2f4e740883 1088 apps/dep11/Components-amd64.yml
+ 9bc6897ca8b3856d692194f1f371c988 536 apps/dep11/Components-amd64.yml.gz
+ d5467742cebbfcac46ec6264b9b1e336 10240 apps/dep11/icons-48x48.tar
+ 99d16a9f343d170b7b2f8b6b81fe54f4 10240 apps/dep11/icons-64x64.tar
  99924d5879f2b7da585c8d64d9524e04 3978 hw-apple-macbook/binary-amd64/Packages
  787f89f1192291ad3ccf66950fc70379 2128 hw-apple-macbook/binary-amd64/Packages.gz
  054b453f93529b41a2fadcfeeeea6183 830 hw-asus-laptop/binary-amd64/Packages
@@ -29,7 +33,11 @@ MD5Sum:
  90c1f46d22f8febe6e7bf734e9a2d5ac 440983 main/binary-amd64/Packages.gz
 SHA1:
  73ba48d4fc2a2f81f3518cfbfb2de12f1dbe7574 1662 apps/binary-amd64/Packages
- f33264e0dd4cfd219855d69d8fec0354eb002038 935 apps/binary-amd64/Packages.gz
+ 466c8974f1ebae01b73a545d7ac14c755ee6bf8a 935 apps/binary-amd64/Packages.gz
+ cac32dbef898c3997ca6ff0db1edf12457afdbae 1088 apps/dep11/Components-amd64.yml
+ 666e67368f116815c77e55c956f9abffc436fe96 536 apps/dep11/Components-amd64.yml.gz
+ 54bf5fa7bed5804a51759b5b8f80edbff3b70177 10240 apps/dep11/icons-48x48.tar
+ 452c396a5965be969bba1ab3f381b76816936c10 10240 apps/dep11/icons-64x64.tar
  ed8d45a55147c806cede802e88af27d76a2b3275 3978 hw-apple-macbook/binary-amd64/Packages
  1d09b5fce5edb2f16ff21ac9ebda30797a18f20d 2128 hw-apple-macbook/binary-amd64/Packages.gz
  b91948a7f6119a67f9f98aff76c8e8d541d9fb4a 830 hw-asus-laptop/binary-amd64/Packages
@@ -50,7 +58,11 @@ SHA1:
  62ae0858613b0f5730d165202926a7f33c895b18 440983 main/binary-amd64/Packages.gz
 SHA256:
  f18dff2babc89349d62bf15f4017be9efe88ef634806f6ebebeabd7cc8530b19 1662 apps/binary-amd64/Packages
- 334a8c78e7d753b05209ab6efb3dcfbe96a58a123cd6736b0cc29b30e281ce41 935 apps/binary-amd64/Packages.gz
+ b172a1db15fa88fa7a62dc18f0e4a1a74e3ebb87daa277c7ffe492263f421aca 935 apps/binary-amd64/Packages.gz
+ dda31cd12bdcc1bb9b2425292d75a9562fedcc54c66fc50b232907dbbdc528cb 1088 apps/dep11/Components-amd64.yml
+ 5cd7450af698e621cda05cde0e7cd288a4716ad6053ed1476f3b05bb679eaf89 536 apps/dep11/Components-amd64.yml.gz
+ b0dabd744c67e8b58bb6d4703fc712cfd2207886e232aad45199bddef269ddf7 10240 apps/dep11/icons-48x48.tar
+ dbfd7896416539f02579a18bfa51af5540a106e314fe2a36babe146d9b3507f0 10240 apps/dep11/icons-64x64.tar
  054a04873db010f1c95f64e202fdc5f88ef17208a5761c42b5564921c9a26839 3978 hw-apple-macbook/binary-amd64/Packages
  6ad94b7e606d6f0637e51a96ca59759b640ea5e0498c605d8571caea789d52c9 2128 hw-apple-macbook/binary-amd64/Packages.gz
  80d3f96679b1db81d6bf6a84c1e972857a04f3e9c9167ded645923338fdc4653 830 hw-asus-laptop/binary-amd64/Packages
