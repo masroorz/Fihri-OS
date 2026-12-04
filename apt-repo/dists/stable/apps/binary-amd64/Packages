@@ -1,0 +1,17 @@
+Package: fihri-qview
+Version: 7.1+fihri1
+Architecture: amd64
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: libqt5widgets5t64 | libqt5widgets5, libqt5gui5t64 | libqt5gui5, libqt5core5t64 | libqt5core5t64, libqt5network5t64 | libqt5network5, libqt5x11extras5, libx11-6, libgl1
+Filename: apps-pool/fihri-qview_7.1+fihri1_amd64.deb
+Size: 537124
+MD5sum: 2783322247cd99261a893e1d9fe63acc
+SHA1: 0a63f1dcbca7912ba35b315d1ff3c402b9e51972
+SHA256: 95d50c0967e81fcd10b6f662bfdcabeb20cf4f7ee6625c0b0c4ab7486c5053a8
+Section: graphics
+Priority: optional
+Description: qView — practical minimal Qt image viewer (Fihri prebuilt)
+ Built from upstream tag 7.1 (commit 0ec246b7) in a bwrap sandbox.
+ Upstream: https://github.com/jurplel/qView (GPL-3.0-only).
+ Fihri Smart Store pilot prebuilt — installs with zero rebuild.
+
