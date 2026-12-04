@@ -5,13 +5,13 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: stable
 Codename: stable
-Date: Fri, 04 Dec 2026 04:12:19 UTC
+Date: Fri, 04 Dec 2026 06:59:57 UTC
 Architectures: amd64
 Components: main hw-apple-macbook hw-lenovo-thinkpad hw-lenovo-other hw-dell-laptop hw-hp-laptop hw-asus-laptop hw-generic-laptop hw-desktop apps 
 Description: Fihri OS update repository (stable + per-hardware suites + smart-store apps)
 MD5Sum:
- 12a5745fd6ada3a11b5f50e76a6eb489 818 apps/binary-amd64/Packages
- 58b80fd5909d7dec2a5acf787a4c3225 555 apps/binary-amd64/Packages.gz
+ b410b04b1f495e0b4936deba45085616 1662 apps/binary-amd64/Packages
+ d2cfbfc010c1f6407ccb154a32daf6cb 935 apps/binary-amd64/Packages.gz
  99924d5879f2b7da585c8d64d9524e04 3978 hw-apple-macbook/binary-amd64/Packages
  e8851be6551ddda0ab75651271fb2296 2128 hw-apple-macbook/binary-amd64/Packages.gz
  054b453f93529b41a2fadcfeeeea6183 830 hw-asus-laptop/binary-amd64/Packages
@@ -31,8 +31,8 @@ MD5Sum:
  fbbafadc904f5a33b3b7fa445e352d14 1478606 main/binary-amd64/Packages
  245b432699e855c31864aa1905c8c5fe 395230 main/binary-amd64/Packages.gz
 SHA1:
- 122353ce14e4de77c2e55e9066654b9d2a43be72 818 apps/binary-amd64/Packages
- abc19d4644dcc11ccc1e735189771820d8039e73 555 apps/binary-amd64/Packages.gz
+ 73ba48d4fc2a2f81f3518cfbfb2de12f1dbe7574 1662 apps/binary-amd64/Packages
+ 14d8a4e40ba9e09fa3ccf48678bb6c17ca8f2547 935 apps/binary-amd64/Packages.gz
  ed8d45a55147c806cede802e88af27d76a2b3275 3978 hw-apple-macbook/binary-amd64/Packages
  870389ffa55799c68192bc132cc012a81ba1af82 2128 hw-apple-macbook/binary-amd64/Packages.gz
  b91948a7f6119a67f9f98aff76c8e8d541d9fb4a 830 hw-asus-laptop/binary-amd64/Packages
@@ -52,8 +52,8 @@ SHA1:
  4a030f56ccdd25c89ac01c56264a997ec3746a48 1478606 main/binary-amd64/Packages
  bea2102ea1f0b55441c972566ca5bd57ac61a4bf 395230 main/binary-amd64/Packages.gz
 SHA256:
- 7ec7fb928c37f9282f24272f6f5615496097c9e5b2232ab2849eb8fd96aa728a 818 apps/binary-amd64/Packages
- b684e126622d80520a08ca2b3a2ea163abff2111c7b29381811e909df5c8d39d 555 apps/binary-amd64/Packages.gz
+ f18dff2babc89349d62bf15f4017be9efe88ef634806f6ebebeabd7cc8530b19 1662 apps/binary-amd64/Packages
+ 69d8c1b238e1843993c13cde3eb1e4e386121c8c0bce6916ed7127ffba212130 935 apps/binary-amd64/Packages.gz
  054a04873db010f1c95f64e202fdc5f88ef17208a5761c42b5564921c9a26839 3978 hw-apple-macbook/binary-amd64/Packages
  422c6daedac8a41cb7baefe00da7b631ea50957276f4d843e0d8cc4183cb4dea 2128 hw-apple-macbook/binary-amd64/Packages.gz
  80d3f96679b1db81d6bf6a84c1e972857a04f3e9c9167ded645923338fdc4653 830 hw-asus-laptop/binary-amd64/Packages
@@ -74,8 +74,8 @@ SHA256:
  096b08a9a125eef1211a4b6c4fcc5ca592795105008cd9ca303082d65b32fd83 395230 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxI9pBYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwpVQA+wfyHOJ/SP18V3SA1YmeQkMFrHhY
-mEGHaazSWIS9U/UPAP4sEFvDXo+JWdrrlGdIke9vM4SP3NnHXNaE2WACCkcCDQ==
-=+8bQ
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxJk7RYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwNqMBANSL4ce2LBf2okI6u5Z9qh4G2zD8
+7cMbOl+tPvXQOZlKAP9+v0owISrOMkfGAdIWyn3KZtod47QXbCO/TofXALGZBQ==
+=VXOs
 -----END PGP SIGNATURE-----

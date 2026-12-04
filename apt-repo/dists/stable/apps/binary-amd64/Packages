@@ -15,3 +15,22 @@ Description: qView — practical minimal Qt image viewer (Fihri prebuilt)
  Upstream: https://github.com/jurplel/qView (GPL-3.0-only).
  Fihri Smart Store pilot prebuilt — installs with zero rebuild.
 
+Package: fihri-revpdf
+Version: 5.0.0+fihri1
+Architecture: amd64
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fuse3 | fuse, libfuse2t64 | libfuse2
+Filename: apps-pool/fihri-revpdf_5.0.0+fihri1_amd64.deb
+Size: 43685220
+MD5sum: c8238445306ef1a07c696d2fd22fbd19
+SHA1: bfadfaa10039f34865333f6d7b104ac00d3a8747
+SHA256: bbda1becc9e3d4b4b03f5d3e6373048d1c599646ce7515c5adc3c03dd3586928
+Section: graphics
+Priority: optional
+Description: RevPDF Editor — fast offline PDF editor (Fihri prebuilt)
+ Upstream v5.0.0 AppImage repacked unchanged per their EULA §2
+ (redistribution of unmodified binaries expressly permitted; license
+ included in /usr/share/doc/fihri-revpdf/). Split/merge/compress PDFs,
+ export pages to images, create PDFs from photos — all offline.
+ Upstream: https://github.com/Pawandeep-prog/revpdf-release (1.1k stars).
+
