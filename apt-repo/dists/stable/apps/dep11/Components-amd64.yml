@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: fihri-apps
 MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
-Time: 20261204T202400
+Time: 20261204T203552
 ---
 Type: desktop-application
 ID: com.interversehq.qView.desktop
@@ -73,3 +73,26 @@ Icon:
 Launchable:
   desktop-id:
   - scrcpy.desktop
+---
+Type: desktop-application
+ID: com.github.xournalpp.xournalpp.desktop
+Package: fihri-xournalpp
+ProjectLicense: GPL-2.0-only
+Name:
+  C: Xournal++
+Summary:
+  C: Open-source hand note-taking and PDF annotation (stylus-first)
+Description:
+  C: >-
+    <p>Open-source hand note-taking and PDF annotation (stylus-first)</p>
+Categories:
+- Office
+- Graphics
+Keywords:
+  C: [xournal;notes;handwriting;stylus;pdf;annotate;latex;sketch]
+Icon:
+  cached:
+  - name: xournalpp
+Launchable:
+  desktop-id:
+  - com.github.xournalpp.xournalpp.desktop
