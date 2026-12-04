@@ -1,0 +1,52 @@
+---
+File: DEP-11
+Version: '1.0'
+Origin: fihri-apps
+MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
+Time: 20261204T160422
+---
+Type: desktop-application
+ID: com.interversehq.qView.desktop
+Package: fihri-qview
+ProjectLicense: GPL-3.0-only
+Name:
+  C: qView
+Summary:
+  C: Minimal, fast image viewer (Qt)
+Description:
+  C: >-
+    <p>Minimal, fast image viewer (Qt)</p>
+Categories:
+- Graphics
+- Utility
+Keywords:
+  C: [qview;viewer;image;photo;minimal;fast;browse]
+Icon:
+  cached:
+  - name: qview
+Launchable:
+  desktop-id:
+  - com.interversehq.qView.desktop
+---
+Type: desktop-application
+ID: com.revpdf.editor.desktop
+Package: fihri-revpdf
+ProjectLicense: LicenseRef-RevPDF-EULA-redistributable-unmodified
+Name:
+  C: RevPDF Editor
+Summary:
+  C: Fast offline PDF editor (split, merge, compress, export)
+Description:
+  C: >-
+    <p>Fast offline PDF editor (split, merge, compress, export)</p>
+Categories:
+- Office
+- Graphics
+Keywords:
+  C: [revpdf;pdf;editor;split;merge;compress;pdfeditor]
+Icon:
+  cached:
+  - name: com.revpdf.editor
+Launchable:
+  desktop-id:
+  - com.revpdf.editor.desktop
