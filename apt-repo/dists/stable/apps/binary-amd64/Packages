@@ -34,3 +34,21 @@ Description: RevPDF Editor — fast offline PDF editor (Fihri prebuilt)
  export pages to images, create PDFs from photos — all offline.
  Upstream: https://github.com/Pawandeep-prog/revpdf-release (1.1k stars).
 
+Package: fihri-scrcpy
+Version: 3.3.4+fihri1
+Architecture: amd64
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: libavformat60 | libavformat61, libavcodec60 | libavcodec61, libavutil58 | libavutil59, libswresample4 | libswresample5, libsdl2-2.0-0, libusb-1.0-0, adb
+Filename: apps-pool/fihri-scrcpy_3.3.4+fihri1_amd64.deb
+Size: 323804
+MD5sum: 32863022cd8cae6389210584676d66cc
+SHA1: df8ac13f5ccdbbbd1ef11b5304a5dcd4294beb53
+SHA256: 5b6eaa9d0bc57e6f00d3fe1726afbc2bb9c96fa8a5d8c7087f7f0a3040a15cbb
+Section: utils
+Priority: optional
+Description: scrcpy — display and control your Android device (Fihri prebuilt)
+ Upstream v3.3.4 built in a bwrap sandbox (meson, -Dv4l2=false: V4L2 sink
+ omitted — pure link-order fleet constraint, mirror/control 100% intact).
+ Needs adb + USB debugging on your phone. Upstream:
+ https://github.com/Genymobile/scrcpy (Apache-2.0).
+
