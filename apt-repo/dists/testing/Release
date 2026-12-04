@@ -2,16 +2,16 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: testing
 Codename: testing
-Date: Fri, 04 Dec 2026 04:11:55 UTC
+Date: Fri, 04 Dec 2026 04:12:18 UTC
 Architectures: amd64
 Components: main
 Description: Fihri OS update repository (testing)
 MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
- 09b820ea3f7fb9438c8b3007738f682a 29 main/binary-amd64/Packages.gz
+ 01760c175708181dbcd8ca746245b80c 29 main/binary-amd64/Packages.gz
 SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
- b5aed0906ec5649434ae8ab3824e78fdde70b1c6 29 main/binary-amd64/Packages.gz
+ bb7f707dccb46d315bfa00c87559559b48ab77ee 29 main/binary-amd64/Packages.gz
 SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
- 991732acbfe786f12e926b996e6244226d9e8a71d719501a79a12911079edd6b 29 main/binary-amd64/Packages.gz
+ 72281d8e1335f193cb483c906d2002141849c1de6b69faedc872f6e70ba548ad 29 main/binary-amd64/Packages.gz
