@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: fihri-apps
 MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
-Time: 20261205T034348
+Time: 20261205T035555
 ---
 Type: desktop-application
 ID: buzz.desktop
@@ -97,6 +97,33 @@ Icon:
 Launchable:
   desktop-id:
   - scrcpy.desktop
+---
+Type: desktop-application
+ID: teams.desktop
+Package: fihri-teams-guided-guided
+ProjectLicense: LicenseRef-Microsoft-Proprietary
+Name:
+  C: Microsoft Teams (guided install)
+Summary:
+  C: Official Teams client, guided vendor install (not repackaged)
+Description:
+  C: >-
+    <p>Proprietary Microsoft product. Fihri NEVER repackages it: this card opens the official download page and, after YOU install it, wires Fihri search integration (keywords + icon completion). Your license stays between you and Microsoft.</p>
+    <p>Get it from the vendor (Fihri never mirrors commercial bits): https://www.microsoft.com/en-us/microsoft-teams/download-app</p>
+Categories:
+- Network
+- Chat
+Keywords:
+  C: [teams;microsoft;chat;meeting;video;collaboration;office365]
+Icon:
+  cached:
+  - name: teams
+Launchable:
+  check-executable:
+  - teams
+Launchable:
+  desktop-id:
+  - teams.desktop
 ---
 Type: desktop-application
 ID: com.github.xournalpp.xournalpp.desktop

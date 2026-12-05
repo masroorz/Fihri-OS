@@ -19,17 +19,17 @@ Package: fihri-onlyoffice
 Version: 10.0.0+fihri1
 Architecture: amd64
 Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: onlyoffice-desktopeditors (= 10.0.0-169)
+Depends: curl, ca-certificates, desktop-file-utils
 Filename: apps-pool/fihri-onlyoffice_10.0.0+fihri1_amd64.deb
-Size: 1368
-MD5sum: 931a380108b46293a6c893c05cc4e194
-SHA1: d74b9effa1d88077e6271a4684efbc761d89d169
-SHA256: 48ec232e27c2fd843d5afd4c58b1c6f104337b4d7f4755f912acc0e07465fa3f
+Size: 2242
+MD5sum: 85e6f44fe35bb443261e50504fff6eb7
+SHA1: ff3c8afda8cd1e4757d646cd2aa8bba98514c054
+SHA256: 04c9f9ffb997d12096d3437e1630701bb6bf7a96801e8a6dffddddbc7bc9b1ba
 Section: editors
 Priority: optional
 Description: ONLYOFFICE DesktopEditors — full office suite (Fihri wrapper)
- DOCUMENT/WEB-EDIT meta-package: installs the upstream AGPL-3.0 vendor .deb
- byte-identical (revpdf template) and wires Fihri search + updates.
+ On install, fetches the upstream AGPL-3.0 vendor .deb (279MB) from the
+ official GitHub release, verifies SHA-256, and installs it byte-identical.
  Upstream: https://github.com/ONLYOFFICE/DesktopEditors v10.0.0.
  Served via GitHub release assets (279MB — over the 100MB git cap).
 
