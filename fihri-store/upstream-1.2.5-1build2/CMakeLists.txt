@@ -44,6 +44,8 @@ file(GLOB SRC
     backend/sourcemanager.h
     backend/sources/packagekit/packagekitsource.cpp
     backend/sources/packagekit/packagekitsource.h
+    backend/sources/fihri/fihrisource.cpp
+    backend/sources/fihri/fihrisource.h
     backend/ratingshelper.cpp
     backend/ratingshelper.h
     backend/settings.cpp

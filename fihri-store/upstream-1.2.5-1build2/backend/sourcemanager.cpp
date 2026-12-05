@@ -1,5 +1,6 @@
 #include "sourcemanager.h"
 #include "sources/packagekit/packagekitsource.h"
+#include "sources/fihri/fihrisource.h"
 #include <QPluginLoader>
 #include <DDialog>
 #include <DStyle>
@@ -22,6 +23,7 @@ SourceManager::SourceManager()
         m_sources << qobject_cast<Source*>(loader->instance());
     
     m_sources << new PackageKitSource;
+    m_sources << new FihriSource;
 }
 
 QList<Source*> SourceManager::sources()

@@ -106,6 +106,25 @@ Description: Fihri Store — North-American fork of DDE App Store
  Native Settings → API page (CanRouter default, vault-backed key, no
  separate window). System + app updates converge here: one feed, one key.
 
+Package: fihri-store
+Version: 1.2.5+fihri3
+Architecture: amd64
+Maintainer: Fihri OS <support@abisinaai.com>
+Depends: libappstreamqt5-3, libc6, libdtkcore5, libdtkgui5, libdtkwidget5, libgcc-s1, libpackagekitqt5-1, libqt5core5t64, libqt5dbus5t64, libqt5gui5t64 | libqt5gui5-gles, libqt5network5t64, libqt5widgets5t64, libsnapd-qt-2-1, libstdc++6, python3-secretstorage
+Conflicts: dde-store
+Replaces: dde-store
+Provides: dde-store
+Filename: apps-pool/fihri-store_1.2.5+fihri3_amd64.deb
+Size: 147340
+MD5sum: 8fa0254a907fcf4ad0fcfe9b9852d559
+SHA1: d0be3399fcf0d0abf0804a3428be09d552599c87
+SHA256: 2817a9502b30d7eb638e87966e5fcc9b2a3f4a006d865a4c579f0791f2df595d
+Description: Fihri Store — North-American fork of DDE App Store
+ Our auditable fork of the Deepin App Store (upstream ubuntudde/dde-store
+ 1.2.5, hash-verified pristine in masroorz/Fihri-OS/fihri-store).
+ Native Settings → API page (CanRouter default, vault-backed key, no
+ separate window). System + app updates converge here: one feed, one key.
+
 Package: fihri-vscodium
 Version: 1.143.17232+fihri4
 Architecture: amd64

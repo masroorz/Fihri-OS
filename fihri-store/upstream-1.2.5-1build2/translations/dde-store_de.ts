@@ -2,6 +2,79 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="de">
 <context>
+    <name>ApiPage</name>
+    <message>
+        <location filename="../pages/apipage.cpp" line="16"/>
+        <source>AI Providers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="19"/>
+        <source>Settings → API. Keys are stored encrypted in the login keyring, never in config files.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="29"/>
+        <source>AI Provider</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="32"/>
+        <source>Endpoint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="36"/>
+        <source>paste key — never shown, stored in vault</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="37"/>
+        <source>API key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="41"/>
+        <source>Save</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="42"/>
+        <source>Delete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="43"/>
+        <source>Get key →</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="79"/>
+        <source>Save failed: vault helper not running.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="88"/>
+        <source>Saved ✓ </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="90"/>
+        <source>Save failed: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="112"/>
+        <source>Saved ✓ (%1 in login keyring)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../pages/apipage.cpp" line="114"/>
+        <source>No key saved for this provider — paste + Save.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>CategoryPage</name>
     <message>
         <location filename="../pages/categorypage.cpp" line="12"/>
@@ -27,52 +100,52 @@
 <context>
     <name>HomePage</name>
     <message>
-        <location filename="../pages/homepage.cpp" line="46"/>
+        <location filename="../pages/homepage.cpp" line="34"/>
         <source>Messaging</source>
         <translation>Messaging</translation>
     </message>
     <message>
-        <location filename="../pages/homepage.cpp" line="47"/>
+        <location filename="../pages/homepage.cpp" line="35"/>
         <source>Internet</source>
         <translation>Internet</translation>
     </message>
     <message>
-        <location filename="../pages/homepage.cpp" line="48"/>
+        <location filename="../pages/homepage.cpp" line="36"/>
         <source>Games</source>
         <translation>Spiele</translation>
     </message>
     <message>
-        <location filename="../pages/homepage.cpp" line="49"/>
+        <location filename="../pages/homepage.cpp" line="37"/>
         <source>Development</source>
         <translation>Entwicklung</translation>
     </message>
     <message>
-        <location filename="../pages/homepage.cpp" line="50"/>
+        <location filename="../pages/homepage.cpp" line="38"/>
         <source>Office</source>
         <translation>Büro</translation>
     </message>
     <message>
-        <location filename="../pages/homepage.cpp" line="51"/>
+        <location filename="../pages/homepage.cpp" line="39"/>
         <source>Graphics</source>
         <translation>Grafik</translation>
     </message>
     <message>
-        <location filename="../pages/homepage.cpp" line="52"/>
+        <location filename="../pages/homepage.cpp" line="40"/>
         <source>Video</source>
         <translation>Video</translation>
     </message>
     <message>
-        <location filename="../pages/homepage.cpp" line="53"/>
+        <location filename="../pages/homepage.cpp" line="41"/>
         <source>Music</source>
         <translation>Musik</translation>
     </message>
     <message>
-        <location filename="../pages/homepage.cpp" line="54"/>
+        <location filename="../pages/homepage.cpp" line="42"/>
         <source>System</source>
         <translation>System</translation>
     </message>
     <message>
-        <location filename="../pages/homepage.cpp" line="89"/>
+        <location filename="../pages/homepage.cpp" line="77"/>
         <source>View More</source>
         <translation>Mehr anzeigen</translation>
     </message>
@@ -80,32 +153,32 @@
 <context>
     <name>ItemPage</name>
     <message>
-        <location filename="../pages/itempage.cpp" line="76"/>
+        <location filename="../pages/itempage.cpp" line="78"/>
         <source>Uninstall</source>
         <translation>Deinstallieren</translation>
     </message>
     <message>
-        <location filename="../pages/itempage.cpp" line="109"/>
+        <location filename="../pages/itempage.cpp" line="111"/>
         <source>No description provided.</source>
         <translation>Keine Übersetzung vorhanden.</translation>
     </message>
     <message>
-        <location filename="../pages/itempage.cpp" line="126"/>
+        <location filename="../pages/itempage.cpp" line="128"/>
         <source>Installed &quot;%1&quot;</source>
         <translation>&quot;%1&quot; wurde installiert</translation>
     </message>
     <message>
-        <location filename="../pages/itempage.cpp" line="130"/>
+        <location filename="../pages/itempage.cpp" line="132"/>
         <source>Uninstalled &quot;%1&quot;</source>
         <translation>&quot;%1&quot; wurde deinstalliert</translation>
     </message>
     <message>
-        <location filename="../pages/itempage.cpp" line="145"/>
+        <location filename="../pages/itempage.cpp" line="147"/>
         <source>Install (%1)</source>
         <translation>Installieren (%1)</translation>
     </message>
     <message>
-        <location filename="../pages/itempage.cpp" line="151"/>
+        <location filename="../pages/itempage.cpp" line="153"/>
         <source>Open</source>
         <translation>Öffnen</translation>
     </message>
@@ -113,117 +186,122 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainwindow.cpp" line="38"/>
+        <location filename="../mainwindow.cpp" line="39"/>
         <source>Check for updates</source>
         <translation>Auf Updates prüfen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="39"/>
+        <location filename="../mainwindow.cpp" line="40"/>
         <source>Quit</source>
         <translation>Schließen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="136"/>
+        <location filename="../mainwindow.cpp" line="137"/>
         <source>Settings</source>
         <translation>Einstellungen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="164"/>
+        <location filename="../mainwindow.cpp" line="165"/>
         <source>Home</source>
         <translation>Startseite</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="165"/>
+        <location filename="../mainwindow.cpp" line="166"/>
         <source>Messaging</source>
         <translation>Messaging</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="166"/>
+        <location filename="../mainwindow.cpp" line="167"/>
         <source>Internet</source>
         <translation>Internet</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="167"/>
+        <location filename="../mainwindow.cpp" line="168"/>
         <source>Games</source>
         <translation>Spiele</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="168"/>
+        <location filename="../mainwindow.cpp" line="169"/>
         <source>Development</source>
         <translation>Entwicklung</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="169"/>
+        <location filename="../mainwindow.cpp" line="170"/>
         <source>Office</source>
         <translation>Büro</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="170"/>
+        <location filename="../mainwindow.cpp" line="171"/>
         <source>Graphics</source>
         <translation>Grafik</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="171"/>
+        <location filename="../mainwindow.cpp" line="172"/>
         <source>Video</source>
         <translation>Video</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="172"/>
+        <location filename="../mainwindow.cpp" line="173"/>
         <source>Music</source>
         <translation>Musik</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="173"/>
+        <location filename="../mainwindow.cpp" line="174"/>
         <source>System</source>
         <translation>System</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="174"/>
+        <location filename="../mainwindow.cpp" line="175"/>
         <source>Installed</source>
         <translation>Installiert</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="175"/>
+        <location filename="../mainwindow.cpp" line="176"/>
         <source>Updates</source>
         <translation>Aktualisierungen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="243"/>
+        <location filename="../mainwindow.cpp" line="177"/>
+        <source>API</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="245"/>
         <source>Exit</source>
         <translation>Beenden</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="245"/>
+        <location filename="../mainwindow.cpp" line="247"/>
         <source>Minimize to system tray</source>
         <translation>In die Statusleiste minimieren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="247"/>
+        <location filename="../mainwindow.cpp" line="249"/>
         <source>Do not ask again</source>
         <translation>Nicht erneut nachfragen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="249"/>
+        <location filename="../mainwindow.cpp" line="251"/>
         <source>Please choose your action</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="254"/>
+        <location filename="../mainwindow.cpp" line="256"/>
         <source>Cancel</source>
         <translation>Abbrechen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="255"/>
+        <location filename="../mainwindow.cpp" line="257"/>
         <source>Confirm</source>
         <translation>Bestätigen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="285"/>
+        <location filename="../mainwindow.cpp" line="287"/>
         <source>Cannot close while app is being installed</source>
         <translation>Kann nicht geschlossen werden, während eine App installiert wird</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="286"/>
+        <location filename="../mainwindow.cpp" line="288"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -231,7 +309,7 @@
 <context>
     <name>PackageKitSource</name>
     <message>
-        <location filename="../backend/sources/packagekit/packagekitsource.cpp" line="16"/>
+        <location filename="../backend/sources/packagekit/packagekitsource.cpp" line="18"/>
         <source>ERROR: Unable to open AppStream metadata pool</source>
         <translation>FEHLER: AppStream-Metadatenpool kann nicht geladen werden</translation>
     </message>
@@ -302,22 +380,22 @@
 <context>
     <name>SnapSource</name>
     <message>
-        <location filename="../backend/sources/snap/snapsource.cpp" line="202"/>
+        <location filename="../backend/sources/snap/snapsource.cpp" line="220"/>
         <source>Classic mode required</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../backend/sources/snap/snapsource.cpp" line="202"/>
+        <location filename="../backend/sources/snap/snapsource.cpp" line="220"/>
         <source>This snap requires confinement to be disabled via classic mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../backend/sources/snap/snapsource.cpp" line="204"/>
+        <location filename="../backend/sources/snap/snapsource.cpp" line="222"/>
         <source>Cancel</source>
         <translation>Abbrechen</translation>
     </message>
     <message>
-        <location filename="../backend/sources/snap/snapsource.cpp" line="205"/>
+        <location filename="../backend/sources/snap/snapsource.cpp" line="223"/>
         <source>Continue</source>
         <translation type="unfinished"></translation>
     </message>
