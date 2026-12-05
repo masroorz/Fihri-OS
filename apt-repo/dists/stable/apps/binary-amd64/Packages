@@ -87,6 +87,25 @@ Description: scrcpy — display and control your Android device (Fihri prebuilt)
  Needs adb + USB debugging on your phone. Upstream:
  https://github.com/Genymobile/scrcpy (Apache-2.0).
 
+Package: fihri-store
+Version: 1.2.5+fihri2
+Architecture: amd64
+Maintainer: Fihri OS <support@abisinaai.com>
+Depends: libappstreamqt5-3, libc6, libdtkcore5, libdtkgui5, libdtkwidget5, libgcc-s1, libpackagekitqt5-1, libqt5core5t64, libqt5dbus5t64, libqt5gui5t64 | libqt5gui5-gles, libqt5network5t64, libqt5widgets5t64, libsnapd-qt-2-1, libstdc++6, python3-secretstorage
+Conflicts: dde-store
+Replaces: dde-store
+Provides: dde-store
+Filename: apps-pool/fihri-store_1.2.5+fihri2_amd64.deb
+Size: 132412
+MD5sum: e5c9c1b727493e10eab83cc2d9c5b2a0
+SHA1: 84e48dbf5b65e411da12aa0127737815319469c6
+SHA256: 0f85aee7fabb935439897509baf0ae473b5af150e0db7d4dd732d052f0d3f02c
+Description: Fihri Store — North-American fork of DDE App Store
+ Our auditable fork of the Deepin App Store (upstream ubuntudde/dde-store
+ 1.2.5, hash-verified pristine in masroorz/Fihri-OS/fihri-store).
+ Native Settings → API page (CanRouter default, vault-backed key, no
+ separate window). System + app updates converge here: one feed, one key.
+
 Package: fihri-vscodium
 Version: 1.143.17232+fihri4
 Architecture: amd64
