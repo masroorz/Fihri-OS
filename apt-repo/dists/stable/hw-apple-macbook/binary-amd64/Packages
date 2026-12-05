@@ -1,3 +1,21 @@
+Package: fihri-macbook-fixes
+Version: 1.0.0
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fihri-macbook-support (>= 1.2.5)
+Filename: hw-pool/apple-macbook/fihri-macbook-fixes_1.0.0_all.deb
+Size: 2966
+MD5sum: 5c89687ba15bd067586f89162824b4f3
+SHA1: 6775b66c9d65d40856e061fde7a902fff94a0541
+SHA256: b8c4dc79eb465df7176b8d19400b3baefa9490686c9424d0728cf90c0ac167ca
+Section: admin
+Priority: optional
+Description: Fihri OS MacBook-only fixes (Apple hardware gate)
+ FIHRI-MACFLICKER 2026-12-05: heal-bubble rate limit (one bubble per
+ failing-check-set per boot). FIHRI-MACAUDIO: session-aware DefaultSink
+ probe. FIHRI-MACSEAT: seat-user-aware wants-links. Fleet-safe no-op
+ on non-Apple hardware.
+
 Package: fihri-macbook-support
 Version: 1.2.5
 Architecture: all
