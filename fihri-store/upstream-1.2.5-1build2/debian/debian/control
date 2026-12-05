@@ -1,0 +1,32 @@
+Source: dde-store
+Section: utils
+Priority: optional
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+XSBC-Original-Maintainer: Arun Kumar Pariyar <arun@debian.org>
+Build-Depends:
+ cmake,
+ debhelper-compat (=13),
+ libappstreamqt5-dev (>= 1.0.0~),
+ libdtkcore-dev,
+ libdtkgui-dev,
+ libdtkwidget-dev,
+ libpackagekitqt5-dev,
+ libsnapd-qt-dev,
+ pkg-config,
+ qtbase5-dev,
+ qttools5-dev,
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://github.com/ubuntudde/dde-store
+Vcs-Git: https://salsa.debian.org/openarun/dde-store.git
+Vcs-Browser: https://salsa.debian.org/openarun/dde-store
+
+Package: dde-store
+Architecture: any
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+Description: DDE Store for Deepin Desktop Environment
+ DDE Store is an app store for DDE built with Deepin Tool Kit (DTK).
+ This app store is designed for use with the Deepin Desktop
+ Environment and, is built with AppStream and PackageKit.

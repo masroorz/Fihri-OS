@@ -1,0 +1,74 @@
+dde-store (1.2.3) groovy; urgency=low
+
+  * Added Japanese translation (by @MMP0)
+  * Added Dutch translation (by @dutchdevil83)
+  * Added Russian translation (by @thellage)
+  * Added Kabyle translation (by @SelyanKab)
+  * Bug fixes
+
+ -- dekzi <dekzidev@protonmail.com>  Sun, 26 Jul 2021 00:47:12 -0800
+
+dde-store (1.2.2) groovy; urgency=medium
+
+  * Added "appstream://" and "snap://" url handling
+  * Bug fixes
+
+ -- dekzi <dekzidev@protonmail.com>  Mon, 22 Feb 2021 23:42:48 -0800
+
+dde-store (1.2.1) groovy; urgency=low
+
+  * Added Chinese translation (by @ShuiHuo)
+  * Improved integration with additional backends (Snap)
+  * Bug fixes
+
+ -- dekzi <dekzidev@protonmail.com>  Sun, 17 Jan 2021 13:58:09 -0800
+
+dde-store (1.2.0) groovy; urgency=low
+
+  * Added Snap support
+  * Bug fixes
+
+ -- dekzi <dekzidev@protonmail.com>  Tue, 29 Dec 2020 22:32:20 -0800
+
+dde-store (1.1.0) groovy; urgency=low
+
+  * Added automatic hourly background update checking
+  * Various performance improvements
+  * Translation improvements
+  * Bug fixes
+
+ -- dekzi <dekzidev@protonmail.com>  Sun, 13 Dec 2020 16:52:52 -0800
+
+dde-store (1.0.4) groovy; urgency=medium
+
+  * Bug fixes
+
+ -- dekzi <dekzidev@protonmail.com>  Mon, 07 Dec 2020 21:36:08 -0800
+
+dde-store (1.0.3) groovy; urgency=low
+
+  * Added Arabic translation (by @AhmadDakhlallah)
+  * Bug fixes
+
+ -- dekzi <dekzidev@protonmail.com>  Mon, 30 Nov 2020 17:37:49 -0800
+
+dde-store (1.0.2) groovy; urgency=medium
+
+  * Added Turkish translation (by @candancelik)
+  * Bug fixes
+
+ -- dekzi <dekzidev@protonmail.com>  Thu, 26 Nov 2020 23:07:38 -0800
+
+dde-store (1.0.1) groovy; urgency=low
+
+  * Added Spanish translation (by @Eboon-05)
+  * Added German translation (by @Nesewebel)
+  * Various bug fixes
+
+ -- dekzi <dekzidev@protonmail.com>  Wed, 25 Nov 2020 12:17:49 -0800
+
+dde-store (1.0.0) groovy; urgency=low
+
+  * Initial release
+
+ -- dekzi <dekzidev@protonmail.com>  Sun, 22 Nov 2020 16:17:00 -0800

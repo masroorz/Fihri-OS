@@ -1,0 +1,36 @@
+dde-store (1.2.5-1build2) noble; urgency=medium
+
+  * No-change rebuild for CVE-2024-3094
+
+ -- William Grant <wgrant@ubuntu.com>  Mon, 01 Apr 2024 16:45:41 +1100
+
+dde-store (1.2.5-1build1) noble; urgency=medium
+
+  * No-change rebuild against libqt5core5t64
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 15 Mar 2024 04:11:09 +0000
+
+dde-store (1.2.5-1) unstable; urgency=medium
+
+  * New upstream release (Closes: #1059237).
+  * Drop patches, patched upstream.
+  * Update urls upstream/metadata.
+  * debian/control:
+    + Bump Standards Version to 4.6.2.
+    + Replace libappstreamqt-dev to libappstreamqt5-dev.
+    + Update my email to debian.org.
+  * debian/copyright: Update copyright information.
+
+ -- Arun Kumar Pariyar <arun@debian.org>  Sun, 07 Jan 2024 21:53:52 +0545
+
+dde-store (1.2.3+dfsg-2) unstable; urgency=medium
+
+  * Source only upload for migration to testing.
+
+ -- Arun Kumar Pariyar <openarungeek@gmail.com>  Mon, 10 Oct 2022 02:21:34 +0545
+
+dde-store (1.2.3+dfsg-1) unstable; urgency=medium
+
+  *  Initial release (Closes: #1020681).
+
+ -- Arun Kumar Pariyar <openarungeek@gmail.com>  Mon, 26 Sep 2022 13:17:34 +0545
