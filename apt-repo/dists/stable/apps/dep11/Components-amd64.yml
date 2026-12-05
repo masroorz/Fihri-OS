@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: fihri-apps
 MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
-Time: 20261205T083022
+Time: 20261205T085223
 ---
 Type: desktop-application
 ID: buzz.desktop
@@ -50,6 +50,29 @@ Icon:
 Launchable:
   desktop-id:
   - onlyoffice-desktopeditors.desktop
+---
+Type: desktop-application
+ID: opend2k.desktop
+Package: fihri-opend2k
+ProjectLicense: GPL-3.0-only
+Name:
+  C: OpenD2K
+Summary:
+  C: Open-source rebuild of Dune 2000 (needs your game data)
+Description:
+  C: >-
+    <p>Open-source rebuild of Dune 2000 (needs your game data)</p>
+Categories:
+- Game
+- Strategy
+Keywords:
+  C: [dune;rts;strategy;remake;westwood;godot;opend2k]
+Icon:
+  cached:
+  - name: opend2k
+Launchable:
+  desktop-id:
+  - opend2k.desktop
 ---
 Type: desktop-application
 ID: com.interversehq.qView.desktop
