@@ -16,6 +16,25 @@ Description: Fihri OS MacBook-only fixes (Apple hardware gate)
  probe. FIHRI-MACSEAT: seat-user-aware wants-links. Fleet-safe no-op
  on non-Apple hardware.
 
+Package: fihri-macbook-fixes
+Version: 1.0.1
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fihri-macbook-support (>= 1.2.5)
+Filename: hw-pool/apple-macbook/fihri-macbook-fixes_1.0.1_all.deb
+Size: 3140
+MD5sum: 3a2f8417de0a64142d06d8d5e7c40861
+SHA1: 8ff166e45fa827972e40e4d7e9de48c0f732a64d
+SHA256: 4422df5a397511a8562bd37e6a500c898a9097bac787ba2a11c9dc8959834ff7
+Section: admin
+Priority: optional
+Description: Fihri OS MacBook-only fixes (Apple hardware gate)
+ FIHRI-MACFLICKER 1.0.1: heal-bubble rate limit keyed on CHECK NAMES
+ (v1.0.0 keyed on full output hash — Audio1 churn defeated it, flicker
+ survived). At most one bubble per check-name-set per boot.
+ FIHRI-MACAUDIO: session-aware DefaultSink probe. FIHRI-MACSEAT:
+ seat-user-aware wants-links. Fleet-safe no-op on non-Apple.
+
 Package: fihri-macbook-support
 Version: 1.2.5
 Architecture: all
