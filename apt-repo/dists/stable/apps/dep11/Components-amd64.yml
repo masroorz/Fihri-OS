@@ -3,7 +3,31 @@ File: DEP-11
 Version: '1.0'
 Origin: fihri-apps
 MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
-Time: 20261204T215425
+Time: 20261205T031806
+---
+Type: desktop-application
+ID: buzz.desktop
+Package: fihri-buzz
+ProjectLicense: AGPL-3.0-only
+Name:
+  C: Buzz
+Summary:
+  C: Offline AI transcription and translation (OpenAI Whisper)
+Description:
+  C: >-
+    <p>Offline AI transcription and translation (OpenAI Whisper)</p>
+Categories:
+- Audio
+- Utility
+- Accessibility
+Keywords:
+  C: [buzz;whisper;transcribe;transcription;subtitle;captions;speech;audio]
+Icon:
+  cached:
+  - name: buzz
+Launchable:
+  desktop-id:
+  - buzz.desktop
 ---
 Type: desktop-application
 ID: com.interversehq.qView.desktop

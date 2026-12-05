@@ -1,3 +1,20 @@
+Package: fihri-buzz
+Version: 1.4.5+fihri1
+Architecture: amd64
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: python3, python3-pyqt6 | python3-pyqt5, python3-platformdirs, ffmpeg
+Filename: apps-pool/fihri-buzz_1.4.5+fihri1_amd64.deb
+Size: 24469546
+MD5sum: 7b20953d41b7cea7f500a22ce6da4a16
+SHA1: d4bc14e2e5a3150d28e9e4aff09354003a470886
+SHA256: a6d574e0154d90de299c43faf607afa9371e710f9d9eb1d6ea04eee325755abf
+Section: sound
+Priority: optional
+Description: Buzz — offline AI transcription and translation (Fihri prebuilt)
+ Upstream v1.4.5 wheel repackaged byte-identical (AGPL-3.0, LICENSE included
+ in /usr/share/doc/fihri-buzz). Uses system Whisper models on demand.
+ Upstream: https://github.com/chidiwilliams/buzz
+
 Package: fihri-qview
 Version: 7.1+fihri1
 Architecture: amd64
