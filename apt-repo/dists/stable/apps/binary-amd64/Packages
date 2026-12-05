@@ -51,6 +51,24 @@ Description: ONLYOFFICE DesktopEditors — full office suite (Fihri wrapper)
  Upstream: https://github.com/ONLYOFFICE/DesktopEditors v10.0.0.
  Served via GitHub release assets (279MB — over the 100MB git cap).
 
+Package: fihri-onlyoffice
+Version: 10.0.0+fihri3
+Architecture: amd64
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: curl, ca-certificates, desktop-file-utils
+Filename: apps-pool/fihri-onlyoffice_10.0.0+fihri3_amd64.deb
+Size: 2248
+MD5sum: 7295325ebbcadab0d1dd598002f2f2b2
+SHA1: c2ce6a15ea0e3a4774cfc1031f8288c2df0dd764
+SHA256: c62e12df8244b1129b783234aafc194e2e489e3a0df994f79f257ec9d9b012b4
+Section: editors
+Priority: optional
+Description: ONLYOFFICE DesktopEditors — full office suite (Fihri wrapper)
+ On install, fetches the upstream AGPL-3.0 vendor .deb (279MB) from the
+ official GitHub release, verifies SHA-256, and installs it byte-identical.
+ Upstream: https://github.com/ONLYOFFICE/DesktopEditors v10.0.0.
+ Served via GitHub release assets (279MB — over the 100MB git cap).
+
 Package: fihri-qview
 Version: 7.1+fihri1
 Architecture: amd64
@@ -133,6 +151,24 @@ Size: 2222
 MD5sum: 0dfde5520805f3d07a339dc43dff9f72
 SHA1: 223e2d66ead53dea04126bbb7cac69985049ed41
 SHA256: e6b445d372ecf202e997baef5e3a63c4853f4282fcb1b50b136e46bcceba54fe
+Section: editors
+Priority: optional
+Description: VSCodium — telemetry-free VS Code compatible editor (Fihri wrapper)
+ On install, fetches the upstream MIT-licensed vendor .deb (152MB) from the
+ official GitHub release, verifies SHA-256, and installs it byte-identical.
+ Upstream: https://github.com/VSCodium/vscodium 1.143.17232.
+ Large-file rule: vendor payload lives on the GitHub release, never in git.
+
+Package: fihri-vscodium
+Version: 1.143.17232+fihri3
+Architecture: amd64
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: curl, ca-certificates
+Filename: apps-pool/fihri-vscodium_1.143.17232+fihri3_amd64.deb
+Size: 2214
+MD5sum: 7f26dec34f245ef49fe9436a2b8b16c8
+SHA1: c5f058ca03a7b5dc0066e15fb36d5c9a7674e250
+SHA256: e525b9335966f918fa093d9296d88350167b66808d1d2eea1e849e8e60e87c15
 Section: editors
 Priority: optional
 Description: VSCodium — telemetry-free VS Code compatible editor (Fihri wrapper)
