@@ -15752,13 +15752,14 @@ Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: curl, ca-certificates, gnupg, dpkg-dev, python3, python3-gi, gir1.2-gtk-3.0, python3-secretstorage, python3-yaml, ntfs-3g, exfatprogs, bluez (>= 5.64), libspa-0.2-bluetooth, pulseaudio-module-bluetooth, network-manager-openvpn, network-manager-l2tp, network-manager-openconnect, network-manager-strongswan, network-manager-vpnc, network-manager-sstp, libkf5itemviews5, libkf5widgetsaddons5, dde-calendar (= 5.9.1-4build2+canlinux1), canlinux-laptop-hotkeys (= 1.0.1)
 Recommends: dcc-network-plugin (>= 2.0.34-1+canlinux1), libdde-network-core (>= 2.0.34-1+canlinux1), fihri-usb-tethering-support (= 1.0.0), ipheth-utils, libimobiledevice-utils, deepin-fcitx5configtool-plugin (>= 6.0.9-0+canlinux1), dde-disk-mount-plugin (>= 6.0.55-0+canlinux1)
-Replaces: fihri-update-bootstrap (<< 1.1.0), fihri-macbook-support (<< 1.2.5)
+Breaks: fihri-macbook-fixes (<< 1.0.3)
+Replaces: fihri-update-bootstrap (<< 1.1.0), fihri-macbook-support (<< 1.2.5), fihri-macbook-fixes (<< 1.0.3)
 Provides: fihri-update-bootstrap
 Filename: pool/main/fihri-service-pack-1_1.5.48_all.deb
-Size: 1148726
-MD5sum: dad534fd95f44991bc9d50e741d6a68b
-SHA1: be55ff1b8a3c5d2bad79bac33b7651ea13f07838
-SHA256: ce7eac183389e767322fca99b14354f1fac6ea7ef8c33813d0716f20b1c39116
+Size: 1148732
+MD5sum: a59e25ed168d478e1d1eb2478a89165d
+SHA1: ed7c61c2b3d0c7dcbb08533037ecfe66f64957ab
+SHA256: be0fec8b5df363eea3572c03519b101a2d5fa6e0e2223ae1531c4af1c6ac8c8b
 Section: admin
 Priority: optional
 Description: Fihri OS 1.0 Service Pack 1
