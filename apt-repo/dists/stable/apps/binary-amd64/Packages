@@ -91,19 +91,19 @@ Package: fihri-vscodium
 Version: 1.143.17232+fihri1
 Architecture: amd64
 Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: codium (= 1.143.17232)
+Depends: curl, ca-certificates
 Filename: apps-pool/fihri-vscodium_1.143.17232+fihri1_amd64.deb
-Size: 1294
-MD5sum: 63b4952a5007310b5f4b6d3bb3e75bfc
-SHA1: ab7509cfdfe2a12197e1ed704620f68552a39563
-SHA256: 3486bf5913bf3ef2ea1b5d67e2857456182282ddc00190afae22e2c2b68362df
+Size: 2204
+MD5sum: 083da75796b9afa3b7e849207a3c90c3
+SHA1: 1181cc386ae83d99ce7ad4fae6ffcabbde72812e
+SHA256: e096292b7c0172e5982d54372c1af1a986919a79961a1d75b1174dade65b377d
 Section: editors
 Priority: optional
-Description: VSCodium — telemetry-free VS Code (Fihri wrapper)
- DOCUMENT/WEB-EDIT meta-package: installs the upstream MIT-licensed vendor
- .deb byte-identical (revpdf template) and wires Fihri search + updates.
+Description: VSCodium — telemetry-free VS Code compatible editor (Fihri wrapper)
+ On install, fetches the upstream MIT-licensed vendor .deb (152MB) from the
+ official GitHub release, verifies SHA-256, and installs it byte-identical.
  Upstream: https://github.com/VSCodium/vscodium 1.143.17232.
- Served via GitHub release assets (152MB — over the 100MB git cap).
+ Large-file rule: vendor payload lives on the GitHub release, never in git.
 
 Package: fihri-xournalpp
 Version: 1.3.8+fihri1
