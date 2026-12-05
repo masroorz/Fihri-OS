@@ -33,6 +33,20 @@ Description: ONLYOFFICE DesktopEditors — full office suite (Fihri wrapper)
  Upstream: https://github.com/ONLYOFFICE/DesktopEditors v10.0.0.
  Served via GitHub release assets (279MB — over the 100MB git cap).
 
+Package: fihri-opend2k-engine
+Version: 0.0.4+fihri1
+Architecture: amd64
+Maintainer: Fihri OS <support@abisinaai.com>
+Depends: libc6, libgcc-s1, libstdc++6, libgl1, libasound2t64, libpulse0, libx11-6, libxext6, libxi6, libxrandr2, libxcursor1, libxfixes3, libxss1, libdbus-1-3, libudev1, libwayland-client0, libxkbcommon0
+Filename: apps-pool/fihri-opend2k-engine_0.0.4+fihri1_amd64.deb
+Size: 6232918
+MD5sum: 5043f67eff1ba4ad11657a7166244d58
+SHA1: b32a9c95ad6bd1befc08cf1a2694524217ed3dfa
+SHA256: e8e29a27235b7047e93b531ba6ede89c66cb6f6554953a502a8878ce41e2af94
+Description: OpenD2K engine — Dune 2000 rebuild (Fihri prebuilt, engine only)
+ Open-source engine (GPL-3.0, SDL3 bundled private). No game data included:
+ supply your Dune 2000 files (GOG/disc) at first run.
+
 Package: fihri-qview
 Version: 7.1+fihri1
 Architecture: amd64
