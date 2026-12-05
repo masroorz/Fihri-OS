@@ -16,60 +16,6 @@ Description: Buzz — offline AI transcription and translation (Fihri prebuilt)
  Upstream: https://github.com/chidiwilliams/buzz
 
 Package: fihri-onlyoffice
-Version: 10.0.0+fihri1
-Architecture: amd64
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: curl, ca-certificates, desktop-file-utils
-Filename: apps-pool/fihri-onlyoffice_10.0.0+fihri1_amd64.deb
-Size: 2242
-MD5sum: 85e6f44fe35bb443261e50504fff6eb7
-SHA1: ff3c8afda8cd1e4757d646cd2aa8bba98514c054
-SHA256: 04c9f9ffb997d12096d3437e1630701bb6bf7a96801e8a6dffddddbc7bc9b1ba
-Section: editors
-Priority: optional
-Description: ONLYOFFICE DesktopEditors — full office suite (Fihri wrapper)
- On install, fetches the upstream AGPL-3.0 vendor .deb (279MB) from the
- official GitHub release, verifies SHA-256, and installs it byte-identical.
- Upstream: https://github.com/ONLYOFFICE/DesktopEditors v10.0.0.
- Served via GitHub release assets (279MB — over the 100MB git cap).
-
-Package: fihri-onlyoffice
-Version: 10.0.0+fihri2
-Architecture: amd64
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: curl, ca-certificates, desktop-file-utils
-Filename: apps-pool/fihri-onlyoffice_10.0.0+fihri2_amd64.deb
-Size: 2254
-MD5sum: 3c23d27aafe70175144060a19113eb16
-SHA1: d5f800afcc6a3c426cafc17d9987907986ae146c
-SHA256: d2178e5126a86330b098c5ad5b54c5765b9831796447d9ee0794807c3388532a
-Section: editors
-Priority: optional
-Description: ONLYOFFICE DesktopEditors — full office suite (Fihri wrapper)
- On install, fetches the upstream AGPL-3.0 vendor .deb (279MB) from the
- official GitHub release, verifies SHA-256, and installs it byte-identical.
- Upstream: https://github.com/ONLYOFFICE/DesktopEditors v10.0.0.
- Served via GitHub release assets (279MB — over the 100MB git cap).
-
-Package: fihri-onlyoffice
-Version: 10.0.0+fihri3
-Architecture: amd64
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: curl, ca-certificates, desktop-file-utils
-Filename: apps-pool/fihri-onlyoffice_10.0.0+fihri3_amd64.deb
-Size: 2248
-MD5sum: 7295325ebbcadab0d1dd598002f2f2b2
-SHA1: c2ce6a15ea0e3a4774cfc1031f8288c2df0dd764
-SHA256: c62e12df8244b1129b783234aafc194e2e489e3a0df994f79f257ec9d9b012b4
-Section: editors
-Priority: optional
-Description: ONLYOFFICE DesktopEditors — full office suite (Fihri wrapper)
- On install, fetches the upstream AGPL-3.0 vendor .deb (279MB) from the
- official GitHub release, verifies SHA-256, and installs it byte-identical.
- Upstream: https://github.com/ONLYOFFICE/DesktopEditors v10.0.0.
- Served via GitHub release assets (279MB — over the 100MB git cap).
-
-Package: fihri-onlyoffice
 Version: 10.0.0+fihri4
 Architecture: amd64
 Maintainer: Zia Masroor <support@abisinaai.com>
@@ -140,60 +86,6 @@ Description: scrcpy — display and control your Android device (Fihri prebuilt)
  omitted — pure link-order fleet constraint, mirror/control 100% intact).
  Needs adb + USB debugging on your phone. Upstream:
  https://github.com/Genymobile/scrcpy (Apache-2.0).
-
-Package: fihri-vscodium
-Version: 1.143.17232+fihri1
-Architecture: amd64
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: curl, ca-certificates
-Filename: apps-pool/fihri-vscodium_1.143.17232+fihri1_amd64.deb
-Size: 2204
-MD5sum: 083da75796b9afa3b7e849207a3c90c3
-SHA1: 1181cc386ae83d99ce7ad4fae6ffcabbde72812e
-SHA256: e096292b7c0172e5982d54372c1af1a986919a79961a1d75b1174dade65b377d
-Section: editors
-Priority: optional
-Description: VSCodium — telemetry-free VS Code compatible editor (Fihri wrapper)
- On install, fetches the upstream MIT-licensed vendor .deb (152MB) from the
- official GitHub release, verifies SHA-256, and installs it byte-identical.
- Upstream: https://github.com/VSCodium/vscodium 1.143.17232.
- Large-file rule: vendor payload lives on the GitHub release, never in git.
-
-Package: fihri-vscodium
-Version: 1.143.17232+fihri2
-Architecture: amd64
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: curl, ca-certificates
-Filename: apps-pool/fihri-vscodium_1.143.17232+fihri2_amd64.deb
-Size: 2222
-MD5sum: 0dfde5520805f3d07a339dc43dff9f72
-SHA1: 223e2d66ead53dea04126bbb7cac69985049ed41
-SHA256: e6b445d372ecf202e997baef5e3a63c4853f4282fcb1b50b136e46bcceba54fe
-Section: editors
-Priority: optional
-Description: VSCodium — telemetry-free VS Code compatible editor (Fihri wrapper)
- On install, fetches the upstream MIT-licensed vendor .deb (152MB) from the
- official GitHub release, verifies SHA-256, and installs it byte-identical.
- Upstream: https://github.com/VSCodium/vscodium 1.143.17232.
- Large-file rule: vendor payload lives on the GitHub release, never in git.
-
-Package: fihri-vscodium
-Version: 1.143.17232+fihri3
-Architecture: amd64
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: curl, ca-certificates
-Filename: apps-pool/fihri-vscodium_1.143.17232+fihri3_amd64.deb
-Size: 2214
-MD5sum: 7f26dec34f245ef49fe9436a2b8b16c8
-SHA1: c5f058ca03a7b5dc0066e15fb36d5c9a7674e250
-SHA256: e525b9335966f918fa093d9296d88350167b66808d1d2eea1e849e8e60e87c15
-Section: editors
-Priority: optional
-Description: VSCodium — telemetry-free VS Code compatible editor (Fihri wrapper)
- On install, fetches the upstream MIT-licensed vendor .deb (152MB) from the
- official GitHub release, verifies SHA-256, and installs it byte-identical.
- Upstream: https://github.com/VSCodium/vscodium 1.143.17232.
- Large-file rule: vendor payload lives on the GitHub release, never in git.
 
 Package: fihri-vscodium
 Version: 1.143.17232+fihri4

@@ -2,17 +2,17 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: stable
 Codename: stable
-Date: Sat, 05 Dec 2026 04:03:00 UTC
+Date: Sat, 05 Dec 2026 04:25:28 UTC
 Architectures: amd64
 Components: main hw-apple-macbook hw-lenovo-thinkpad hw-lenovo-other hw-dell-laptop hw-hp-laptop hw-asus-laptop hw-generic-laptop hw-desktop apps 
 Description: Fihri OS update repository (stable + per-hardware suites + smart-store apps)
 MD5Sum:
- 3701d1a33bc3444b4950ee4a7816ad97 10528 apps/binary-amd64/Packages
- dda3e28c4c625fa83adc1748c2989ef0 3132 apps/binary-amd64/Packages.gz
- 1fec7e342163b42a7695eb0cde73e859 3432 apps/dep11/Components-amd64.yml
- 2e3b91047459c47570f1841d948016f4 1208 apps/dep11/Components-amd64.yml.gz
- d5467742cebbfcac46ec6264b9b1e336 10240 apps/dep11/icons-48x48.tar
- 34b3126b0c53e8c7a2fe77afb3524779 30720 apps/dep11/icons-64x64.tar
+ 661a0fcf83edb3e02a538aee7eb47fe1 5746 apps/binary-amd64/Packages
+ d3aaa50afaadf92cf812eb2da336c6a1 2471 apps/binary-amd64/Packages.gz
+ c9ca7aed495979239cb91ef938f182ac 4581 apps/dep11/Components-amd64.yml
+ bff5ad6a587c3cf96756e37725fad809 1543 apps/dep11/Components-amd64.yml.gz
+ 79fa47b16c2f64d8dcf8f73b5b0132f8 440320 apps/dep11/icons-48x48.tar
+ 2a8e5c664bcdd651d4793d271b633244 460800 apps/dep11/icons-64x64.tar
  99924d5879f2b7da585c8d64d9524e04 3978 hw-apple-macbook/binary-amd64/Packages
  4ae26e5d10f451ce297becf6d21dd4dd 2128 hw-apple-macbook/binary-amd64/Packages.gz
  054b453f93529b41a2fadcfeeeea6183 830 hw-asus-laptop/binary-amd64/Packages
@@ -32,12 +32,12 @@ MD5Sum:
  74a62275ae4f2a62fd681ac674dd889a 1778090 main/binary-amd64/Packages
  c88684ce9a5327fb3d0edc3fd85ed8c5 510427 main/binary-amd64/Packages.gz
 SHA1:
- 4d2d2ab97978eb4bcb9f3dd9e6820aba3296a526 10528 apps/binary-amd64/Packages
- 7ea4d18e27755d38b79e4330320476df73024f71 3132 apps/binary-amd64/Packages.gz
- f7617628d7b5733bfb6d6aff50dcc2891afd7cda 3432 apps/dep11/Components-amd64.yml
- 0b14364e6ebd1f6cc1ad0e57c35d84db20c2a656 1208 apps/dep11/Components-amd64.yml.gz
- 54bf5fa7bed5804a51759b5b8f80edbff3b70177 10240 apps/dep11/icons-48x48.tar
- 2190c1b2f7a5447cccaaed9c723e1c180b464500 30720 apps/dep11/icons-64x64.tar
+ e5031782aa4ecc254c33715f5ebc94748f7ac8c5 5746 apps/binary-amd64/Packages
+ bd72264bbf83240f1877424d4e32993434a0f201 2471 apps/binary-amd64/Packages.gz
+ 0ab7ecfacf3ef04b2b68f9be3783f4da21544aa9 4581 apps/dep11/Components-amd64.yml
+ bd048816d234c7f76f8a433ff8c7a0f4f16b2f84 1543 apps/dep11/Components-amd64.yml.gz
+ e88c9708a0498bdbcba14b5b80fe850d3da4d78b 440320 apps/dep11/icons-48x48.tar
+ ceeb2749b3f7d9c2612e00e9e9990d7032a53965 460800 apps/dep11/icons-64x64.tar
  ed8d45a55147c806cede802e88af27d76a2b3275 3978 hw-apple-macbook/binary-amd64/Packages
  04e79ecbfd2e079750dd7872dc5259ab8cd45238 2128 hw-apple-macbook/binary-amd64/Packages.gz
  b91948a7f6119a67f9f98aff76c8e8d541d9fb4a 830 hw-asus-laptop/binary-amd64/Packages
@@ -57,12 +57,12 @@ SHA1:
  6468c670975528aa230af38af5b7597527ed0774 1778090 main/binary-amd64/Packages
  b352b3ae14095b62019e37ff05658a22043d6b8b 510427 main/binary-amd64/Packages.gz
 SHA256:
- 7f1662b78922a8a814c2cb925ea24eb9dbca54c72dde63a269b99abb64a24dee 10528 apps/binary-amd64/Packages
- 76bcf0353de52169e6d78e4bab6ee3176d11b2419de5f6b06aa2b14e73befbf9 3132 apps/binary-amd64/Packages.gz
- 8c2858d9071240a5fa93748a95daec774920fff7abde93835c605806982de62c 3432 apps/dep11/Components-amd64.yml
- 447939f2d9268070a629b5f4868eb2343901ce34034400c8321cce079086adf2 1208 apps/dep11/Components-amd64.yml.gz
- b0dabd744c67e8b58bb6d4703fc712cfd2207886e232aad45199bddef269ddf7 10240 apps/dep11/icons-48x48.tar
- 0f3a4cbdcb20b93c453ecf7799447af1feaff4a0cd64c4139ed9a2ce667d6880 30720 apps/dep11/icons-64x64.tar
+ eb266bab29822a2a251504643568ee095a00272b2c3ccb7d1e64f0da18b995bd 5746 apps/binary-amd64/Packages
+ a54b6d4db531848e476c52b8c61c4f8fbdc79c177e63e86c6865b1dd227cb85f 2471 apps/binary-amd64/Packages.gz
+ 247ce131513420f5999eb7442355bca307255fef492ffa9cbb246fde869ac8c0 4581 apps/dep11/Components-amd64.yml
+ e99c4adb75a74657fd941747a5c97dda6a11066355d8e390f5990c87417e7ec6 1543 apps/dep11/Components-amd64.yml.gz
+ 9caa3fab89c4bb9cee0130065a4ef1a9e7fc43e5f39a4c0bed236c65c1ed10f5 440320 apps/dep11/icons-48x48.tar
+ 7f760d9e34c8c5fd56c60f0b07e8f7ad25e8dcc28bbd872405dd1ebbf996059f 460800 apps/dep11/icons-64x64.tar
  054a04873db010f1c95f64e202fdc5f88ef17208a5761c42b5564921c9a26839 3978 hw-apple-macbook/binary-amd64/Packages
  cf0f0dcb5723cf0d5319272f0a9e7ff3600ed6b8536a723a3e7d34e848a41ed4 2128 hw-apple-macbook/binary-amd64/Packages.gz
  80d3f96679b1db81d6bf6a84c1e972857a04f3e9c9167ded645923338fdc4653 830 hw-asus-laptop/binary-amd64/Packages

@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: fihri-apps
 MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
-Time: 20261205T040300
+Time: 20261205T042528
 ---
 Type: desktop-application
 ID: buzz.desktop
@@ -28,6 +28,28 @@ Icon:
 Launchable:
   desktop-id:
   - buzz.desktop
+---
+Type: desktop-application
+ID: onlyoffice-desktopeditors.desktop
+Package: fihri-onlyoffice
+ProjectLicense: AGPL-3.0-only
+Name:
+  C: ONLYOFFICE DesktopEditors
+Summary:
+  C: Office suite (DOCX/XLSX/PPTX compatible)
+Description:
+  C: >-
+    <p>Full office suite with document, spreadsheet, and presentation editors. AGPL-3.0, vendor .deb repackaged unchanged (revpdf template).</p>
+Categories:
+- Office
+Keywords:
+  C: [onlyoffice;office;word;excel;powerpoint;document;spreadsheet;presentation;docx;xlsx]
+Icon:
+  cached:
+  - name: onlyoffice-desktopeditors
+Launchable:
+  desktop-id:
+  - onlyoffice-desktopeditors.desktop
 ---
 Type: desktop-application
 ID: com.interversehq.qView.desktop
@@ -100,7 +122,7 @@ Launchable:
 ---
 Type: desktop-application
 ID: teams.desktop
-Package: fihri-teams-guided-guided
+Package: fihri-teams-guided
 ProjectLicense: LicenseRef-Microsoft-Proprietary
 Name:
   C: Microsoft Teams (guided install)
@@ -124,6 +146,29 @@ Launchable:
 Launchable:
   desktop-id:
   - teams.desktop
+---
+Type: desktop-application
+ID: com.visualstudio.CodeOSS.desktop
+Package: fihri-vscodium
+ProjectLicense: MIT
+Name:
+  C: VSCodium
+Summary:
+  C: Telemetry-free VS Code compatible editor
+Description:
+  C: >-
+    <p>Binary-compatible VS Code without Microsoft telemetry/tracking. Full extension ecosystem. MIT licensed.</p>
+Categories:
+- Development
+- Utility
+Keywords:
+  C: [vscodium;vscode;code;editor;ide;development;programming;codium]
+Icon:
+  cached:
+  - name: vscodium
+Launchable:
+  desktop-id:
+  - com.visualstudio.CodeOSS.desktop
 ---
 Type: desktop-application
 ID: com.github.xournalpp.xournalpp.desktop
