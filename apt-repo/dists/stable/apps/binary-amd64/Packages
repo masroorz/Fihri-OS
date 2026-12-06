@@ -32,6 +32,28 @@ Description: Heroic Games Launcher (Fihri vendor-fetch wrapper)
  upstream 2.22.4 amd64 deb and verifies SHA-256 before install
  (release-assets lane — 127MB exceeds the 100MB git cap).
 
+Package: fihri-lutris
+Version: 0.5.23+fihri1
+Architecture: all
+Maintainer: Mathieu Comandon <mathieucomandon@gmail.com>
+Installed-Size: 7483
+Depends: python3:any, python3-yaml, python3-lxml, python3-requests, python3-pil, python3-gi, python3-gi-cairo, python3-setproctitle, python3-magic, python3-distro, python3-dbus, gir1.2-gtk-3.0, gir1.2-webkit2-4.0 | gir1.2-webkit2-4.1, gir1.2-notify-0.7, glib-networking, psmisc, cabextract, unzip, p7zip, curl, fluid-soundfont-gs, x11-xserver-utils, mesa-utils, vulkan-tools
+Recommends: python3-evdev, python3-protobuf, python3-pefile, gvfs-backends, libwine-development | libwine, winetricks, fluidsynth, gamescope, gamemode, xdg-desktop-portal, xdg-desktop-portal-gtk | xdg-desktop-portal-kde
+Filename: apps-pool/fihri-lutris_0.5.23+fihri1_amd64.deb
+Size: 1507954
+MD5sum: 24bad9da3ba8bc3d27e2052a6eb22cce
+SHA1: 3b156ba5f5c88c18e152825147fb653ed45cb14e
+SHA256: 0cda892311de80392176c78da52552ec798ea9bcd4056f0567de97ed61396c25
+Section: games
+Priority: optional
+Homepage: https://lutris.net
+Description: video game preservation platform
+ Lutris helps you install and play video games from all eras and from most
+ gaming systems. By leveraging and combining existing emulators, engine
+ re-implementations and compatibility layers, it gives you a central interface
+ to launch all your games.
+ Fihri prebuilt: upstream 0.5.23 all-deb repackaged byte-identical.
+
 Package: fihri-onlyoffice
 Version: 10.0.0+fihri4
 Architecture: amd64

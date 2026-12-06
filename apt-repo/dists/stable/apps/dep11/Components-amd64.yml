@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: fihri-apps
 MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
-Time: 20261206T054127
+Time: 20261206T054710
 ---
 Type: desktop-application
 ID: buzz.desktop
@@ -73,6 +73,28 @@ Icon:
 Launchable:
   check-executable:
   - itch
+---
+Type: desktop-application
+ID: net.lutris.Lutris.desktop
+Package: fihri-lutris
+ProjectLicense: GPL-3.0-only
+Name:
+  C: Lutris
+Summary:
+  C: Open gaming platform (GOG/Epic/Humble/Emulation)
+Description:
+  C: >-
+    <p>Open gaming platform (GOG/Epic/Humble/Emulation)</p>
+Categories:
+- Game
+Keywords:
+  C: [lutris;gog;epic;humble;gaming;wine;proton;emulation;runners;library]
+Icon:
+  cached:
+  - name: net.lutris.Lutris
+Launchable:
+  desktop-id:
+  - net.lutris.Lutris.desktop
 ---
 Type: desktop-application
 ID: onlyoffice-desktopeditors.desktop
