@@ -15,6 +15,23 @@ Description: Buzz — offline AI transcription and translation (Fihri prebuilt)
  in /usr/share/doc/fihri-buzz). Uses system Whisper models on demand.
  Upstream: https://github.com/chidiwilliams/buzz
 
+Package: fihri-code-server
+Version: 4.146.0+fihri1
+Architecture: amd64
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: curl, ca-certificates
+Filename: apps-pool/fihri-code-server_4.146.0+fihri1_amd64.deb
+Size: 1918
+MD5sum: 634395de81ed2bb46e07cf449788ff76
+SHA1: b7564f3f4a569d55ea0db2e3ad1d16f3d52098b9
+SHA256: 0726f68f522459a38b2e98f1a4266e736127a39dcbe1c3dccf73ae4d746ccb41
+Section: devel
+Priority: optional
+Description: code-server — VS Code in the browser (Fihri vendor-fetch wrapper)
+ MIT-licensed browser IDE (80k stars). Postinst fetches the pinned upstream
+ 4.146.0 amd64 deb and verifies SHA-256 before install (release-assets lane —
+ 270MB exceeds the 100MB git cap).
+
 Package: fihri-heroic
 Version: 2.22.4+fihri1
 Architecture: amd64
