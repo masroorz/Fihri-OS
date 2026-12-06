@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: fihri-apps
 MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
-Time: 20261205T203735
+Time: 20261206T020934
 ---
 Type: desktop-application
 ID: buzz.desktop
@@ -28,6 +28,51 @@ Icon:
 Launchable:
   desktop-id:
   - buzz.desktop
+---
+Type: desktop-application
+ID: gog.desktop
+Package: fihri-gog-guided
+ProjectLicense: LicenseRef-GOG-Proprietary
+Name:
+  C: GOG GALAXY (guided install)
+Summary:
+  C: DRM-free game store, guided vendor install (not repackaged)
+Description:
+  C: >-
+    <p>GOG sells DRM-free installers you own outright. Fihri NEVER repackages them: this card opens the official download page and, after YOU install a game, the external lane integrates it (desktop entry, icons, launch proof). Your purchases stay between you and GOG.</p>
+    <p>Get it from the vendor (Fihri never mirrors commercial bits): https://www.gog.com/galaxy</p>
+Categories:
+- Game
+- Network
+Keywords:
+  C: [gog;galaxy;drm-free;games;installers;gaming;library]
+Icon:
+  cached:
+  - name: gog
+---
+Type: desktop-application
+ID: itch.desktop
+Package: fihri-itch-guided
+ProjectLicense: LicenseRef-itch-Proprietary
+Name:
+  C: itch.io (guided install)
+Summary:
+  C: Indie game store, guided vendor install (not repackaged)
+Description:
+  C: >-
+    <p>itch.io hosts thousands of indie and Godot titles, many open-source. Fihri NEVER repackages them: this card opens the official app page and, after YOU install a game, the external lane integrates it. Your purchases stay between you and itch.io.</p>
+    <p>Get it from the vendor (Fihri never mirrors commercial bits): https://itch.io/app</p>
+Categories:
+- Game
+- Network
+Keywords:
+  C: [itch;indie;games;godot;store;gaming]
+Icon:
+  cached:
+  - name: itch
+Launchable:
+  check-executable:
+  - itch
 ---
 Type: desktop-application
 ID: onlyoffice-desktopeditors.desktop
@@ -119,6 +164,33 @@ Icon:
 Launchable:
   desktop-id:
   - scrcpy.desktop
+---
+Type: desktop-application
+ID: steam.desktop
+Package: fihri-steam-guided
+ProjectLicense: LicenseRef-Valve-Proprietary
+Name:
+  C: Steam (guided install)
+Summary:
+  C: Official Steam client, guided vendor install (not repackaged)
+Description:
+  C: >-
+    <p>Proprietary Valve product. Fihri NEVER repackages it: this card opens the official store page and, after YOU install it, wires Fihri search integration (keywords + icon completion) and steam:// deep-links for Store games. Your account stays between you and Valve.</p>
+    <p>Get it from the vendor (Fihri never mirrors commercial bits): https://store.steampowered.com/about/</p>
+Categories:
+- Game
+- Network
+Keywords:
+  C: [steam;valve;games;store;proton;gaming;library]
+Icon:
+  cached:
+  - name: steam
+Launchable:
+  check-executable:
+  - steam
+Launchable:
+  desktop-id:
+  - steam.desktop
 ---
 Type: desktop-application
 ID: teams.desktop
