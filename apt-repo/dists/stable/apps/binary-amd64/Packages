@@ -15,6 +15,23 @@ Description: Buzz — offline AI transcription and translation (Fihri prebuilt)
  in /usr/share/doc/fihri-buzz). Uses system Whisper models on demand.
  Upstream: https://github.com/chidiwilliams/buzz
 
+Package: fihri-heroic
+Version: 2.22.4+fihri1
+Architecture: amd64
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, curl, ca-certificates
+Filename: apps-pool/fihri-heroic_2.22.4+fihri1_amd64.deb
+Size: 2160
+MD5sum: ebfd323db14eb25e14fc868a2b0f7088
+SHA1: d73df84c87fe180ab8d3c03fe39b16a0bfa6c3f9
+SHA256: 8c7185664b67a2592377688d10e935443ccfb396ef5238ae78cb4231da46aea8
+Section: games
+Priority: optional
+Description: Heroic Games Launcher (Fihri vendor-fetch wrapper)
+ Open-source GOG/Epic/Amazon launcher (GPL-3.0). Postinst fetches the pinned
+ upstream 2.22.4 amd64 deb and verifies SHA-256 before install
+ (release-assets lane — 127MB exceeds the 100MB git cap).
+
 Package: fihri-onlyoffice
 Version: 10.0.0+fihri4
 Architecture: amd64
