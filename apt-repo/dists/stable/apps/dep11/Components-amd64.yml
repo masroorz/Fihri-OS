@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: fihri-apps
 MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
-Time: 20261206T054858
+Time: 20261206T055411
 ---
 Type: desktop-application
 ID: buzz.desktop
@@ -117,6 +117,29 @@ Icon:
 Launchable:
   desktop-id:
   - onlyoffice-desktopeditors.desktop
+---
+Type: desktop-application
+ID: openra-td.desktop
+Package: fihri-openra-td
+ProjectLicense: GPL-3.0-only
+Name:
+  C: OpenRA Tiberian Dawn
+Summary:
+  C: Rebuilt Command & Conquer (open engine + free assets)
+Description:
+  C: >-
+    <p>Rebuilt Command & Conquer (open engine + free assets)</p>
+Categories:
+- Game
+- Strategy
+Keywords:
+  C: [openra;command;conquer;rts;strategy;westwood;remake]
+Icon:
+  cached:
+  - name: openra-cnc
+Launchable:
+  desktop-id:
+  - openra-td.desktop
 ---
 Type: desktop-application
 ID: com.interversehq.qView.desktop

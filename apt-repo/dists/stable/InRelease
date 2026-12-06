@@ -5,15 +5,15 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: stable
 Codename: stable
-Date: Sun, 06 Dec 2026 05:48:58 UTC
+Date: Sun, 06 Dec 2026 05:54:11 UTC
 Architectures: amd64
 Components: main hw-apple-macbook hw-lenovo-thinkpad hw-lenovo-other hw-dell-laptop hw-hp-laptop hw-asus-laptop hw-generic-laptop hw-desktop apps 
 Description: Fihri OS update repository (stable + per-hardware suites + smart-store apps)
 MD5Sum:
- e424218150d0701b5a76d24129872b11 10711 apps/binary-amd64/Packages
- 90f5f94ec936091147b9633354a9d898 4242 apps/binary-amd64/Packages.gz
- eba40d7a38f9e078fb947ced76c1179f 7405 apps/dep11/Components-amd64.yml
- dcc70bf5780ff79c399a4fc913a280ee 2071 apps/dep11/Components-amd64.yml.gz
+ f528bf45837a3832b8ef32c02c9e37c4 11354 apps/binary-amd64/Packages
+ a9b61f91fec4c768cf359b4a7f465553 4456 apps/binary-amd64/Packages.gz
+ 867f543706a21c4cf4b7827748ace12f 7881 apps/dep11/Components-amd64.yml
+ e013700c53a1f12d349314f755124f2c 2190 apps/dep11/Components-amd64.yml.gz
  03c169ab3b142aaa33a667e1091aa156 440320 apps/dep11/icons-48x48.tar
  d6bb6daeb5f29477ee9694fa86ac1fc9 460800 apps/dep11/icons-64x64.tar
  97f3e09c6fe9cf6a9cecbd73f9b293ca 6290 hw-apple-macbook/binary-amd64/Packages
@@ -35,10 +35,10 @@ MD5Sum:
  cc765ba02306ab5480169efca12bc85e 2156295 main/binary-amd64/Packages
  1f0f5c7e0d9058d8bec7f317e05e93dd 656132 main/binary-amd64/Packages.gz
 SHA1:
- 56e70aeccebe066deac19f580b8d773c35ab4732 10711 apps/binary-amd64/Packages
- 76913e493615368ed5e4aa7600a7bc1081df63dc 4242 apps/binary-amd64/Packages.gz
- c770b53dbfed68793c6fc35d8d91c441ef3b8bf2 7405 apps/dep11/Components-amd64.yml
- 385584c055fbea4283623bd26e23d20a4ad6fa16 2071 apps/dep11/Components-amd64.yml.gz
+ 8e4f9125d4cd8fec10619d780b11bde2a1ddd889 11354 apps/binary-amd64/Packages
+ 5cf8dc4cedc2913003febd45f98abeb0f20e73ae 4456 apps/binary-amd64/Packages.gz
+ 92601a9d3c31b366120587c22bc524808d077a47 7881 apps/dep11/Components-amd64.yml
+ 3e54d805eee553a6e0625cd04c0aa54e174a2723 2190 apps/dep11/Components-amd64.yml.gz
  5bbee09916ca130cd3d3ee8ca1d7945909a6b4cd 440320 apps/dep11/icons-48x48.tar
  cc079a5cab78e590f8074e5607555b2b8ffbde00 460800 apps/dep11/icons-64x64.tar
  7bd67806faf3dad10d7820d4d082ef13406e4da8 6290 hw-apple-macbook/binary-amd64/Packages
@@ -60,10 +60,10 @@ SHA1:
  ab3404052e7ff378cee2f87ed9325e7726d9f984 2156295 main/binary-amd64/Packages
  9558fd170ecefcda08e3ea7f4c4a360bc96a515c 656132 main/binary-amd64/Packages.gz
 SHA256:
- af9c37c0637e469d253352130510e6aba1595552e7641f2d0acad2799570a3e1 10711 apps/binary-amd64/Packages
- 44058011a8aeb279ca79ff9dd43cb769c213f234670e6f8fd4500ffedc0b3136 4242 apps/binary-amd64/Packages.gz
- 39414c802f752e41c1a259f04b93541068a970ebec9bb5f470e2f0908d5007ba 7405 apps/dep11/Components-amd64.yml
- f5538ecc2dda240282bc4e8443f078ff5ea132faa0645a1be4c9c366710daab2 2071 apps/dep11/Components-amd64.yml.gz
+ 418277fd5b746faf9b9c24fdfbbbfc05dbce2e85260c6a280bc4702231a266ef 11354 apps/binary-amd64/Packages
+ 90982c5e68d3f8fb6a3345c77ffc2bffeef69635dce12c302bde29b35a7a8b4b 4456 apps/binary-amd64/Packages.gz
+ e4155b20bc4e8b43f00b04575702aea3d689e24db52fc5771a8718c05c57a4bf 7881 apps/dep11/Components-amd64.yml
+ ac9e59eb09425afa89529b580114e7b2143ffbfa820e180659f575a075b2afa9 2190 apps/dep11/Components-amd64.yml.gz
  cc04be0bc4fdb24df36a5e05e880923eaed6b40d06a665a4d93ccfd6d0ae1ccb 440320 apps/dep11/icons-48x48.tar
  d2ba37b6701c7c4ef3db9b6e561aa77f9f4bc1934a151e85268b8c6762971f88 460800 apps/dep11/icons-64x64.tar
  8492c863d656bc4dc39a412d4d90e70c67c0368a7a43df98b282663e2ca268c2 6290 hw-apple-macbook/binary-amd64/Packages
@@ -86,8 +86,8 @@ SHA256:
  cc724dca9526e6fdde08a97e9e80f96c59e1840a87ebfd90713ef90aefc814e2 656132 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxT3SxYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwRY8BAMYH8Je9TY4uS5O2KxBsiQEymNji
-ougTeGLk5CKfgoQdAQDRK2G3xYs4hpY6tH8Ncpek9fUJz58juzaYqX1BYiLqDQ==
-=O6IA
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxT4gxYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwpAgA/2sOg4x1drUiM05xLh7KnNgQ20IA
+on2dBqcVSZrs8dKPAP0W3lwzTJw92S9BFPapNqvHpUbkWqAq65vo3jNDFl4KCQ==
+=7DCK
 -----END PGP SIGNATURE-----

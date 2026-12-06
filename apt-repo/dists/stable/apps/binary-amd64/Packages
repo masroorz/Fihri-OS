@@ -86,6 +86,22 @@ Description: OpenD2K engine — Dune 2000 rebuild (Fihri prebuilt, engine only)
  Open-source engine (GPL-3.0, SDL3 bundled private). No game data included:
  supply your Dune 2000 files (GOG/disc) at first run.
 
+Package: fihri-openra-td
+Version: 20250330+fihri1
+Architecture: amd64
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fuse3 | libfuse2, libgl1, libopenal1 | libopenal1t64, libsdl2-2.0-0
+Filename: apps-pool/fihri-openra-td_20250330+fihri1_amd64.deb
+Size: 54302098
+MD5sum: de7d377d4c3b33bb5b6cba0b171da444
+SHA1: 363194fad979bb03e22b11c508094132f31916bc
+SHA256: 18dd296b149a4bdc9e3377180b2fa37450dba297fb6f4aacb749dad6388d0486
+Section: games
+Priority: optional
+Description: OpenRA Tiberian Dawn (Fihri AppImage prebuilt)
+ Open-source Command & Conquer rebuild (GPL-3.0). Upstream AppImage
+ shipped byte-identical with license included.
+
 Package: fihri-qview
 Version: 7.1+fihri1
 Architecture: amd64
