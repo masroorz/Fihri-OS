@@ -112,3 +112,24 @@ Description: Fihri OS MacBook Hardware Support Pack — CPU, backlight, Fn keys,
        (GT 330M/650M-class MacBooks) + fihri-nv470-install helper (release-assets fetch
        with SHA pin, Secure Boot MOK note). Intel-primary + nouveau guard unchanged.
 
+Package: fihri-nvidia-open
+Version: 1.0.0
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: xserver-xorg-video-nouveau, libdrm-nouveau2, mesa-vulkan-drivers, mesa-vulkan-drivers:i386 | mesa-vulkan-drivers-i386, vulkan-tools
+Recommends: linux-firmware
+Conflicts: nvidia-driver-470, nvidia-dkms-470, xserver-xorg-video-nvidia-470, nvidia-driver-535, nvidia-driver-550, fihri-nv470-install
+Filename: hw-pool/apple-macbook/fihri-nvidia-open_1.0.0_all.deb
+Size: 1500
+MD5sum: af372d92f9cf2e5584dc0a8db3e0eef5
+SHA1: 47418ce9dbb9eb89dfe9d683c876825a3e3f70a3
+SHA256: 447b001e718b2be45fc70e7af18587fe7bb70303cf84ae2dd4f9733a03c135b9
+Section: admin
+Priority: optional
+Description: Fihri OS open NVIDIA stack (no proprietary driver, no consent)
+ Nouveau (open kernel+Xorg) + Mesa NVK Vulkan + firmware. Auto-installed on
+ any NVIDIA box (Apple MacBooks included — macOS-parity boot). Replaces the
+ old proprietary-consent path: this package CONFLICTS it away, no prompts.
+ Kepler (GK107/MacBookPro10,1) runs on Nouveau out of the box; firmware comes
+ from linux-firmware (already a fleet dep chain).
+
