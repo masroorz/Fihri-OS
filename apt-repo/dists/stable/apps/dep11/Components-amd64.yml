@@ -3,7 +3,30 @@ File: DEP-11
 Version: '1.0'
 Origin: fihri-apps
 MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
-Time: 20261206T060141
+Time: 20261206T075319
+---
+Type: desktop-application
+ID: betterbird.desktop
+Package: fihri-betterbird
+ProjectLicense: MPL-2.0
+Name:
+  C: Betterbird (Thunderbird 이메일, real deb)
+Summary:
+  C: Polished Thunderbird email client (real Linux deb)
+Description:
+  C: >-
+    <p>Polished Thunderbird email client (real Linux deb)</p>
+Categories:
+- Network
+- Office
+Keywords:
+  C: [betterbird;thunderbird;email;mail;client;calendar;newsreader]
+Icon:
+  cached:
+  - name: betterbird
+Launchable:
+  desktop-id:
+  - betterbird.desktop
 ---
 Type: desktop-application
 ID: buzz.desktop
