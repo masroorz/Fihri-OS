@@ -5,15 +5,15 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: stable
 Codename: stable
-Date: Sun, 06 Dec 2026 03:12:19 UTC
+Date: Sun, 06 Dec 2026 05:21:42 UTC
 Architectures: amd64
 Components: main hw-apple-macbook hw-lenovo-thinkpad hw-lenovo-other hw-dell-laptop hw-hp-laptop hw-asus-laptop hw-generic-laptop hw-desktop apps 
 Description: Fihri OS update repository (stable + per-hardware suites + smart-store apps)
 MD5Sum:
- fc7812c4bec5b9d9219f13586ab64666 7527 apps/binary-amd64/Packages
- c6e384686f52aaea873edbb35556f5b0 3250 apps/binary-amd64/Packages.gz
- 352ef928485e9381bec98495b6decaf9 6928 apps/dep11/Components-amd64.yml
- 6830497fabf415454b8364ec2e061527 1966 apps/dep11/Components-amd64.yml.gz
+ 507d35c86be57cb45445305ffca6ae92 8537 apps/binary-amd64/Packages
+ c48c245f087ea28e4b0cd893b3755d00 3370 apps/binary-amd64/Packages.gz
+ 96efb4388e5f5e9e6d54d517644686fc 6928 apps/dep11/Components-amd64.yml
+ 8c3cfc37293847bc8d9b4fbcfa54e16a 1965 apps/dep11/Components-amd64.yml.gz
  79fa47b16c2f64d8dcf8f73b5b0132f8 440320 apps/dep11/icons-48x48.tar
  2a8e5c664bcdd651d4793d271b633244 460800 apps/dep11/icons-64x64.tar
  97f3e09c6fe9cf6a9cecbd73f9b293ca 6290 hw-apple-macbook/binary-amd64/Packages
@@ -32,13 +32,13 @@ MD5Sum:
  a3e935ff10542342d45ab567e32dbea3 561 hw-lenovo-other/binary-amd64/Packages.gz
  516543abfa735e49ff35284b0fed958c 1041 hw-lenovo-thinkpad/binary-amd64/Packages
  504db9a3354cf873b921ea3067e32ade 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- f8d6e5e2ab57582557efa4c3948330b7 2091779 main/binary-amd64/Packages
- bf98ee2721d5f06a110afe363a6f2800 630818 main/binary-amd64/Packages.gz
+ cc765ba02306ab5480169efca12bc85e 2156295 main/binary-amd64/Packages
+ 1f0f5c7e0d9058d8bec7f317e05e93dd 656132 main/binary-amd64/Packages.gz
 SHA1:
- e150c91fe117bcf7625e70edce57381022a26984 7527 apps/binary-amd64/Packages
- 6027b05dffe18611bc0aaf8e65e0bf88bb44ca42 3250 apps/binary-amd64/Packages.gz
- fc1e8ea7806cdfc0be906bcef5a3094fb685895c 6928 apps/dep11/Components-amd64.yml
- 7c621923f98d303ac7dae302a297095d6f7c481b 1966 apps/dep11/Components-amd64.yml.gz
+ baada8e328224cda4a7e13bd32771ed831642fb5 8537 apps/binary-amd64/Packages
+ f139268efe4674322cf88591c318aa830fde6cf4 3370 apps/binary-amd64/Packages.gz
+ db637245aa57a95afaaf57e55890a2f9f26eb89b 6928 apps/dep11/Components-amd64.yml
+ 66ca1ab603feb01f168b8c2526c877b55199b09a 1965 apps/dep11/Components-amd64.yml.gz
  e88c9708a0498bdbcba14b5b80fe850d3da4d78b 440320 apps/dep11/icons-48x48.tar
  ceeb2749b3f7d9c2612e00e9e9990d7032a53965 460800 apps/dep11/icons-64x64.tar
  7bd67806faf3dad10d7820d4d082ef13406e4da8 6290 hw-apple-macbook/binary-amd64/Packages
@@ -57,13 +57,13 @@ SHA1:
  be97e4787b5c64c4dcb4bdab200e4efdea991030 561 hw-lenovo-other/binary-amd64/Packages.gz
  ac5eb0a316531ac8b1458089014f8503d7491992 1041 hw-lenovo-thinkpad/binary-amd64/Packages
  205f2092faccff0687fbc2690b64ad5184091cdd 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- e33523dc852c1652f476d080453b5bc1131e5149 2091779 main/binary-amd64/Packages
- 6e78ec2cc7cfdd2d1fd33479ea88d7e491ee563d 630818 main/binary-amd64/Packages.gz
+ ab3404052e7ff378cee2f87ed9325e7726d9f984 2156295 main/binary-amd64/Packages
+ 9558fd170ecefcda08e3ea7f4c4a360bc96a515c 656132 main/binary-amd64/Packages.gz
 SHA256:
- 52f77052c25f6a7be1ea0702be2dadebc472644452bdcf51acd36cf4cb69ab9e 7527 apps/binary-amd64/Packages
- d3e16e46375c4bb9f5cacdacd14680b7e12a0ec4d1311676c3f6ae54551af54c 3250 apps/binary-amd64/Packages.gz
- 1b6214528e91c92e22e775659d60a491ca292fcb820064a02d5c7b448ec96e78 6928 apps/dep11/Components-amd64.yml
- 82cf6d183a80be2cdd5e8fd50ebeaf895105d862305561d9abd32c2e37d6ee74 1966 apps/dep11/Components-amd64.yml.gz
+ bdd084391a274480b6b61f24919d83afd6b4cc7effac25403a5f84fdb88d238f 8537 apps/binary-amd64/Packages
+ b1427a56d8517d74b40278574c69db43cc0fbc380a333e3a649bbee84fff5133 3370 apps/binary-amd64/Packages.gz
+ 94b1b5617bf167deacc43a15c3834ddc7b80469a13cb12e4fff2c5ffe8e1886f 6928 apps/dep11/Components-amd64.yml
+ ad3e0800558a1d85245456a16682023782f48aec78d29cf941c8b452efc3e64e 1965 apps/dep11/Components-amd64.yml.gz
  9caa3fab89c4bb9cee0130065a4ef1a9e7fc43e5f39a4c0bed236c65c1ed10f5 440320 apps/dep11/icons-48x48.tar
  7f760d9e34c8c5fd56c60f0b07e8f7ad25e8dcc28bbd872405dd1ebbf996059f 460800 apps/dep11/icons-64x64.tar
  8492c863d656bc4dc39a412d4d90e70c67c0368a7a43df98b282663e2ca268c2 6290 hw-apple-macbook/binary-amd64/Packages
@@ -82,12 +82,12 @@ SHA256:
  d0947156bfd189fded31a1666fe50da36cd83c60edc70a946252b42b09bfd336 561 hw-lenovo-other/binary-amd64/Packages.gz
  7bda4b1d8cb5434fa33eb5dcc655db8a10cdac8906d9a44f379feae9f16ba1c2 1041 hw-lenovo-thinkpad/binary-amd64/Packages
  1241e2bef41b6efee66d87b4feba55112e0b2a8604674c926f54e0f70441be23 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- 005d5ec8f36dcfbcdf2115a68a59dbab84ab5f921216ae92dfca3df1320e3092 2091779 main/binary-amd64/Packages
- 85dfce34ac63a8d4b4ecc054b481c02eebfcd4e8fc0c305d2ec2abaf185b440c 630818 main/binary-amd64/Packages.gz
+ 7469999dcf3509b26f02c620003f03af20f65ea84506012f16b536b864a95d42 2156295 main/binary-amd64/Packages
+ cc724dca9526e6fdde08a97e9e80f96c59e1840a87ebfd90713ef90aefc814e2 656132 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxTSkxYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwsgIA/jvJP9h4kUoSLFgN923KI3t3JCSc
-c8Nj1uk64k0R/fxxAQDCh/DlIKpec4UfURAiXivt7Px6i5bLgy7wnoFXCMRpDA==
-=2Wyk
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxTw5hYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwaZoA/jXKdlR41bxV7+DnVByD1vTBWqui
+wUKrRE0EltJznDizAQDE/hSJ5Bal1wjkegno4vJWR6jeiHwH2ar5Wtay//0BBg==
+=dcxC
 -----END PGP SIGNATURE-----
