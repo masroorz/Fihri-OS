@@ -76,7 +76,14 @@ void PackageKitSource::getUpdates(bool refreshCache)
     connect(transaction, &Transaction::finished, this, [ = ] {
         Transaction *getDetails = Daemon::getDetails(updates.keys());
         connect(getDetails, &Transaction::details, this, [ = ] (const Details &values) {
-            updates[values.packageId()]->downloadSize = values.size();
+            // FIHRI-STOREFIX 2026-12-06: PackageKit may report Details for a
+            // package ID that never arrived via the package signal (split
+            // transactions, daemon-side filtering). The old code dereferenced
+            // updates[id] unconditionally -> null App* -> SIGSEGV in the
+            // details lambda (every crash trace lands here). Guard it.
+            auto it = updates.find(values.packageId());
+            if (it != updates.end() && it.value() != nullptr)
+                it.value()->downloadSize = values.size();
         });
         connect(getDetails, &Transaction::finished, this, [ = ] {
             emit(gotUpdates(updates.values()));
@@ -221,8 +228,13 @@ void PackageKitSource::update()
     connect(transaction, &Transaction::errorCode, this, &PackageKitSource::error);
 
     connect(transaction, &Transaction::itemProgress, this, [ = ] (const QString &packageID, Transaction::Status, uint percent) {
-        if (percent <= 100)
-            emit(percentageChanged(updates[packageID], percent));
+        // FIHRI-STOREFIX 2026-12-06 (same class as the details lambda above):
+        // progress may reference an ID that left the map. Guard it.
+        if (percent <= 100) {
+            auto itp = updates.find(packageID);
+            if (itp != updates.end() && itp.value() != nullptr)
+                emit(percentageChanged(itp.value(), percent));
+        }
     });
 
     connect(transaction, &Transaction::finished, this, [ = ] {
