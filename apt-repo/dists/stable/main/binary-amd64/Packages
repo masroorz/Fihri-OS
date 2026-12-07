@@ -403,6 +403,23 @@ Multi-Arch: same
 Homepage: http://www.deepin.org
 Description: An wrapper for developed based on dde-shell plugin system
 
+Package: dde-shell
+Version: 1.0.10-1+canlinux15
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 4598
+Depends: libdde-shell (= 1.0.10-1+canlinux15), libdtk6declarative, libqt6svg6, qml6-module-qt-labs-platform, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qtquick-layouts, qml6-module-qtquick-window, libc6 (>= 2.34), libdtk6core (>= 6.0), libdtk6gui (>= 6.0), libdtk6widget (>= 6.0), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.4.0), libqt6dbus6t64 (>= 6.4.0), libqt6gui6t64 (>= 6.2.0), libqt6qml6 (>= 6.3.0), libqt6quick6 (>= 6.2.0), libqt6waylandclient6 (>= 6.2.2), libqt6waylandcompositor6 (>= 6.2.2), libqt6widgets6t64 (>= 6.1.2), libstdc++6 (>= 13.1), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.2.0), libxcb-ewmh2 (>= 0.4.1), libxcb-icccm4 (>= 0.4.1), libxcb-res0 (>= 1.10), libxcb1, libyaml-cpp0.8 (>= 0.7.0), qt6-base-abi (= 6.4.2)
+Filename: pool/main/dde-shell_1.0.10-1+canlinux15_amd64.deb
+Size: 958206
+MD5sum: a72878c35c9b7e5f2df0ddef7233642b
+SHA1: 214c528eae2a8f47bd48ae4c0ab5746fb3b94dc6
+SHA256: bafc7130dc895656a7f169b8fa83c85214243f87a54f18fdb03e1a2992e2e3e6
+Section: utils
+Priority: optional
+Multi-Arch: same
+Homepage: http://www.deepin.org
+Description: An wrapper for developed based on dde-shell plugin system
+
 Package: dde-shell-example
 Source: dde-shell
 Version: 1.0.10-1+canlinux10
@@ -472,6 +489,25 @@ Size: 38868
 MD5sum: 82e7d558f430fa08638e23a8286ccaa5
 SHA1: 1dec07fd0266027b79b1b1f8f77401a495e3eee2
 SHA256: 268e3dd7cf0689036979ee4b30bed2cb13d00969f8af9cf0b7ff67bbdd360ee4
+Section: utils
+Priority: optional
+Multi-Arch: same
+Homepage: http://www.deepin.org
+Description: DDE Shell example
+ This package contains some plugins based on dde-shell plugin system.
+
+Package: dde-shell-example
+Source: dde-shell
+Version: 1.0.10-1+canlinux15
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 186
+Depends: libdde-shell (= 1.0.10-1+canlinux15), qml6-module-qt-labs-platform, libc6 (>= 2.32), libdtk6core (>= 6.0), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.4.0), libqt6dbus6t64 (>= 6.1.2), libqt6quick6 (>= 6.2.0), libstdc++6 (>= 5)
+Filename: pool/main/dde-shell-example_1.0.10-1+canlinux15_amd64.deb
+Size: 39198
+MD5sum: 68f54d83734b8a0a57b9293622fa1e85
+SHA1: 6842b39bbeb774b8984d2a5ce33044d55bc487d8
+SHA256: 7c33022ae16209ee1e0137cb741902792ea00bf244e7185c196b25b1af37422b
 Section: utils
 Priority: optional
 Multi-Arch: same
@@ -20684,6 +20720,600 @@ Description: Fihri OS 1.0 Service Pack 1
  for the remaining gates.)
 
 Package: fihri-service-pack-1
+Version: 1.5.57
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: curl, ca-certificates, gnupg, dpkg-dev, python3, python3-gi, gir1.2-gtk-3.0, python3-secretstorage, python3-yaml, ntfs-3g, exfatprogs, bluez (>= 5.64), libspa-0.2-bluetooth, pulseaudio-module-bluetooth, network-manager-openvpn, network-manager-l2tp, network-manager-openconnect, network-manager-strongswan, network-manager-vpnc, network-manager-sstp, libkf5itemviews5, libkf5widgetsaddons5, dde-calendar (= 5.9.1-4build2+canlinux1), canlinux-laptop-hotkeys (= 1.0.1)
+Recommends: dcc-network-plugin (>= 2.0.34-1+canlinux1), libdde-network-core (>= 2.0.34-1+canlinux1), fihri-usb-tethering-support (= 1.0.0), ipheth-utils, libimobiledevice-utils, deepin-fcitx5configtool-plugin (>= 6.0.9-0+canlinux1), dde-disk-mount-plugin (>= 6.0.55-0+canlinux1), touchegg (>= 1.1.1), fihri-nvidia-open, fihri-steam-native
+Breaks: fihri-macbook-fixes (<< 1.0.3)
+Replaces: fihri-update-bootstrap (<< 1.1.0), fihri-macbook-support (<< 1.2.5), fihri-macbook-fixes (<< 1.0.3)
+Provides: fihri-update-bootstrap
+Filename: pool/main/fihri-service-pack-1_1.5.57_all.deb
+Size: 4377168
+MD5sum: 49568b24f775808687558d4b21a2e194
+SHA1: 09cdb52ab2403612378446fed370c9f5e4c1ddea
+SHA256: d9fee843904d011210b5343fa5b344f6bc2e6162fa70f58ee6a2bd66cc8ca42d
+Section: admin
+Priority: optional
+Description: Fihri OS 1.0 Service Pack 1
+ 1.5.57 (2026-12-07) - FIHRI-TRAYHIGHLIGHT: the dock hover wash is full-bleed
+ again on every non-app item + component lockstep.
+    - Root cause: the H13 "item-sized wash" change inset the hover rectangle
+      by 8/8/1/1 on 24px tray cells, leaving a 10px-wide vertical capsule —
+      the reported "long oval" highlight behind non-app dock icons. DOCKTIP
+      had repaired only the application plate; every other consumer (tray,
+      quick-panel, launcher, search, clipboard, show-desktop) still used
+      the H13 capsule defaults. CANLINUX-TRAYHIGHLIGHT restores the
+      upstream full-bleed item wash (radius 4 button default, side margins
+      stay configurable per caller); H13 hover colors kept, the fleet
+      NOPLATE app overlay is untouched (app icons carry no plate).
+    - Lockstep (1.5.7 DSHPIN rule): dde-shell, dde-shell-example,
+      libdde-shell and libdde-shell-dev converge as the matched
+      1.0.10-1+canlinux15 set (new deb shas pinned below); postinst + heal
+      + selftest + guard + regress-watch pins moved 14->15; fallback
+      binary+lib pair refreshed to .canlinux15; local pool + bake pins
+      follow; selftest gains 8w (full-bleed wash marker: fails on any
+      canlinux14 payload by construction).
+ 1.5.56 (2026-12-07) - FIHRI-WIFIOFF: a switched-off wireless adapter now keeps the radio off + component lockstep.
+    - Root cause chain: dde-system-daemon 6.0.43-1ubuntu2 (a) never turns the NM
+      radio off on adapter-disable (only a non-persistent device Autoconnect),
+      and (b) its airplane_mode1 recover() forces WirelessEnabled=true at every
+      boot whenever airplane mode is off — so a user-switched-off adapter still
+      connects (the T14 picked wifi despite OFF). CANLINUX-WIFIOFF: the adapter
+      switch drives NM WirelessEnabled (rfkill + persisted state) and boot-time
+      recovery no longer forces the radio on. Verified on the build host
+      (wired route, idle wifi): OFF -> radio disabled + persisted; daemon
+      restart (simulated boot) and NM restart -> stays disabled; ON -> radio on.
+    - Lockstep: dde-system-daemon overlay shipped as dde-system-daemon.canlinux2
+      in the pack (stripped build from this fleet's tree, uidfix retained),
+      sha-compared at install + heal time, stock kept as .distrib via the
+      existing dpkg-divert; postinst + heal blocks restart the daemon;
+      selftest 8v (marker + runtime adapter-OFF/radio-OFF gate, fails on the
+      pre-fix binary by construction); bake carries nothing new (daemon ships
+      in-pool, not in the ISO bake list).
+ . 1.5.55 (2026-12-06) - FIHRI-LPOVAL: the windowed Launchpad is a rectangle again + component lockstep.
+    - Root cause chain: the launchpad is hosted in-process by dde-shell -C DDE
+      (org.deepin.dde.Launcher1 is owned by the shell since boot); the earlier
+      `pkill -x dde-launchpad` never matched a process, so every screenshot was
+      the stale in-memory canlinux7 instance and the clamp was never loaded.
+    - CANLINUX-OVALFIX (dde-launchpad 1.0.10-2+canlinux8): DTK platform theme
+      has no windowRadius backend on this fleet (resolves garbage/huge, radius
+      >= ~330 on the 660-tall frame = full ellipse). DWindow.windowRadius is
+      now clamped to 12 regardless of theme input. Verified live on the T14:
+      fresh shell instance, shown/hidden diff paints 98.4% of the frame with
+      all four inset-34px corners painted (oval: corners unpainted).
+    - Lockstep: version pin and deb sha256
+      (97a788088b45c2fce143935f80badf2828589712fc82eee899ca1df1de2a6945,
+      of the tested canlinux8) updated together in fihri-sp1-apply
+      (canonical map, PKG_SHA256, HOLDS line, and the heal/selftest rewrites
+      incl. both escaped variants), canlinux-dde-heal restore branch,
+      selftest assertion, bake pin; pool carries canlinux8.
+    - Gate: selftest 8u (static OVALFIX marker check - fails on canlinux7 by
+      construction; the runtime mask proof lives in the manual-only
+      canlinux-verify-launchpad-shape, never from guard/heal).
+ . 1.5.54 (2026-12-06) - FIHRI-RDPREACH-SHIP + 8t gate + MAXWATCH closeout.
+    - Reachability probe PACKED (was scp-only): offline target gets
+      "not responding — check it is on" BEFORE FreeRDP launches. No more
+      cryptic dial failures.
+    - Selftest 8t gates RDPNOFULL + RDPREACH markers (both must be present).
+ . 1.5.53 (2026-12-06) - FIHRI-RDPNOFULL-SHIP + catalog-sync + MAXWATCH.
+    - fihri-remote permanent fix PACKED (was scp-only): Maximize NEVER
+      injects a chord; shows the real-hotkey hint. Death-by-Maximize gone
+      structurally (log-verified: hint with NO following session-ended).
+    - 12 promoted recipes ride in the catalog (Heroic/Lutris/OpenRA/
+      code-server/Betterbird/SuperTux/Krita/darktable/Audacity/Kdenlive/
+      LibreOffice/steam-native) — Store-available fleet-wide on install.
+    - fihri-nvidia-open Recommends carried; Touchégg MACPAD + 8s gate carried.
+ . 1.5.52 (2026-12-06) - FIHRI-APIV2-SHIP + open NVIDIA + native Steam.
+    - API panel v2 fleet-wide via apt: Configured-providers list (select +
+      Edit never-echoes + delete), live model picker per provider
+      (cheap-first *, in/out $/1M), manual model add. Vault
+      active/models, backend reads vault ACTIVE selection + logs it.
+      Suite 93/93 (G10b + G11-v2).
+    - Open NVIDIA stack: Nouveau + NVK + firmware auto-installed, CONFLICTS
+      the proprietary stack (no consent prompts, ever). MacBooks boot with
+      working NVIDIA like macOS.
+    - Native Steam: vendor-deb fetch + SHA pin, Proton, open stack only.
+    - 10+ catalog promotions ride along (Heroic/Lutris/OpenRA/code-server/
+      Betterbird/SuperTux/Krita/darktable/Audacity/Kdenlive/LibreOffice/
+      steam-native + MACPAD carry). IRON-1/IRON-3 hold: prova-installs
+      removed, Store-available via feed.
+ . 1.5.51 (2026-12-06) - FIHRI-APIV2: provider list + model picker fleet-wide.
+    - Scrollable Configured-providers list (select + Edit key never-echoes +
+      delete), live model picker per provider (cheap-first *, in/out $/1M),
+      manual model add (validated, survives refresh). Vault active/models,
+      backend reads vault ACTIVE selection, logs provider+model.
+    - Suite 93/93 (G10b + G11-v2). Ships v2 panel/vault/backend + MACPAD
+      profile/autostart/8s gate from 1.5.50.
+ . 1.5.50 (2026-12-06) - FIHRI-MACPAD: macOS-grade trackpad gestures, fleet-wide.
+    - Two-finger pinch in/out = zoom (Ctrl+plus/minus, browsers/viewers/editors).
+    - Three-finger swipe up = overview grid (Super+A), down = show desktop
+      (Super+D), left/right = workspace switch (Ctrl+Alt+Left/Right).
+    - Three-finger tap = middle-click. Four-finger swipes untouched (daemon
+      SwitchWorkspace); four/five-finger taps stay neutralised (GHOSTTAP).
+    - Touchégg (archive 1.1.1) + Fihri profile + autostart launcher; per-user
+      config wins; no touchpad/no touchegg = silent no-op. Smooth: repeat +
+      increase/decrease on pinch for continuous zoom.
+ . 1.5.49 (2026-12-05) - FIHRI-MACSHIFT-IN-SP1: shift-guard moves into SP1.
+    - The shift-guard daemon + unit shipped only in the hw lane package, so
+      SP1's correct purge of that lane (post-1.5.48 absorb) removed the
+      daemon from the MacBook. Now Apple-gated inside SP1 itself
+      (postinst: enable+restart only on Apple hardware; no-op elsewhere).
+    - Also ships: FIHRI-WATCHER timer/service (B1 daily GOL sweep).
+ .
+ 1.5.48 (2026-12-05) - FIHRI-MACROLLUP: fleet-safe heal notify gate + MacBook helpers.
+    - canlinux-dde-heal carries the FIHRI-MACFLICKER line with a missing-guard
+      fallback: a machine without the notify-guard helper still notifies
+      (never silence a legitimate bubble for lack of the helper); the guard
+      no-ops off-Apple. Fixes the host broken-notify path (exit 127).
+    - Ships fihri-macbook-heal-notify-guard 1.0.1 (check-NAME-keyed, one bubble
+      per failing-check-name-set per boot), fihri-macbook-audio-gate,
+      fihri-macbook-seat-users (fleet-safe no-ops off-Apple).
+    - MacBook lane carries fihri-macbook-fixes 1.0.1 + 1.0.2 (shift-guard daemon).
+    - Selftest: MacBook carve-out for the deliberate XF86LaunchB override
+      (both 8k + bare-Super gates honour 95_fihri_macbook override).
+ .
+  1.5.47 (2026-12-04) - FIHRI-BATTSAFE: critical battery shuts down cleanly, fleet-wide.
+    - Stock CriticalPowerAction=HybridSleep at 2% froze Fihri machines (no
+      resume path): "Fixing recursive fault but reboot is needed", forced
+      power-button shutdown. Now PowerOff at 5%: orderly shutdown, journal
+      flushed, filesystems clean.
+    - Ships etc/UPower/UPower.conf.d/50-fihri-battsafe.conf (PowerOff at 5%,
+      critical 10%, low 20%) + DDE defaults percentage-action=5 /
+      percentage-critical=10 (20% professional warning untouched) + postinst
+      repair of stale HybridSleep lines + selftest 8r (4 gates, fails on
+      1.5.46). Guard FAIL=0, audit clean.
+    - Catalog now 12 recipes: 7 prebuilt (qview, revpdf, scrcpy, xournalpp,
+      buzz + fetcher-wrappers vscodium/onlyoffice +fihri4), endless-sky apt,
+      opend2k external, nomacs/zed recipe-blocked (documented), Teams
+      guided-only (G2 template: presence-check, vendor link, never repackage).
+    - Backend gains step_guided (NEEDS_VENDOR_INSTALL rc=4) + DEP-11 meta
+      fallback (dep11_desktop_id + vendored vendor icons; 8 docs, clean IDs).
+    - Suite 44/44 (G6 covers all 12). Guard FAIL=0, audit clean.
+    - Ships fihri-llm-diagnose (single bounded CanRouter call, constrained ACTION reply, adversarial rejects, vault key memory-only+wiped, playbook-draft.yml human-gated) + fihri-error-classes (12 failure classes) + step_build table-first retry loop.
+    - 8p extended: all 7 backend helpers, all 7 catalog recipes, vault/orphan/panel/dep11/updater gates. Guard FAIL=0, audit clean.
+ .
+  1.5.44 (2026-12-04) - FIHRI-2E1: vault selftest + table-first AI retries.
+    - Ships fihri-vault-selftest (throwaway keyring round-trip, never hangs,
+      never real vault) + fihri-error-classes (12 failure classes: missing
+      -dev, cmake, Qt5/6, qmake/meson, rust, SDL-fetch, icon/desktop, FUSE,
+      GL, sandbox-netns, opencv-mobile) + step_build bounded retry loop.
+    - 8p gains vault-harness gate; suite 22/22. Guard FAIL=0, audit clean.
+ .
+  1.5.43 (2026-12-04) - FIHRI-STORESURFACE: Store lists prebuilts, Center offers them.
+    - Ships fihri-store-ai (Gtk vault-backed API panel + launcher entry),
+      fihri-dep11 (feed DEP-11 + icons publisher input), Gtk/gi deps.
+    - Update Center App Store join: FIHRI-APPSLANE lane cache (apt files +
+      feed fallback) + MULTILINE fix for Name/Icon/desktop-id (was raw IDs).
+    - Feed: apps/dep11/* published + signed (Store lists qview/revpdf by
+      name+icon). Gate: 8p extended (panel, dep11, updater host). Guard FAIL=0.
+ .
+  1.5.42 (2026-12-04) - FIHRI-DISKPRIV: disks open, lock screen stays silent.
+    - Housekeeping nvme0n1p4 hidden via udev UDISKS_IGNORE (UUID-pinned, never
+      offered, never prompts). Lock-screen silence: mount auth denied without
+      dialog while dde-lock runs. One unlock per session for entitled volumes
+      (session-mounts user unit + polkit rule); BitLocker stays explain-only.
+      NTFS/exFAT read stack as deps (ntfs-3g, exfatprogs).
+    - Gate: selftest 8q (rule present, silence rule active, lane mounted once,
+      BitLocker explanatory state). Guard FAIL=0, audit clean.
+ .
+  1.5.41 (2026-12-04) - FIHRI-SMARTSTORE: backend goes live.
+    - Ships fihri-app-install (real apt→prebuilt→bwrap pipeline, dpkg-audit
+      verify), fihri-bwrap-build, fihri-ai-vault, fihri-space-preflight,
+      fihri-build-reaper + /etc/fihri/smart-store/catalog (qview, revpdf,
+      nomacs recipes) + fihri-apps.list lane + hourly reaper timer.
+    - Depends: python3-secretstorage, python3-yaml. Selftest 8p gates
+      helpers, compiles, catalog, recipes, lane, timer, vault dep and a live
+      planted-orphan reap. Guard FAIL=0, audit clean.
+ .
+  1.5.40 (2026-12-04) - FIHRI-GHOSTTAP: the real ghost was the touchpad tap.
+    - Golden-VM proven (Deepin 25, zero ghost complaints): launcher IS bare
+      Super_L/R by design; the VM has NO 4/5-finger tap Launcher bindings.
+      1.5.39 blamed the wrong trigger (kwin Meta= line, absent on golden)
+      while leaving the taps golden lacks. Fix: gesture.json tap/4+tap/5
+      actions neutralised (no-op + note, 3-finger swipes untouched), kwin
+      Meta= restored where 1.5.39 commented it, gsettings default back to
+      golden's Super_L/R + Super+A/Alt+F2 alternates.
+    - Gate: selftest 8o rewritten (no Launcher1 in gestures, marker, kwin
+      present, bare-Super in defaults). Guard FAIL=0, audit clean.
+ .
+  1.5.39 (2026-12-03) - FIHRI-GHOSTLAUNCH + keyword search, second pass.
+    - Ghost windowed-Launcher (user: "opens as I type"): the T14 runs the
+      windowed frame, whose Toggle() has FIVE callers. GHOSTKEY2 removed the
+      gsettings bare-Super grab; the kwin [ModifierOnlyShortcuts] Meta= line
+      (deepin-kwin-data) survived it — a thumb-area/bounced Super_L release
+      fires Toggle with no deliberate press. Fix (1.0i): comment the Meta=
+      Toggle line out in /etc/xdg/deepin-kwinrc, skel and every home (backed
+      up); Super+A/Alt+F2 stay the deliberate chords. Gate: new selftest 8o
+      (system kwinrc unbound, marker present, no bare-Super grab).
+    - Keyword search, second pass: Files, Browser, Store, Monitor, Recorder,
+      Calculator, Terminal, Music, Movie, Reader, Editor, Calendar overlays
+      (vendor tokens unioned, never replaced). 8k asserts all 15 overlays +
+      one keyword per family. Grand Search needs no separate fix — the proxy
+      opens the same Launchpad, so both surfaces share this path.
+    - Gate: selftest 8k + 8o green, guard FAIL=0, audit clean.
+ .
+  1.5.38 (2026-12-03) - FIHRI-MIMEICON: Save-As file icons are no longer white/blank.
+    - Root cause: GtkFileChooser in the dark session asks *-symbolic mimetype icons first; bloom ships ZERO symbolic mimetypes, Papirus/symbolic only 27 names — octet-stream/markdown/x-generic miss everywhere. Fix: canlinux-mime-icons links every bloom mimetype as -symbolic + mirrors into hicolor + generic fallbacks (idempotent, cache refreshed). Proven live: zenity Save-As screenshot shows the Markdown icon again.
+    - Gate: selftest 8n (helper, 3 symbolic links, Gtk lookup via organic-glass). Guard FAIL=0, audit clean.
+ .
+  1.5.37 (2026-12-03) - FIHRI-SBENROLL: Secure Boot driver-key enrollment in one click, no terminal.
+    - Ships /usr/local/sbin/fihri-mok-enroll (zenity-guided: one-time password -> mokutil --import -> reboot prompt -> blue Enroll MOK screen) + NoDisplay launcher. Update Center Secure Boot card gains an Enroll driver key button (only when sb enabled + key not enrolled, never auto-runs, re-probes warn->ok on exit). Details pane keeps the 3 blue-screen steps as manual fallback.
+    - Gate: selftest 8m (helper installed, --dry-run headless e2e, launcher, Update Center button). QEMU OVMF Secure Boot e2e proves the flow on an un-enrolled VM; host/T14 never enter the un-enrolled path.
+ .
+  1.5.36 (2026-12-03) - FIHRI-HWDRV: every machine auto-picks its hardware driver pack from GitHub.
+    - All 8 hw-<profile> suites now carry real payloads: apple-macbook 1.2.5 (NEW Recommends: nvidia-driver-470 + fihri-nv470-install SHA-pinned release-assets fetcher, Secure Boot MOK note), lenovo-thinkpad 1.0.1 (DisplayLink 17e9 quirk), lenovo-other/dell/hp/asus/generic-laptop/desktop 1.0.0 (DMI-gated, safe no-op elsewhere). postinst already enables exactly ONE hw-<profile>.list per machine (1.5.17 HWPROF), so Update Center offers only its own hardware drivers.
+    - NVIDIA 470 stays release-assets-only (nv470-stack-20261127, 21 debs, 470.256.02; libnvidia-gl-470 151MB exceeds the 100MB git cap) — installed on demand via fihri-nv470-install with SHA pins, never silently.
+    - Gate: guard FAIL=0, selftest 0 fail, apt-cache policy shows hw-suite candidate, Update Center For-this-computer section renders.
+  — update feed, P1 parity, network, dock, launcher and visual fixes
+  1.5.35 (2026-12-02) - FIHRI-STOREICON-FIX: icon fallback discovers uncached names itself (T14 had no trace file, postinst was a no-op there).
+  1.5.34 (2026-12-02) - FIHRI-UPDAPP + FIHRI-STOREICON: Update Center covers App Store updates; App Store icons fixed.
+    - Root cause (Update Center): upgradable_list() is python-apt only and plan_rows() only knew CryptPad/ElixirOffice app rows — AppStream desktop-applications never joined, so Store updates appeared as bare pkg rows or not at all. Fix: read_appstream_cache() parses DEP-11 yaml, plan_appstore_section() joins rows->apps, plan renders "App Store (N)" with app names, same pkexec argv, default-checked. Kind appstore added to _CHECKABLE_KINDS.
+    - Root cause (icons): dde-store looks up QIcon::fromTheme first against bloom; 101 traced names miss bloom but exist in /var/lib/swcatalog/icons. Fix: canlinux-store-icons links <name>.png into hicolor/64x64 + refreshes caches (idempotent, never overwrites). Gates: new test-updater-appstore-1534.py 17/17, updater-1521 41/41.
+  1.5.33 (2026-12-02) - CANLINUX-VMFAST: Set Wallpaper now applies instantly like the Deepin 25 VM (~150ms vs ~1s).
+    - Root cause: 1.5.32 fanned out 6+ async D-Bus calls (SetCurrentWorkspace + per-monitor current + SetWorkspace 1..count on every output), emitting 6x Changed bursts that desktop-edge serializes while dde-wallpaper-bridge needs ~1s to mirror wrap picture-uri. VM proves one sync SetCurrentWorkspaceBackgroundForMonitor(uri, currentMonitor) suffices (daemon 0.2ms, Changed ~30ms, round-trip 138-175ms; desktop-core reads Appearance1 directly).
+    - Fix: picker defaults to single sync current-ws write + immediate gsettings wrap mirror in-process (desktop-edge repaints ~50ms); allWorkspaces=true flag keeps fan-out. Selftest 8h gains CANLINUX-VMFAST gate.
+    - Gate: host single-write + wrap round-trip 150ms, VM 175ms, selftest 8h green, guard FAIL=0, audit clean.
+  1.5.32 (2026-12-02) - CANLINUX-WPFIX2: Set Wallpaper clicks actually change the wallpaper now (reversed D-Bus args + 0-based workspace rows fixed at the source).
+    - Root cause, proven against the daemon source (dde-appearance 1.1.33 dbus/org.deepin.dde.Appearance1.xml + appearance1.cpp + appearancemanager.cpp): SetCurrentWorkspaceBackgroundForMonitor takes (s uri, s strMonitorName) and SetWorkspaceBackgroundForMonitor takes (i index, s strMonitorName, s uri), with a 1-based workspace store (doUpdateWallpaperURIs loops idx=1..count, PhaseWallPaper wpIndex "<idx>+<monitor>"). The picker called (monitor, uri) and wrote rows 0..count-1, so every click silently landed in a poisoned store row ("file://<monitor>" as uri, "N+file://<uri>" as wpIndex) plus a dead "0+<monitor>" row the daemon never paints. Live proof: (uri,monitor) changes vs (monitor,uri) does not.
+    - Fix: applyWallpaper now calls SetCurrentWorkspaceBackgroundForMonitor(uri, m) and SetWorkspaceBackgroundForMonitor(i, m, uri) for i=1..count on every output (KWin count, fallback 4); build marker 20261202. Selftest 8h wording corrected to the daemon source.
+    - Gate: live busctl round-trip on host (ws1..4 read back the written URI, current-background agrees), selftest 8h green, guard FAIL=0, audit clean.
+  1.5.31 (2026-12-01) - FIHRI-RECENT-LAND: Remote Work recents now include RDP and VMware alongside Citrix - and they persist across logons.
+    - Root cause of "only Citrix shows up": record_recent existed but had exactly one caller (migrate_recents), migrate_recents had zero callers, and recent_rows was never rendered on the landing page. The RDP success path _rdp_done(ok=True) never recorded; the only reason Citrix appeared is the one-time email->citrix migration seed.
+    - Fix: record_recent + save_config on all three success paths: Citrix (_connect_done fast-path, email/store/url->citrix), VMware (on_open_horizon, kind=horizon), RDP (_rdp_done(ok=True), kind=rdp, label=host). Recents render first on the landing/accounts page (MRU, capped at 12, de-duplicated on kind|value, Recent badge + humanized time + one-click reconnect via on_recent_connect: RDP prefills and routes, Horizon routes, Citrix reuses the account path or falls back to install flow). Migration seeds pre-feature accounts and repairs legacy null store_url in place (T14 za.masror@tc.gc.ca case: null -> ""), then sets recents_migrated.
+    - Gate: pure-function suite 37/37 (31 pre-existing + 6 new: null survival, seeding, one-shot, RDP write+render).
+  1.5.30 (2026-12-01) - CANLINUX-KEYSD: the post-install tray-icon wipe is fixed at the source - the FIHRI-KEYS dde-session-daemon restart is now scoped per-user and only runs for real seat sessions.
+    - Journal-proven root cause of the recurring post-transaction selftest FAIL ("update icon missing from the dock") on BOTH the 1.5.28 and 1.5.29 installs: pgrep -x dde-session-dae WITHOUT -u returned the seat0 user's (students) daemon while the user loop was iterating the non-graphical agent account, so the daemon that HOSTS org.kde.StatusNotifierWatcher was killed and restarted in the wrong session - every tray registration of the real desktop was silently dropped (the log shows "items now: none" for that user at 11:37:24 while students lost its :1.906/:1.908 registrations at the same moment).
+    - Fix: pgrep -u "$_kuid" for the kill, plus a loginctl seat-session guard so accounts without a graphical session on a seat are skipped entirely (no daemon start on someone else's DISPLAY, no watcher churn). The selftest SNI check gains a bounded 3 x 5 s retry (CANLINUX-SNIRETRY) so legitimate re-registration lag after a watcher restart is no longer reported as a missing icon; a genuinely absent icon still FAILs.
+    - No other behaviour changes in this pack: keybinding migration result, keeper payload and all component pins are identical to 1.5.29.
+  1.5.29 (2026-12-01) - FIHRI-SHOTCLIP v2: the paste window is closed - the keeper now takes clipboard ownership IMMEDIATELY after snapshotting a screenshot instead of waiting for the clipboard manager to drop it.
+    - Proof from the field log (T14, 11:21-11:23, real user Print-key shots): the recorder copies the image, then the DDE clipboard manager re-takes ownership and strips image/png a few seconds later. v1 re-asserted only after that loss event - leaving a 1-7 second window where Ctrl+V had nothing, which is why the user's test still failed moments after a capture.
+    - v2 adopts the image the moment it appears, then 150 ms later claims ownership itself (same bytes, image/png + image/bmp etc. via Qt). A pixel-hash key makes each screenshot a bounded handoff (max 3 pushes per image): the keeper re-asserts if the manager strips it again, then goes passive - no ownership ping-pong war (verified: exactly 2 pushes after the daemon's first strip, then silence). A 1 s watchdog covers missed change events. The 3-second post-capture grace classifies fast manager debris correctly; a deliberate text/URL/HTML copy still wins and is never stomped.
+    - Measured: pasteable within 1.2 s on the host and 3.7 s on the dual-monitor T14 (that time is dominated by the recorder itself producing the 1.7 MB shot; the keeper pushes 150 ms after it lands) and still pasteable 10 s later on both, owner=self.
+    - Same file paths and unit; postinst/selftest tags move to [SP1-1.5.29]/shotclip-SP1-1.5.29. Volatility unchanged (memory-only).
+  1.5.28 (2026-12-01) - FIHRI-SHOTCLIP: the screenshot stays in the clipboard, pastes into Word/ElixirOffice, and is gone after a reboot - exactly as specified.
+    - Measured live on the T14: deepin-screen-recorder copies the image to CLIPBOARD and then exits. X11 clipboard content dies with its owner, and the clipboard manager did not adopt it - 4 seconds after a capture the clipboard had ZERO targets and ZERO bytes. That is the reported "screenshots are not saved to Clipboard - cannot paste anywhere because it doesn't exist". The host's daemon sometimes kept it, so behaviour differed machine to machine (both states measured, not assumed).
+    - Fix: canlinux-screenshot-clip, a small resident per-session keeper (Qt6 core/gui/dbus - no new runtime deps). It watches CLIPBOARD, snapshots the last image (PNG) in memory, and re-asserts it when the clipboard loses the image (owner death, manager drop). It NEVER overrides a deliberate text/URL/HTML copy - the user's fresh copy wins and is left alone. It also listens to the recorder's own Done(path) signal and clips the finished file, and offers GrabFullscreen()/ClipFile() on org.canlinux.ScreenshotClip1 for scripts and instant-capture wiring.
+    - Volatile by construction: the keeper holds the image in RAM only; logout/reboot clears it. Saved screenshot files stay where the recorder puts them. Nothing vendor is patched, no keybinding or D-Bus name changes; Print/Shift+Print/Alt+Print behave as today, the keeper only guarantees the image survives them.
+    - Gate: E2E 7/7 on host AND T14 (instant shot -> image/png on clipboard; recorder shot + owner killed mid-life - the exact failure repro -> surviving data is a real PNG; text copy not stomped; D-Bus Status answers). Selftest 8l adds 6 checks (+1 skip headless) that FAIL on 1.5.27 by construction (binary absent).
+  1.5.27 (2026-12-01) - FIHRI-SEARCHKW: Launchpad search finally reads what a person types, and the component pin moves to dde-launchpad 1.0.10-2+canlinux7 in lockstep.
+    - Two stacked bugs made search useless. (1) The model never carried the descriptive fields: AppsModel is fed by AppMgr over D-Bus, which publishes only id/name/displayName/iconName/categories - there were no Comment/GenericName/Keywords/Exec roles to match against. (2) SearchFilterProxyModel::filterAcceptsRow matched Qt::DisplayRole, NameRole, the pinyin transliteration and the jianpin only. So typing excel, word, pdf, remote, citrix, vmware, vpn, printer or wallpaper could not hit anything, however the entry was written. This is also why Grand Search looked broken: /usr/local/sbin/canlinux-search-proxy just opens the Launchpad, so both surfaces share this one code path.
+    - Fixed: AppItem gains Comment/GenericName/Keywords/Exec roles (inserted before ModelExtendedRole, which is pinned at 0x1000, so no existing role number moves), filled from the resolved desktop entry via AppInfo::fullPathByDesktopId - which already honours XDG precedence, so an overlay wins without editing any vendor file. The filter consults them for queries of 2+ characters (a one-letter query would match half the keyword lists in the system). lessThan() now ranks name-prefix > name > generic name > descriptive text, and reproduces the previous display-name-descending order exactly when the query is empty. Only SearchFilterProxyModel changed: the main grid runs on SortProxyModel/MultipageSortFilterProxyModel, so icons, folders, pins and the recent/frequent pages are untouched.
+    - Keyword overlays (fihri-desktop-keywords, run from the postinst, idempotent): ElixirOffice gets word/excel/powerpoint/document/spreadsheet/pdf/office (this fleet has no LibreOffice, so ElixirOffice IS the office suite), the Control Center gets wallpaper/bluetooth/vpn/network/settings (where those features actually live), canlinux-quickaction gets quick/action/widgets/panel. Entries that already carry good keywords were left alone (fihri-remote: citrix/vmware/rdp/horizon; canlinux-updater: update/upgrade/security; fihri-printer-setup: printer/cups/ipp), and NoDisplay entries (fihri-citrix-launch, canlinux-launcher, citrixapp) need none because they never appear in the grid.
+    - Lockstep, the lesson from the 1.5.15 stale-SHA incident: the version pin AND the sha256 (5d74b6e8da994429b42dd6216343013ee6b441e95efdcd114e58b4575d61d2fd, of the cleanly rebuilt canlinux7) were updated together in fihri-sp1-apply (canonical map, PKG_SHA256, payload line, and the regex/string rewrites that regenerate heal and selftest), canlinux-dde-heal's restore branch, and the selftest assertion. The escaped variants were missed by a first pass and caught on audit - that drift class is what caused the T14 heal-loop incident. Unrelated canlinux6 references (dde-tray-loader DARKDOCK/TTFIX comments, the 1.5.15 changelog) were deliberately NOT touched.
+    - Gate: selftest section 8k (dde-launchpad version, the role table present in the installed plugin .so, the overlay generator installed, each expected overlay, and excel/wallpaper being searchable) - all FAIL on canlinux6 / 1.5.26 by construction. Live gate on the T14: the query battery in both the Launchpad search box and Shift+space.
+  1.5.26 (2026-12-01) - the update icon regression that 1.5.25 introduced, found by the selftest and fixed, plus a tray check that can no longer lie either way.
+    - What broke: 1.5.25 restarts dde-session-daemon so the migrated keybindings are read without a logout. That daemon also hosts org.kde.StatusNotifierWatcher - so every tray icon loses its registration when it restarts. The postinst did restart the update tray afterwards, but on the ThinkPad the tray came back up 31 s BEFORE the watcher host did (tray 00:47:05, watcher 00:47:36), so the registration went nowhere and the Fihri update icon silently disappeared from the dock. The restart result was also hidden behind '|| true'.
+    - Fixed: the postinst now waits (bounded, 10 x 1 s) for org.kde.StatusNotifierWatcher to be back on the bus, THEN restarts canlinux-update-tray, and prints the registered items it can see instead of swallowing the outcome. Verified on the T14: after a correct restart the watcher lists the tray item alongside fcitx5's.
+    - The selftest check itself had two bugs, both found while chasing this: (1) it derived the indicator's bus name from a uid-blind 'pgrep -o -x canlinux-update', which on a box with two graphical sessions can pick the OTHER user's process and report a living icon as dead; (2) it assumed the item is published on the process's primary connection - the ThinkPad tray process owns :1.284 but registers on a different connection. The check now asks the correct question: for each registered item, which PID owns that connection, and is that PID a canlinux-update process. A missing icon is reported as a FAIL (not a skip), which is what caught this regression.
+    - Gate: host and T14 selftest must both be 0 fail with the tray check passing on the real connection layout; canlinux-dde-heal must exit 0 (no failed unit, system not degraded).
+  1.5.25 (2026-12-01) - CANLINUX-WPWS: Set Wallpaper now changes the wallpaper you are looking at. The user was right and my earlier "verified live" claim was wrong - here is why.
+    - Root cause: dde-desktop paints the workspace row indexed by X11 (_NET_CURRENT_DESKTOP, 0-based), but the picker took its index from com.deepin.wm.GetCurrentWorkspace(), which returns the 1-based workspace NUMBER. Measured on the ThinkPad: X11 said 0, the wm module said 1. So every click wrote the NEXT workspace's row and the visible row was never touched. The picker's own startup log even printed "ws 1" while the panel sat on workspace 0.
+    - Why nobody caught it, including me: the daemon's "current" getters (GetCurrentWorkspaceBackground / GetCurrentWorkspaceBackgroundForMonitor) use the SAME off-by-one, so they reported the new picture after every click, and the lock screen - which reads through those getters - showed it too. Both my verification and the 1.5.22 note were satisfied by the wrong row. The store makes it explicit: the daemon persists the visible wallpaper under the "0+<monitor>" row, and 1+/2+/3+/4+ are the other workspaces.
+    - Fix: the picker now writes EVERY workspace row 0..count-1 on every output (count from org.kde.KWin VirtualDesktopManager.count, fallback 4), plus SetCurrentWorkspaceBackground and the per-monitor current setters. That removes any dependence on which convention a consumer uses, and matches Ubuntu, which has one wallpaper for all workspaces. Verified on the T14: after applying, ws0/ws1/ws2/ws3 all returned the chosen picture (before the fix only ws1 changed); every row was restored to its original afterwards, and the slideshow policy was confirmed empty ("never"), so nothing changes by itself.
+    - Also in this build: the cc-bridge now restarts dde-session-daemon after migrating keybindings (that daemon only reads its bindings at start - proven on the T14, where Super+C / Super+V / Ctrl+Alt+grave / Alt+F2 started working the moment it was restarted).
+    - Gate: selftest 8h gains a CANLINUX-WPWS marker assertion that fails on 1.5.24 (the old binary contains no such marker: 0 matches vs 1), and the live gate is the ws0 row plus a screenshot of the panel - not the daemon's "current" getter.
+  1.5.24 (2026-11-30) - FIHRI-KEYS + CANLINUX-LOCKGRAB: the keyboard works like Ubuntu, and the machine stops typing chords behind your back.
+    - FIHRI-KEYS (item 5). Measured on the ThinkPad: NO key opened the Launchpad. Two independent reasons: GHOSTKEY2 (1.5.8) removed the single-key Super grab - correct, a bouncing laptop matrix can "tap" Super - but left launcher EMPTY instead of replacing it with a chord; and Super+A was already the window exposé (ExposeAll=Meta+A in the user's own kglobalshortcutsrc). Now: launcher = <Super>A plus <Alt>F2 (Ubuntu's app grid and run box; dde-launchpad has a search field, so Alt+F2 lands on type-to-run), terminal-quake moves off Alt+F2 to <Control><Alt>grave (verified free - no default in the schema uses grave), notification-centre = <Super>V with the clipboard history kept reachable on <Super>C, Print opens the interactive screenshot UI while <Control><Alt>A is KEPT (additive), Shift+Print is the instant full-screen shot, and kwin gains Super+H minimize, Super+Up maximize/restore (KWin's Maximize is a toggle; there is no "Window Restore" action in libdeepin-kwin, verified, so none was invented), Super+Page_Up/Page_Down workspaces, Super+Shift+Page_Up/Page_Down move the window, Super+Shift+Left/Right move to the other screen, and the stray Meta+7/8/9 desktop leftovers are unbound. Ctrl+Alt+T, Super+L, Super+E, Alt+Tab, Alt+F4, Shift+Space and the screenshot family that already worked are unchanged.
+    - Delivered as SYSTEM DEFAULTS (gschema override) plus a per-user migration that rewrites ONLY values still holding a known stock/SP1-written binding - a key a user chose themselves is never touched, and a user with no explicit value is left on the default rather than pinned. /etc/xdg/kglobalshortcutsrc belongs to deepin-kwin-data, so it is patched IN PLACE (system copy, /etc/skel and every existing home), each file backed up as *.bak-keys-<timestamp> first - the same mechanism the 1.5.0/1.5.7 blocks already use, never a shipped file dpkg would refuse to overwrite.
+    - CANLINUX-LOCKGRAB (found while measuring this item): the input watchdog was still injecting Ctrl+Alt+KP_Divide - 36 "grab-release" injections in 20 minutes on the T14, one every ~20 s, all of them while the screen was LOCKED. Cause: dde-lock legitimately holds a keyboard grab for its whole life, so the "stuck grab" test was true on every cycle; GHOSTFIX (1.5.8) made the injection conditional but could not know about a grab that is meant to be held. Releasing the lock screen's grab is also an input-security question, not a UX one. The watchdog now never injects while dde-lock is running (logind LockedHint stays "no" while locked on this build and SessionManager1 has no IsLocked method - both verified, so the process is the signal), logs the skip once per lock, and gives up after two deliberate releases instead of hammering a legitimate grab forever. The original purpose is intact: a grab still stuck after unlock is caught by the next cycle. Bare Super therefore stays unbound in this pack - it can be reconsidered only once the recorder is measured quiet.
+    - Gate: selftest section 8i (13 assertions: the six migrated defaults, terminal unchanged, ExposeAll freed, Super+H present, Super+Page_Down present, no Meta+7 leftover, watchdog marker + lock test) - all FAIL on 1.5.23 by construction. Live on the T14: every row exercised with xdotool.
+  1.5.23 (2026-11-30) - FIHRI-UPDUI: the Update Center window shows its own content again. This was the real root cause of the original report ("it is not allowing me to install the updates") and it was NOT in any of the places the earlier analysis looked:
+    - FIHRI-UPDHIST (2026-11-28, shipped in 1.5.20 / 1.5.21 / 1.5.22) created the two-page Gtk.Stack (Available Updates / Recently Updated), added both pages to it and placed only the StackSwitcher in the headerbar - the stack itself was never packed into the window's box. The package list, the details pane, the installation output and the Install / Close / Check-for-updates buttons therefore had NO PARENT: show_all() could not reach them, and the window opened showing only the header, the subtitle and the tabs. The model behind it was always correct (113 rows, "Install selected (97)") - which is precisely why every headless test passed while the real window was empty: the suites asserted the model and never the widget tree.
+    - Proven on both machines: the same file rendered empty on the host and on the ThinkPad under 1.5.21 AND 1.5.22 (A/B capture), and renders fully after this one-line pack - ticked rows under "Security Updates (1)" / "Other Updates (96)", footer "97 of 100 selected (download size 273.4MiB)", Details pane, Installation output expander and the blue "Install selected (97)" button.
+    - Gate: .tasks/test-updater-1521.py now asserts the widget tree, not just the model (stack inside the window, list visible, Install + Select-all visible, paned actually allocated) - 4 checks that FAIL on 1.5.22 by construction and pass on 1.5.23.
+  1.5.22 (2026-11-30) - FIHRI-UPDALL + FIHRI-WPFIX + FIHRI-SILENT: the three things the ThinkPad field report named - the Update Center opens ready to install, Set Wallpaper actually changes the wallpaper on the screen you are looking at, and the click/notification chime is quiet by default.
+    - Every installable update is ticked by default (Windows Update style). On the live ThinkPad the list is 39 rows (35 installable) but only the one pending security row (rsyslog) came pre-ticked, so the primary button read "Install selected (1)" — which users correctly reported as "it is not allowing me to install the updates". The window now opens as "Install selected (35)" and pressing Install runs the full transaction.
+    - Nothing else about the selection policy changed, on purpose: application updates (CryptPad / ElixirOffice) and Steam remain OPT-IN (the no-unattended-apply rule), held-back candidates / Secure Boot / hardware-profile rows remain honest non-selectable info (1.5.21), Select-all clears and restores, and a user who unticks things keeps their choice across a background refresh.
+    - Gate: the offscreen-GTK suite (.tasks/test-updater-1521.py) now asserts the new open state — all installable rows ticked at open, Install enabled at open, no informational row ticked, and the Select-all round trip (clears then re-selects).
+    - FIHRI-WPFIX (wallpaper, live T14 evidence): "Set Wallpaper" and Personalization -> Wallpaper opened the picker, a tile was clicked, and the wallpaper on the screen in use never changed. A D-Bus trace of the shipped binary names the cause: the picker applied to org.deepin.dde.Display1.ListOutputNames()[0], which on the docked ThinkPad is the DisplayLink output DP-1 while the user works on the built-in eDP-1 - and that call does not even return a stable output order between invocations, so "the first output" is not a fixed target. The picker now writes the (monitor, background) trio to EVERY output, in the order the interface's own getter documents (GetCurrentWorkspaceBackgroundForMonitor(s monitor) -> s background). Verified live on the T14: after real tile clicks, GetCurrentWorkspaceBackgroundForMonitor returns the chosen URI on BOTH DP-1 and eDP-1, all 50 Set calls the new binary made were in the correct argument order, and the value survives a dde-appearance restart. The per-click system notification (which is what played the DDE "message" chime, and duplicated the in-window "Set successfully" toast) is gone - CANLINUX-WPSILENT.
+    - CANLINUX-PICKERLOG (cc-bridge): the bridge launched the picker with stdout/stderr=DEVNULL, so every failure mode of the child was thrown away and "it opened and did nothing" was unfalsifiable. The picker's output now goes to the journal (the system journal on this fleet - these machines have no user journal) together with the launch pid and the exit code, and a missing or non-executable binary is reported instead of silently falling back to the CC personalization page.
+    - FIHRI-SILENT (notification noise): ships usr/share/glib-2.0/schemas/90-fihri-os.gschema.override so the message / device-added / device-removed / power-plug / power-unplug sound effects default to OFF, and the postinst compiles it (glib-compile-schemas, guarded, never fatal). These are SYSTEM DEFAULTS only: the master sound-effect switch stays as upstream ships it, every switch remains editable in Control Center -> Sound -> Sound Effects, and any value a user has already touched in their own dconf database still wins.
+    - Gate for this pack: .tasks/test-updater-1521.py 37/37 for the new open state, and selftest section 8h (9 assertions: picker WPMON/WPSILENT build markers, bridge PICKERLOG marker, override present, the five compiled sound-effect defaults) - all of which FAIL on 1.5.21 by construction, plus live wallpaper screenshots on the T14.
+  1.5.21 (2026-11-30) - FIHRI-UPDINST: the Update Center can install updates again. Root cause of the "pressing Install does nothing" report, proven on the live host and the T14:
+    - The 1.5.12 held-back note rows ("hplip-data (held back with hplip)") were appended to the package list and rendered as ORDINARY CHECKABLE rows. Any selection containing one — Select-all always does — reached build_install_argv() with a name valid_pkg_name() rejects, raised, and on_install wrote "install refused" into the COLLAPSED output pane and returned. Live proof (both machines): upgradable_list() returned 39 rows / 4 invalid names and build_install_argv(all) raised ValueError. Held-back candidates now render as an explicit non-selectable "Held back (N)" section with a details-pane explanation of the pin.
+    - _CHECKABLE_KINDS (pkg/app/driver/steam) is now an ALLOWLIST: the Secure Boot card, the hardware-profile row and the driver-status row no longer carry a checkbox, no longer inflate "N of M", and can never reach the apt argv (ticking one used to light up Install and then refuse with "no packages selected" — again invisibly).
+    - Select-all reaches "all" and clears again: the tristate compared ticked PACKAGES against ALL model rows, so with the Secure Boot / hardware rows present it could never be satisfied.
+    - Every refusal now expands the Installation output pane AND raises a dialog. Nothing a user is blocked on is silently swallowed.
+    - refresh_list() preserves the user's ticks: the async driver scan landing, the automatic feed check at open and any external dpkg change used to wipe the selection out from under them.
+    - _poll_dpkg_changes called a self.refresh_tray_state() method that has never existed (AttributeError swallowed by the bare except) so the tray badge went stale after terminal transactions; it calls the real function now.
+    - Gate: /home/ubuntu/.tasks/test-updater-1521.py — 34/34 (14 pure install-path + 20 real offscreen GTK window checks). The SAME suite fails the 1.5.20 updater with the exact reported error, so this cannot silently regress again.
+  1.5.20 (2026-11-29) - Wrong-hardware update leak closed at the root.
+   - FIHRI-HWPROF2: the postinst no longer stages the embedded Apple payload into the local apt pool on non-Apple machines (the pool IS an apt source — the staged copy reappeared as an Update Center "fihri-macbook-support 1.2.4" offer on the ThinkPad even after manual cleanup). Staging is now gated on profile=apple-macbook, and on non-Apple hardware any legacy staged copy is REMOVED and the local index regenerated (self-heal on upgrade).
+  1.5.19 (2026-11-29) - Boot hygiene: the last two "degraded" sources fixed for every machine and fresh ISO install.
+   - FIHRI-CLAMD: etc/tmpfiles.d/fihri-clamav.conf creates /var/tmp/clamav (1777 clamav) — clamav-daemon 1.5.x exited at every boot with "TemporaryDirectory /var/tmp/clamav does not exist" on the T14; the daemon is now active and the unit no longer fails boot.
+   - FIHRI-CASPER: casper-md5check.service is masked (shipped /dev/null symlink) — machines installed FROM the live ISO ran the live-media checksum service every boot and failed it (no live media present), leaving systemd degraded on every fresh install.
+  1.5.18 (2026-11-29) - BT power-on hardened against the bluez-during-install race.
+   - CANLINUX-BTFIX2: fihri-bt-power-on now retries the power-on sequence up to 3 times and re-checks Powered before failing — a boot/install-time bluez restart race no longer leaves the adapter down and systemd "degraded" (observed live at the 1.5.17 install on host + T14: transient failure, no retry, degraded until the next udev event).
+  1.5.17 (2026-11-29) - Defect #8 fixed (BT power-on no longer hangs at boot); apt boot catch-up removed; hardware-profile suites wired.
+   - CANLINUX-BTFIX: fihri-bt-power-on rewritten — short-circuits when the adapter is already Powered (busctl get-property), powers on via a pure D-Bus set-property, btmgmt only as a stdin-closed last resort. The old path hung under the unit's stdin=null context (btmgmt interactive loop / bluetoothctl agent) and died at TimeoutStartSec=15 on EVERY boot (host + T14), leaving systemd degraded and burning 15s of boot time.
+   - FIHRI-APTBOOT: apt-daily.timer.d + apt-daily-upgrade.timer.d drop-ins set Persistent=false — the missed-window catch-up no longer runs 40+ s of apt/unattended-upgrades at boot competing with the graphical session start (dock latency, Todo #2).
+   - FIHRI-HWPROF: postinst calls fihri-hw-updates so every machine enables exactly its own hw-<profile> apt suite; fihri-macbook-support 1.2.4 moved out of stable/main into hw-apple-macbook (ThinkPads no longer see MacBook updates in the Update Center), fihri-thinkpad-support 1.0.0 published to hw-lenovo-thinkpad (DisplayLink USB autosuspend quirk for the dock flicker).
+  1.5.16 (2026-11-29) - Lock-screen media controls hidden until implemented; heal taught the avc420 RDP codec profile; pins -> dde-session-shell canlinux2.
+   - CANLINUX-LOCKMEDIA-OFF: dde-lock no longer creates the MPRIS MediaWidget, so a browser keeping its org.mpris.MediaPlayer2 registration after the video tab closed cannot leave previous/play/next controls on the lock screen. Reversible one-line early-return in LockContent::setMPRISEnable (dde-session-shell 6.0.21-2+canlinux2); selftest asserts the marker in the binary.
+   - RDPHEAL: canlinux-dde-heal now accepts RDP_CODECS=avc420 (promoted 2026-10-20; the selftest already knew it) — stops the per-cycle "not a known mode" error on host and T14.
+   - GUARDPIN: dde-session-shell joins the update-guard canonical table (hold + overlay deb) alongside tray-loader/launchpad, so version drift is caught before heal acts.
+  1.5.15 (2026-11-29) - RDP true fullscreen takeover (floatbar + FreeRDP Ctrl+Alt+Return toggle); Windowed Launchpad Windows-11 proportions (860x660, 64x64 icons); pins -> launchpad canlinux6.
+   - RDPFS: fihri-remote RDP takeover now uses FreeRDP native Ctrl+Alt+Return fullscreen toggle (the old xdotool windowfullscreen call was a NO-OP on Ubuntu 24.04) + /floatbar:show:fullscreen for the Windows-RDP-style top bar. The Maximize button in Remote Work now triggers true mstsc-style screen takeover.
+   - W11ICON2: Windowed Launchpad (the mode the T14 uses) windowedFrameSize 610x480 -> 860x660; grid icons 36 -> 64 px; cells 80x82 -> 118x114; list icons 30x30; listItemHeight 36 -> 48. displayScale untouched at 1.0.
+  1.5.14 (2026-11-29) - Recently Updated history tab; wireless popup control parity; Windows-11 Launchpad icons; pins -> tray canlinux24 + launchpad canlinux5.
+   - UPDHIST: the Update Center gains a "Recently Updated" page (Windows 11 Update-history shape): every completed apt transaction and every updater install STEP (apt / application / driver) with component, version change, timestamp and status (Installed / Failed + exit code), so a misbehaving component can be traced to the exact update.
+   - BTNPARITY: dark-mode wireless popup buttons/inputs/switch grooves now resolve from the locked palette family (white buttons under white text fixed); DockContentWidget paints the solid locked plate (circular corner artifact fixed).
+   - W11ICON: fullscreen Launchpad icons grow to 62% of the cell width at display scale 1.0 (Windows 11 proportion, no scaling change).
+  1.5.13 (2026-11-28) — Desktop right-click chain shipped and enforced; tray canlinux23 + launchpad canlinux4 pins.
+   - DESKMENU: canlinux-cc-bridge + wallpaper picker + Set Wallpaper menu entry now ship inside SP1 and are enforced at every
+     configure (the T14 had the bridge unit masked to /dev/null, silently killing Display Settings / Personalization /
+     Set Wallpaper on the desktop right-click menu).
+   - Canonical payload pins move to dde-tray-loader 1.0.4-3+canlinux23 (BTOVAL bluetooth squircle) and
+     dde-launchpad 1.0.10-2+canlinux4 (LAUNCHPAD-1.5X 5x3 grid + HILITE-RECT highlight shape).
+  1.5.12 (2026-11-28) — Update Center stops breaking on held packages; repair spam ends; Secure Boot + hardware status visible.
+   - HELD-BACK: offering an unheld package whose candidate breaks a held package's pinned dep failed the whole selective transaction (item 8: hplip held at .3, four deps offered at .4 -> exit 100). Those candidates are now suppressed with a "held back with hplip" note row; a held name reaching install time raises for re-confirm instead of silently running a different argv.
+   - REPAIR SPAM: the watchdog re-samples the icon chain after an 8s settle (mid-flip skew no longer trips), and heal notifies at most once per trip evidence dir when the watchdog is the only FAIL.
+   - SECURE BOOT card in the Update Center (enrolled/pending + one-time MOK step), "For this computer (profile)" hardware-suite header, RDP maximize-takeover button, English workspace names (shipped kwinrc seeded Chinese).
+  1.5.10 (2026-11-26) — Remote Work says WHY an RDP connection did not start.
+     The failure page used to show "Check the computer name and that the
+     computer is on" for every failure. In the live GUI test against a server
+     that requires NLA (fields left empty, FreeRDP: ERRCONNECT_NO_OR_MISSING_
+     CREDENTIALS / "NLA begin failed") that advice was wrong. The client's own
+     output is now classified: "This computer asks for a user name and password
+     (NLA)..." / "The computer rejected the user name or password..." /
+     "Could not reach this computer..." — with the generic line only as the
+     fallback. The raw log and "Open log file" stay exactly as they were.
+  1.5.9 (2026-11-26) — recorder honesty: the ghost-key recorder logged the
+     windows that already existed when it started (dde-desktop, dde-shell) as
+     SPONTANEOUS at every login. They are now a recorded BASELINE, so the log
+     only ever flags windows that really appeared later. Everything else is
+     1.5.8 unchanged (the ghost-key root-cause fix, RDP, log viewer, wireless
+     toggle, hardware gate).
+  1.5.8 (2026-11-26) — the hardware-directed fix pack (regressions of 1.5.3+):
+   - GHOST KEYS — ROOT CAUSE FOUND AND FIXED: it was our own
+     canlinux-input-watchdog. Every 4 seconds it injected
+     `xdotool key XF86Ungrab` into the live session UNCONDITIONALLY; on this
+     keymap XF86Ungrab is level 7 of keycode 106, so xdotool synthesizes
+     Ctrl+Alt+KP_Divide through the XTEST virtual keyboard. A synthetic
+     Ctrl+Alt landing on whatever key the user was typing at that instant IS
+     the reported "hotkeys open launchpad, screenshot, all sorts of
+     applications with no user intention" (Ctrl+Alt+A = screenshot, etc.).
+     Recorded live with the new recorder: device 5 "Virtual core XTEST
+     keyboard", keycodes 37/64/106, six events within 1 ms, every ~4 s, with
+     nobody at the machine. The watchdog now ungrabs ONLY a grab that has been
+     stuck for 15 s and ONLY while the user has been idle for 1.5 s (a real
+     XGrabKeyboard/XGrabPointer test + XScreenSaver idle time), and the
+     service is restarted on the fixed code during install.
+   - RDP WORKS AGAIN. FreeRDP rejects /smart-sizing and /dynamic-resolution
+     TOGETHER ("mutually exclusive options") and exits before dialing; the
+     1.5.3 resize/fullscreen change shipped both, so every RDP launch from
+     1.5.3 to 1.5.7 died instantly (1.5.2 shipped neither and worked). The
+     two are now alternatives: /dynamic-resolution by default (live resize on
+     Windows 10/11 and modern xrdp), ONE automatic retry with /smart-sizing
+     if the client refuses it, fullscreen (/f) and auto-reconnect unchanged,
+     and a unit check that fails the build if both flags ever share one argv.
+   - "Open log file" OPENS THE LOG: it was xdg-open with every error thrown
+     away, and text/x-log resolves to a word processor on this desktop. It
+     now uses the first real text viewer that exists and spawns (deepin-editor
+     first) and says which one — or exactly why none could.
+   - WIRELESS TOGGLE NEXT TO ITS TITLE: the 1.5.1 widening of the network
+     popup (330 -> 390 px) pinned the on/off switch ~300 px from the
+     "Wireless Network" label. Title, rescan button and switch are one group
+     again (dde-tray-loader 1.0.4-3+canlinux22).
+   - HARDWARE FIRST: /usr/local/sbin/fihri-hw-profile reads the DMI and names
+     the machine (apple-macbook | lenovo-thinkpad | lenovo-other | dell-laptop
+     | hp-laptop | asus-laptop | generic-laptop | desktop) BEFORE any fix is
+     applied; the install log records the profile and which blocks ran. The
+     1.5.7 ghost-key repair was written against an Apple MacBook while the
+     machine that needed it was a Lenovo ThinkPad T14 — that can no longer
+     happen: every fix is generic or explicitly vendor-gated.
+   - GHOST KEYS (every laptop): DDE's two SINGLE-KEY launch grabs are what a
+     ghosting/bouncing laptop matrix fires — Super alone opens Launchpad,
+     Print alone takes a screenshot ("it opens launchpad, then screenshot, all
+     on its own"). On laptops no single key launches anything any more: the
+     Super keys leave the launcher grab (Launchpad stays on the dock; Apple
+     keeps F4/XF86LaunchB) and a lone Print becomes Ctrl+Alt+A. Desktops keep
+     the defaults.
+   - GHOST-KEY RECORDER: canlinux-ghost-key-watch runs with every graphical
+     session and logs every key press and every window that appears, with
+     timestamps; a window that opens with NO key or button press in the 2 s
+     before is recorded as SPONTANEOUS together with the keys around it, so
+     "it opened by itself" is provable: canlinux-ghost-key-watch --status.
+     It never grabs the keyboard and never blocks input.
+  1.5.7 (2026-11-25) — three shipped-defect fixes, all user-visible:
+   - UPDATE CENTER: the Service Pack now SHOWS UP in the list, in its own
+     "Fihri OS Service Pack 1" section, default-checked. The updater never
+     refreshed the APT lists, so anything published after the user's last
+     `apt-get update` — SP1 above all — was invisible. A quick feed check now
+     runs automatically 3 min after boot, every 30 min, right after ANY apt
+     transaction (including one run by hand in a terminal), when the window is
+     opened against a stale snapshot, and from the new "Check for updates"
+     button. The check is lean (~26 s, no 186 MB Contents download).
+   - UPDATE CENTER: "Update system" no longer dies on an interrupted
+     transaction. A half-configured package made every later apt run re-fail
+     with the same exit 1; the updater now detects that state and repairs it
+     (dpkg --configure -a) BEFORE upgrading, and re-checks after any failure.
+   - POPUP TEXT: calendar + wireless popups are readable in BOTH themes. The
+     plate is painted by dde-shell from its app-id-scoped theme preference and
+     the text by the tray plugins from the app-id-less generic one; the DARKDOCK
+     era left per-app overrides behind (live: generic=0, dde-shell=0,
+     dde-dock=1), so the two disagreed and text rendered black on the dark
+     plate. Both sides now resolve ONE authority — the appearance daemon's
+     active style (".dark"/".light"), generic themeType only as fallback — and
+     the popup delegates use the locked pair unconditionally.
+   - HOTKEYS: no more spontaneous Launchpad / overview. The bare Super_L and
+     Super_R launcher grab is gone (a single Command tap — or one ghost press
+     from an aging MacBook matrix — opened Launchpad), and the duplicate
+     "Launch (A/B/C)" kwin alternates are stripped, so each MacBook special
+     key is bound exactly once, in custom.ini.
+   - PACKAGING: the watchdog MD5 pins are now COMPUTED from the payload at
+     build time instead of typed by hand. The 1.5.6 pins contradicted the
+     shipped selftest, the rebaseline check failed closed and left the package
+     unconfigured (dpkg exit 1) — that class of defect is now impossible.
+  1.5.4 (2026-11-23) — RDP session management: reconnecting to the same
+   host always works (the stale client that holds the server single
+   connection slot is killed first), the session end is monitored and a
+   desktop notification tells the user, and the connection auto-resumes
+   across network blips (+auto-reconnect). The RDP window is now freely
+   resizable on ANY server (/smart-sizing) with live resolution on
+   supporting servers (/dynamic-resolution), plus the fullscreen checkbox.
+  1.5.3 (2026-11-22) — RDP clipboard confirmed bidirectional (+clipboard) and
+   the window is now RESIZABLE with live resolution updates
+   (/dynamic-resolution - resize/maximize the window and the remote desktop
+   follows), plus an Open-in-fullscreen checkbox (Ctrl+Alt+Enter toggles
+   fullscreen at runtime).
+  1.5.2 (2026-11-22) — network plugin REPAIRED (the 1.5.1 standalone-tree
+   rebuild segfaulted under the deployed loader and the wireless/network window
+   disappeared; the stock plugin is now shipped and restored, and the hplip
+   hold that broke the Update Center selective upgrade is released).
+  1.5.1 (2026-11-21) — RDP client fix (the TLX build SEGFAULTS; the distro
+   xfreerdp is now preferred with automatic fallback, and a collapsible
+   connection log with full output is kept on the error page), Update Center
+   no longer offers held packages (the exit-100 "Held packages were changed"
+   refusal), and the wireless network panel is wider (330 -> 390 px) so the
+   radio on/off toggle is fully visible.
+  1.5.0 (2026-11-20) — user-facing fix batch:
+   - Update Center no longer shows stale updates after a terminal apt upgrade
+     (dpkg-status polling auto-refreshes the list and the tray counter).
+   - Update Center only lists updates from official origins (Ubuntu, the
+     Fihri GitHub feed, the local /opt/canlinux-repo pool); PPA and unknown
+     sources are hidden.
+   - `apt update` output is clean: fetch lines of the local /opt repo are
+     hidden, while Ubuntu/GitHub/Brave errors are still shown. Translation
+     fetch noise removed.
+   - The wireless password field and buttons are English (locale forced to
+     en_US, Chinese locales removed from the locale archive).
+   - Save As dialogs offer the New Folder button again.
+   - Remote Work -> Windows RDP no longer fails with exit code 11.
+   - The recurring "Desktop self-repair" notification is gone.
+   - Meta+N / Meta+D no longer minimize windows unexpectedly.
+  One-command cumulative Service Pack 1 installer for Fihri OS 1.0 systems
+  (1.4.0 adds the Calendar service idempotency fix and the laptop Fn /
+  function-key support on top of the verified 1.2.0 P1B batch —
+  CANDIDATE / UNVERIFIED, not published):
+    0. Installs dde-calendar 5.9.1-4build2+canlinux1 (parity defect #22):
+       the dde-calendar-service ColorType/JobType seed is idempotent
+       (INSERT OR IGNORE), so the per-activation "UNIQUE constraint failed"
+       flood disappears while every existing row and all user data are
+       preserved. The .deb is staged from a LOCAL pool only (it is never
+       fetched from the network), SHA-256 verified against a pinned hash,
+       and installed dependency-driven through apt/dpkg; this package never
+       edits, deletes or migrates the calendar database.
+   0b. Installs canlinux-laptop-hotkeys 1.0.1 (GENERIC, every laptop): the
+       backlight udev rule for EVERY /sys/class/backlight device and EVERY
+       *kbd_backlight* LED (mode 0660 root:video, ACTION=="add" only, so it
+       can never re-grant a permission the RDP privacy lock just revoked),
+       the canlinux-kbd-backlight helper (bounded +/-25 step, clamped to
+       max_brightness, silent no-op without a keyboard-backlight LED), the
+       clearing of the three DEAD kbd-brightness GSettings grabs of
+       dde-session-daemon 6.0.43 and the XF86KbdBrightness* custom
+       shortcut. The payload is staged from a LOCAL pool only (never fetched
+       from the network), SHA-256 verified against a pinned hash and
+       installed with an exact final-version gate. 1.0.1 fixes the D1 defect
+       of 1.0.0: the shortcut fragment is shipped under the exact name the
+       postinst merges (/usr/share/canlinux-laptop-hotkeys/custom.ini), so
+       the XF86KbdBrightness* keys are really bound now; the postinst
+       verifies the merge and fails loudly when it did not take effect. The panel-brightness
+       (mon-brightness-*) and all audio/media bindings are NOT touched and
+       NO Apple-specific remap is installed.
+   0d. Installs dde-file-manager 6.0.55-2+canlinux1 (parity defect #23 /
+       storage G5): the backport of the upstream fix "refactor: remove file
+       data caching system" (linuxdeepin commit 726d127, first released in
+       6.5.133 and present in the 6.6.x line of the golden reference VM).
+       RootInfo::startWork() no longer takes the cache early-return that
+       suppressed the directory traversal, the running traversal thread is
+       no longer disconnected + replaced (which cancelled the in-flight
+       enumeration and permanently poisoned the root), and a
+       registered-but-empty prehandler no longer swallows the initial
+       fetch. Fixes "Folder is empty" on populated local folders, drives
+       and USB media. The .deb is staged from a LOCAL pool only (never
+       fetched from the network), SHA-256 verified against a pinned hash,
+       installed with dpkg and held. User files and bookmarks are never
+       touched.
+   0c. Installs fihri-macbook-support 1.2.2 on APPLE HARDWARE ONLY
+       (MacBook Pro 10,1 and friends): fnmode=1 (macOS-like, OPERATOR DECISION
+       2026-11-17: the F-row directly gives the special brightness /
+       keyboard-backlight / Mission Control / Launchpad / media functions,
+       Fn+F-row gives plain F1..F12) and the
+       Apple-scoped XF86LaunchA (Mission Control) / XF86LaunchB (Launchpad)
+       bindings. It is deliberately NOT a Depends/Recommends of this package,
+       so apt never puts an Apple package on a non-Apple machine: the
+       applier stages and installs it only after the hardware gate
+       (fihri-hw-detect --is-macbook, or the exact DMI gate) proved Apple
+       hardware, again from a LOCAL pool only and SHA-256 verified. On
+       non-Apple hardware nothing is staged, nothing is installed, no fnmode
+       is written and no LaunchA/LaunchB binding is created; when the
+       hardware detection is unavailable the Apple payload is skipped
+       loudly, the state is recorded as UNVERIFIED and the generic SP1
+       continues. The RDP session-owner flow is UNCHANGED: neither package
+       ships, installs, replaces or restarts canlinux-session-owner.
+ (1.2.0 adds the P1B batch: shell log-flood guard, dde-lock crash guard,
+ disk-mount tray, Input Method panel + fcitx5 autostart, VPN plugins, and
+ launcher .desktop clutter cleanup):
+  1. Configures the signed GitHub Pages APT update feed
+     (https://masroorz.github.io/Fihri-OS/apt) and archive keyring.
+  2. Downloads, SHA-256 verifies, stages into /opt/canlinux-repo/pool/main/,
+     and installs the SP1 fix packages:
+      - dde-tray-loader, dde-tray-loader-dev, deepin-service-plugin-network
+        at 1.0.4-3+canlinux19 (all canlinux18 fixes PLUS parity defect #10
+        battery 0%-when-fully-charged clamp in libpower.so and parity
+        defect #8 bluetooth symbolic strip-icon anchoring in libbluetooth.so).
+      - dde-shell, libdde-shell, libdde-shell-dev, dde-shell-example
+        at 1.0.10-1+canlinux12 (dock strip/stash/quickpanel hover-highlight fix,
+        tooltip/popup contrast, rounded dock; 1.2.0 adds the TransientParent
+        log-flood guard - parity defect #11).
+      - dde-session-shell at 6.0.21-2+canlinux1 (dde-lock X11-disconnect
+        SIGSEGV guard - parity defect #12).
+      - dde-disk-mount-plugin at 6.0.55-0+canlinux1 (USB/eject disk tray
+        icon talking to the dde-file-manager daemon - parity defect #15).
+      - deepin-fcitx5configtool-plugin at 6.0.9-0+canlinux1 (Control Center
+        "Input Method" panel + fcitx5 autostart via fcitx5-helper and the
+        fcitx5-start wrapper - parity defect #17).
+      - dde-launchpad at 1.0.10-2+canlinux3 (blurhash::decode crash guard and
+        dual-payload DCI icon rendering across all 16 Launchpad controls).
+      - dde-clipboard at 6.0.14-1+canlinux1 (parity defect #6): the
+        org.deepin.dde.Clipboard1 session daemon + systemd user units +
+        D-Bus activation so the dock Clipboard item actually opens the
+        clipboard panel.
+      - libdde-network-core, libdde-network-core-dev, dcc-network-plugin
+        at 2.0.34-1+canlinux1 (Control Center Network panel module).
+      - ipheth-utils and libimobiledevice-utils plus live-wired-usb (usb*)
+        Netplan stanza for Android RNDIS and iPhone USB mobile tethering.
+      - fihri-usb-tethering-support at 1.0.0 (USB mobile tethering helper:
+        the live-wired-usb (usb*) Netplan stanza, the ipheth/iPhone udev
+        rules and the usbmuxd/netplan.io wiring for Android RNDIS and
+        iPhone USB tethering).
+  3. Bluetooth parity (defect #8): Depends on libspa-0.2-bluetooth (PipeWire
+     BlueZ5 SPA) and pulseaudio-module-bluetooth, ensures AutoEnable=true in
+     /etc/bluetooth/main.conf, and ships the 99-fihri-bt-hciup.rules udev
+     rule + fihri-bt-power-on@.service oneshot that explicitly powers every
+     newly enumerated hciN adapter UP (btmgmt/bluetoothctl).
+  4. Quick Actions for every user (defect #5): system-wide
+     /usr/local/bin/canlinux-widgets-toggle + desktop entry (both
+     /usr/share/applications and /usr/local/share/applications) + the
+     x-scheme-handler/canlinux-widgets-toggle default in /etc/xdg/mimeapps.list.
+  5. Regenerates /opt/canlinux-repo/Packages, Packages.gz, and Release.
+  6. Updates canonical version pins in canlinux-update-guard, canlinux-dde-heal,
+     and canlinux-dde-selftest (with .bak-sp1 backups) and holds the overlay
+     packages so the fixes survive every future apt/dpkg transaction.
+  7. Applies FreeRDP HiDPI shadow geometry recording and rounded window corners.
+   8. Includes /usr/local/sbin/fihri-sp1-apply and full rollback script at
+      /usr/share/doc/fihri-service-pack-1/rollback.sh.
+ (1.4.0 merges the P1B cycle-2 shell artifact set: dde-shell,
+ dde-shell-example, libdde-shell and libdde-shell-dev are the complete
+ matching 1.0.10-1+canlinux12 set (sha256 35bc47f8..., c251f76c...,
+ cd112267..., 76c71c4b...), byte-identical to the verified P1B cycle-2
+ local package set and to the published pool. The applier hash-pins all
+ four and carries the three P1B PKG_SHA256 entries (dde-session-shell,
+ dde-disk-mount-plugin, deepin-fcitx5configtool-plugin) that the
+ published 1.2.0 applier was missing, so no unbound-variable abort can
+ occur. The install transaction was fixed after the final dynamic
+ reprobe: the Calendar contract gate now accepts the correctly HELD
+ package state ("hi ") in addition to "ii ", the SP1 holds are applied
+ and VERIFIED instead of being silently swallowed, the update-guard
+ check is repeated after the repair pass and only the FINAL result
+ decides (fail closed), and fihri-usb-tethering-support is part of the
+ installed payload set. Status stays CANDIDATE / UNVERIFIED: the final
+ clean offline guest reprobe is still open — see SP1-1.4.0-CANDIDATE.md
+ for the remaining gates.)
+
+Package: fihri-service-pack-1
 Version: 1.5.6
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
@@ -21989,6 +22619,25 @@ Homepage: http://www.deepin.org
 Description: DDE Shell library
  DDE Shell is a plugin system that integrates plugins developed based on this plugin system into DDE.
 
+Package: libdde-shell
+Source: dde-shell
+Version: 1.0.10-1+canlinux15
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 512
+Depends: dde-tray-loader, libc6 (>= 2.14), libdtk6core (>= 6.0), libdtk6gui (>= 6.0), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.4.0), libqt6gui6t64 (>= 6.2.0), libqt6qml6 (>= 6.3.0), libqt6quick6 (>= 6.2.0), libqt6waylandclient6 (>= 6.3.0), libstdc++6 (>= 11), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-ewmh2 (>= 0.4.1), libxtst6, qt6-base-abi (= 6.4.2)
+Filename: pool/main/libdde-shell_1.0.10-1+canlinux15_amd64.deb
+Size: 140790
+MD5sum: 3678c42248b0329758c50b9187fbbb4a
+SHA1: 4e5238edbc794575d6d1a9c0b3e368e90696e494
+SHA256: fa13fcdac7ee8b708731b2c343a97a68567ff1cf2fc5f70abe86c5c874bbe090
+Section: utils
+Priority: optional
+Multi-Arch: same
+Homepage: http://www.deepin.org
+Description: DDE Shell library
+ DDE Shell is a plugin system that integrates plugins developed based on this plugin system into DDE.
+
 Package: libdde-shell-dev
 Source: dde-shell
 Version: 1.0.10-1+canlinux10
@@ -22055,6 +22704,24 @@ Size: 16160
 MD5sum: 1f0deefa2ae5e16c6d3b776c7c23de0b
 SHA1: 801f3adaa38d5d8ed37be4478de988b46e3a850a
 SHA256: 62c29fa575193b3153ab11eec5d1276dd74d7464c74970059160a2403a3b6c62
+Section: utils
+Priority: optional
+Homepage: http://www.deepin.org
+Description: DDE Shell devel library
+ DDE Shell is a plugin system that integrates plugins developed based on this plugin system into DDE.
+
+Package: libdde-shell-dev
+Source: dde-shell
+Version: 1.0.10-1+canlinux15
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 62
+Depends: libdde-shell (= 1.0.10-1+canlinux15), libdtk6core-dev, qt6-base-dev
+Filename: pool/main/libdde-shell-dev_1.0.10-1+canlinux15_amd64.deb
+Size: 16496
+MD5sum: 063bbd70d8e85af9de273924205b7252
+SHA1: 4f2ec00572681d5bc78484b5c2a4f58e916571d4
+SHA256: 6b37efa7d3a4bf0e941c5f40d85d1063a44a28eec575ecbcb5c867da064caa36
 Section: utils
 Priority: optional
 Homepage: http://www.deepin.org
