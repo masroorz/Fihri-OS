@@ -22284,10 +22284,10 @@ Breaks: fihri-macbook-fixes (<< 1.0.3)
 Replaces: fihri-update-bootstrap (<< 1.1.0), fihri-macbook-support (<< 1.2.5), fihri-macbook-fixes (<< 1.0.3)
 Provides: fihri-update-bootstrap
 Filename: pool/main/fihri-service-pack-1_1.5.59_all.deb
-Size: 4429136
-MD5sum: 79f948d07cf9748adb074e29c679a94a
-SHA1: 9686ed3bbe40cc7e48a340b2ffd7071bf47d8504
-SHA256: 9b3817b2646016b2bd736bc18158ba34fa88353168ca00a6bf29be29763d54ed
+Size: 4429484
+MD5sum: 11cdf6e75cf5a0e06f5288448f8109bb
+SHA1: 97ab494e3257a30cb7e002e75f6eb95a1e383003
+SHA256: 81ac240b8e64509db245be10c75bc70e609ab2bbb781e62244b8e6863126c306
 Section: admin
 Priority: optional
 Description: Fihri OS 1.0 Service Pack 1
