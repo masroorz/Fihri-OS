@@ -5,23 +5,29 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: testing
 Codename: testing
-Date: Tue, 08 Dec 2026 18:06:21 UTC
+Date: Tue, 08 Dec 2026 23:06:04 UTC
 Architectures: amd64
-Components: main
-Description: Fihri OS update repository (testing)
+Components: apps main
+Description: Fihri OS pilot channel — candidates under test on the pilot device before promotion to stable
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
- 022526fc64472cf4e74f6c15fbe417ce 29 main/binary-amd64/Packages.gz
+ b13d31ce7884514453f323accac13d09 73643 apps/binary-amd64/Packages
+ 9b58f358ef36778330ad6e26d3a97112 29841 apps/binary-amd64/Packages.gz
+ 2aedae5d292dec496f9f58e1673c3b72 7191 main/binary-amd64/Packages
+ e1c96d16e457e05d947384c6660dda09 2160 main/binary-amd64/Packages.gz
 SHA1:
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
- 5b869d69e5c10f7a21809c7b242877e6cd267e22 29 main/binary-amd64/Packages.gz
+ 67fe22f6ae181734ad95b6ce9f9bac199df383c3 73643 apps/binary-amd64/Packages
+ 16ad7400cd11a1886f076a4c8204e33243b3380d 29841 apps/binary-amd64/Packages.gz
+ eb68dfb8c010ff1bfd825ff84bc3b91cdbd3f515 7191 main/binary-amd64/Packages
+ c929c4133eddccf5103eb94ef65bfd4d80a0073a 2160 main/binary-amd64/Packages.gz
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
- 3df90ae85301032d9e576fa4f049c731d0fb952533d843e5fbff569400ad1153 29 main/binary-amd64/Packages.gz
+ 2f7f1d4f627c1d9b05463907028aca40ccaf8aaccc02fd41945f8a2d0ac93d5f 73643 apps/binary-amd64/Packages
+ ea883b4dbf2de244b21fa2dfef7ac624daf244b92bf55beb6bd1155819028e75 29841 apps/binary-amd64/Packages.gz
+ ab3145d9d27dc58946b842db25ded3996f84096e564e088b585e911eef6b23c7 7191 main/binary-amd64/Packages
+ 274ceedf2393f9ccd736e64c3565bd82d10ca60ee49fed344ce0ad1041a8df50 2160 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxhHHRYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwgJ8A/1uGrQ8tMXSULGt/fH1VgHLDzRxq
-Jf50UH+geGMbcIdTAP46JbvE6Hv65hO6JsRI6x2svfqVTcfYIdiJSIUVeo7SDw==
-=ijOD
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxiNXBYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwYtABAMvz1YgBoP4HundRDLTgUkmRWemS
+VjJoWj1jEVXjeOc2AQDIiFHoJCAwLvnmeAiyG/x7OoUskMAKqPrW2sTcVaAqCg==
+=SiA2
 -----END PGP SIGNATURE-----
