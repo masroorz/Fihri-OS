@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: fihri-apps
 MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt
-Time: 20261207T221625
+Time: 20261208T024020
 ---
 Type: desktop-application
 ID: betterbird.desktop
