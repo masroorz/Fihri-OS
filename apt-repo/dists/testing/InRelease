@@ -5,23 +5,29 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: testing
 Codename: testing
-Date: Wed, 09 Dec 2026 16:34:29 UTC
+Date: Wed, 09 Dec 2026 16:40:19 UTC
 Architectures: amd64
-Components: main
-Description: Fihri OS update repository (testing)
+Components: apps main
+Description: Fihri OS pilot channel — candidates under test on the pilot device before promotion to stable
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
- f020c572fbd77817fa73f9e840a67d08 29 main/binary-amd64/Packages.gz
+ 1124d39eef5c852e9461e60c9c3f748e 73643 apps/binary-amd64/Packages
+ 85827139c2515ed75b6532e9e449c52e 29838 apps/binary-amd64/Packages.gz
+ 0679d038e1c9a7a9f6538484dbb71f03 7191 main/binary-amd64/Packages
+ 372923ffe0b998866d53c628fa88455b 2162 main/binary-amd64/Packages.gz
 SHA1:
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
- 94dfb9b0e8a5c3f7606918ce66f7e96f571d5173 29 main/binary-amd64/Packages.gz
+ 3fac79f4315be6529d0522335db47ebb8b193b5c 73643 apps/binary-amd64/Packages
+ e65a9edee39f7861f4b855a492ef8d1ec21993d2 29838 apps/binary-amd64/Packages.gz
+ faeb760b0b55a3d61be9b31df688a03003794750 7191 main/binary-amd64/Packages
+ 89e3395351447db70cd1853535f86783285182e9 2162 main/binary-amd64/Packages.gz
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
- 2c31913815e523ad54ae76a7230efadc4549a6d3dca4446032ca3ee306639243 29 main/binary-amd64/Packages.gz
+ a7f8468974c047bfac28e2da7bbe1ac06243131df841323cdea334ead75e8a46 73643 apps/binary-amd64/Packages
+ 9dde81c150b99f1673c47333df5c1b07c41580eb6891cbc37e3bcb7666d4f2f7 29838 apps/binary-amd64/Packages.gz
+ 1eb56af101bb6e148b463607003c031c27c01fbb91b01eaedde9d2c039a09733 7191 main/binary-amd64/Packages
+ 45f53c02e7e94b8804e3b93fb5d54ec23ba0958371b145c1f08314a9e2d02bce 2162 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxmDFRYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwO4wBAIk0uSGHRh4xK1pN2w0Up9H2TP48
-AAI6oHqrBOOoK5Y2AQDl9ultlUfYfpdEHoamregTOd84yjMcGLkkm309dMXgDA==
-=fv/S
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxmEcxYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwrUQA/jWA611XlWicFDE2e7gjSXD2UxUG
+wSBgJCto7ianp7olAP9NhZ/2Q2Ezx1s9Al+u/MSZuTOqm8UwFb2qqKrAjQrnCw==
+=Wftc
 -----END PGP SIGNATURE-----

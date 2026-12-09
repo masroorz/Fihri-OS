@@ -1,0 +1,130 @@
+Package: dde-shell
+Version: 1.0.10-1+canlinux19
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 4624
+Depends: libdde-shell (= 1.0.10-1+canlinux19), libdtk6declarative, libqt6svg6, qml6-module-qt-labs-platform, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick-controls2-styles-chameleon, qml6-module-qtquick-layouts, qml6-module-qtquick-window, libc6 (>= 2.34), libdtk6core (>= 6.0), libdtk6gui (>= 6.0), libdtk6widget (>= 6.0), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.4.0), libqt6dbus6t64 (>= 6.4.0), libqt6gui6t64 (>= 6.2.0), libqt6qml6 (>= 6.3.0), libqt6quick6 (>= 6.2.0), libqt6waylandclient6 (>= 6.2.2), libqt6waylandcompositor6 (>= 6.2.2), libqt6widgets6t64 (>= 6.1.2), libstdc++6 (>= 13.1), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.2.0), libxcb-ewmh2 (>= 0.4.1), libxcb-icccm4 (>= 0.4.1), libxcb-res0 (>= 1.10), libxcb1, libyaml-cpp0.8 (>= 0.7.0), qt6-base-abi (= 6.4.2)
+Filename: pilot-pool/main/dde-shell_1.0.10-1+canlinux19_amd64.deb
+Size: 964208
+MD5sum: f0f72785cb6b094a837b872bfadc9e12
+SHA1: 75ef61bfe771eaab43fece60f2ac21399b1d36be
+SHA256: 08bd02cc432e5a2daf49395d6b0bf34ec118d4b28f6d4da3eafa4befa7595490
+Section: utils
+Priority: optional
+Multi-Arch: same
+Homepage: http://www.deepin.org
+Description: An wrapper for developed based on dde-shell plugin system
+
+Package: dde-shell-example
+Source: dde-shell
+Version: 1.0.10-1+canlinux19
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 187
+Depends: libdde-shell (= 1.0.10-1+canlinux19), qml6-module-qt-labs-platform, libc6 (>= 2.32), libdtk6core (>= 6.0), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.4.0), libqt6dbus6t64 (>= 6.1.2), libqt6quick6 (>= 6.2.0), libstdc++6 (>= 5)
+Filename: pilot-pool/main/dde-shell-example_1.0.10-1+canlinux19_amd64.deb
+Size: 40672
+MD5sum: a58188e4b3a5bbefa649c8a99b5ecbb7
+SHA1: 3021d690b651ecf04cd002d614d4d196e040e7d0
+SHA256: ed7448359d59881a1bc88d4f03959057b339d0fec0a8d5e25d913296b0f0b1a9
+Section: utils
+Priority: optional
+Multi-Arch: same
+Homepage: http://www.deepin.org
+Description: DDE Shell example
+ This package contains some plugins based on dde-shell plugin system.
+
+Package: dde-tray-loader
+Version: 1.0.4-3+canlinux30
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 13969
+Depends: dde-daemon (>= 5.13.12), dde-qt5xcb-plugin (>= 5.0.25), deepin-desktop-schemas (>= 5.9.14), deepin-service-plugin-network, libdframeworkdbus2 (>= 6.0.1), libdtkcore5 (>= 5.4.14), libdtkgui5 (>= 5.7), libdtkwidget5 (>= 5.4.19), qtxdg-dev-tools, startdde (>= 5.8.9), libc6 (>= 2.34), libdbusmenu-qt5-2 (>= 0.9.3+14.10.20140619), libdtklog (>= 0.0), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.12.0), libgsettings-qt1 (>= 0.1+14.04.20140408), libkf5networkmanagerqt6 (>= 5.103.0-1deepin2), libnm0 (>= 1.22.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.12.2) | libqt5gui5-gles (>= 5.12.2), libqt5network5t64 (>= 5.0.2), libqt5svg5 (>= 5.6.0~beta), libqt5waylandclient5 (>= 5.10.1), libqt5widgets5t64 (>= 5.15.1), libstdc++6 (>= 6), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-ewmh2 (>= 0.4.1), libxcb-image0 (>= 0.2), libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-xtest0, libxcb1, libxcursor1 (>> 1.1.2), libxtst6, qtbase-abi-5-15-13, qtwayland-client-abi-5-15-13
+Conflicts: dde-dock, dde-dock-onboard-plugin
+Replaces: dde-dock, dde-dock-onboard-plugin
+Filename: pilot-pool/main/dde-tray-loader_1.0.4-3+canlinux30_amd64.deb
+Size: 2583836
+MD5sum: 55bb89391da568c2969f0a27f0b0cada
+SHA1: d65b475bae826de23daabcd049150cd5381949fd
+SHA256: 5e8e40d34bcae060e1ba045cbbe9d7a2ec92a522b0846b6661af12ad8effe2f1
+Section: devel
+Priority: optional
+Homepage: http://www.deepin.org/
+Description: deepin desktop-environment - the plugins of tray for dde-dock
+ Tray plugins module
+
+Package: dde-tray-loader-dev
+Source: dde-tray-loader
+Version: 1.0.4-3+canlinux30
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 157
+Conflicts: dde-dock-dev
+Replaces: dde-dock-dev
+Provides: dde-dock-dev (= 6.1.0)
+Filename: pilot-pool/main/dde-tray-loader-dev_1.0.4-3+canlinux30_amd64.deb
+Size: 45146
+MD5sum: 13d98509c2f211a6882e9694c120df0d
+SHA1: 5ff850c1029c4246abd3dd375c74e6ad6d1b92be
+SHA256: aedb1b3167b66b9364904a078a3c2e72da1ce6b75fbdaedc8a89e26f26640471
+Section: devel
+Priority: optional
+Homepage: http://www.deepin.org/
+Description: deepin desktop-environment - tray plugins module development files
+ Tray plugins module development files of deepin desktop-environment
+
+Package: deepin-service-plugin-network
+Source: dde-tray-loader
+Version: 1.0.4-3+canlinux30
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 470
+Depends: curl, libc6 (>= 2.14), libdtkcore5 (>= 5.4.0), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.12.0), libkf5networkmanagerqt6 (>= 5.103.0-1deepin2), libnm0 (>= 1.22.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5network5t64 (>= 5.0.2), libstdc++6 (>= 5.2)
+Filename: pilot-pool/main/deepin-service-plugin-network_1.0.4-3+canlinux30_amd64.deb
+Size: 152348
+MD5sum: 394d80f9c00b312c2d424e4500adb115
+SHA1: bdc292b181d4e33f5e4131e80a11d08b8c40b8a1
+SHA256: 1aba6fe07fe9b6dc5b6856f4ffda4c80e6bdcf8445741e8841ffaaf2594902b8
+Section: devel
+Priority: optional
+Homepage: http://www.deepin.org/
+Description: the plugin of network service for deepin-service-manager
+ deepin-service-plugin-network module
+
+Package: libdde-shell
+Source: dde-shell
+Version: 1.0.10-1+canlinux19
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 517
+Depends: dde-tray-loader, libc6 (>= 2.14), libdtk6core (>= 6.0), libdtk6gui (>= 6.0), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.4.0), libqt6gui6t64 (>= 6.2.0), libqt6qml6 (>= 6.3.0), libqt6quick6 (>= 6.2.0), libqt6waylandclient6 (>= 6.3.0), libstdc++6 (>= 11), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-ewmh2 (>= 0.4.1), libxtst6, qt6-base-abi (= 6.4.2)
+Filename: pilot-pool/main/libdde-shell_1.0.10-1+canlinux19_amd64.deb
+Size: 142416
+MD5sum: 56f21bbdb1a1c0a1bd0ef00792cd4518
+SHA1: 946917b2b169a51db4ec8e539d18208c3929bd62
+SHA256: eb267d2403d07fd25a8d1e3b308ff87436406ab9a3e73731e2277fb14b764dc6
+Section: utils
+Priority: optional
+Multi-Arch: same
+Homepage: http://www.deepin.org
+Description: DDE Shell library
+ DDE Shell is a plugin system that integrates plugins developed based on this plugin system into DDE.
+
+Package: libdde-shell-dev
+Source: dde-shell
+Version: 1.0.10-1+canlinux19
+Architecture: amd64
+Maintainer: Deepin Packages Builder <packages@deepin.com>
+Installed-Size: 63
+Depends: libdde-shell (= 1.0.10-1+canlinux19), libdtk6core-dev, qt6-base-dev
+Filename: pilot-pool/main/libdde-shell-dev_1.0.10-1+canlinux19_amd64.deb
+Size: 17722
+MD5sum: cd4910ea9ae0fbeaa4a12673fbc3cece
+SHA1: 787a21011ec920ffc252e5e51bbe3c7374c0e6f8
+SHA256: 8b72f5ee02dccb9d914c6452e84ebe9821d525b0d3a26f551ace4f10d59a05e5
+Section: utils
+Priority: optional
+Homepage: http://www.deepin.org
+Description: DDE Shell devel library
+ DDE Shell is a plugin system that integrates plugins developed based on this plugin system into DDE.
+

@@ -1,5 +1,5 @@
 Package: fihri-service-pack-1
-Version: 1.5.67
+Version: 1.5.68
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: curl, ca-certificates, gnupg, dpkg-dev, python3, python3-gi, gir1.2-gtk-3.0, python3-secretstorage, python3-yaml, ntfs-3g, exfatprogs, bluez (>= 5.64), libspa-0.2-bluetooth, pulseaudio-module-bluetooth, network-manager-openvpn, network-manager-l2tp, network-manager-openconnect, network-manager-strongswan, network-manager-vpnc, network-manager-sstp, libkf5itemviews5, libkf5widgetsaddons5, dde-calendar (= 5.9.1-4build2+canlinux1), canlinux-laptop-hotkeys (= 1.0.1)
@@ -7,15 +7,15 @@ Recommends: dcc-network-plugin (>= 2.0.34-1+canlinux1), libdde-network-core (>= 
 Breaks: fihri-macbook-fixes (<< 1.0.3)
 Replaces: fihri-update-bootstrap (<< 1.1.0), fihri-macbook-support (<< 1.2.5), fihri-macbook-fixes (<< 1.0.3)
 Provides: fihri-update-bootstrap
-Filename: pilot-pool/apps/fihri-service-pack-1_1.5.67_all.deb
-Size: 4433876
-MD5sum: a1e3af47d3b01bd4a5fa0b644a02216a
-SHA1: ea88fd824e1e46d9a044cfc60cc5232482536f9d
-SHA256: ed27b91db5365eb08fa7ca73817b404227ec61b46acf3f074e0c48dfbee9fdb6
+Filename: pilot-pool/apps/fihri-service-pack-1_1.5.68_all.deb
+Size: 4445568
+MD5sum: f6f2d0bf95ded1324d631edf29409b73
+SHA1: 2304e9fbee1d26adfcbe2fc8021989f27c44c6e1
+SHA256: 8cb8d5c0a0c1f5077dc56dbeb50c1d1ea066ace057f054de3fd9ef1064e2d7e8
 Section: admin
 Priority: optional
 Description: Fihri OS 1.0 Service Pack 1
- 1.5.67 (2026-12-09) - FIHRI-TTSIDE4: volume/tray hover tooltip stays on
+ 1.5.68 (2026-12-09) - FIHRI-TTSIDE4: volume/tray hover tooltip stays on
  the hovered icon. 1.5.62 claimed the TTSIDE3 anchor, but the packaged
  chooser still assigned toolTip.itemDelegate (file-scoped id, TypeError,
  anchor stayed null) and heal would restore that c16 set. dde-shell
@@ -28,7 +28,7 @@ Description: Fihri OS 1.0 Service Pack 1
  1.5.60/61 LANGBAR anchor never ran on it): Fcitx menus anchored at the
  embedded (0,0) and the geometry echo walked the surface until the icon
  died. SNI menu + Activate now anchored on EmbedPlugin::rawGlobalPos
- (dde-tray-loader canlinux28); single translucent popup layer
+ (dde-tray-loader canlinux30); single translucent popup layer
  scope level (TTSIDE3 anchorItem, dead toolTip.id bind removed).
  1.5.61 (2026-12-08) - FIHRI-LANGBAR-GATE: same payload as 1.5.60; the
  LANGBAR selftest gate used nm | grep -q under pipefail (SIGPIPE false FAIL).
