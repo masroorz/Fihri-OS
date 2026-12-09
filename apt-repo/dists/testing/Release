@@ -2,22 +2,16 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: testing
 Codename: testing
-Date: Tue, 08 Dec 2026 23:07:05 UTC
+Date: Wed, 09 Dec 2026 16:34:29 UTC
 Architectures: amd64
-Components: apps main
-Description: Fihri OS pilot channel — candidates under test on the pilot device before promotion to stable
+Components: main
+Description: Fihri OS update repository (testing)
 MD5Sum:
- b13d31ce7884514453f323accac13d09 73643 apps/binary-amd64/Packages
- ec9c412a542179c0ada1d4d9eed2a54a 29841 apps/binary-amd64/Packages.gz
- 2aedae5d292dec496f9f58e1673c3b72 7191 main/binary-amd64/Packages
- 0002e02b8ffeb050edd649fe7978a2ca 2160 main/binary-amd64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
+ f020c572fbd77817fa73f9e840a67d08 29 main/binary-amd64/Packages.gz
 SHA1:
- 67fe22f6ae181734ad95b6ce9f9bac199df383c3 73643 apps/binary-amd64/Packages
- 056533b6c34d3a5f6ae9620a975fa6b0505b974e 29841 apps/binary-amd64/Packages.gz
- eb68dfb8c010ff1bfd825ff84bc3b91cdbd3f515 7191 main/binary-amd64/Packages
- d50c71a6b6a924ad60eeb7e675dfce7ccec36453 2160 main/binary-amd64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
+ 94dfb9b0e8a5c3f7606918ce66f7e96f571d5173 29 main/binary-amd64/Packages.gz
 SHA256:
- 2f7f1d4f627c1d9b05463907028aca40ccaf8aaccc02fd41945f8a2d0ac93d5f 73643 apps/binary-amd64/Packages
- 90156621be6f78d78128ca64720dde6d0701fc56f50e48c10b801d3eaf0f1ee2 29841 apps/binary-amd64/Packages.gz
- ab3145d9d27dc58946b842db25ded3996f84096e564e088b585e911eef6b23c7 7191 main/binary-amd64/Packages
- 0106f83db694bf652c9a801a7ee6e9d32330fa80d9f74ba6feb1ed95660cbc01 2160 main/binary-amd64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
+ 2c31913815e523ad54ae76a7230efadc4549a6d3dca4446032ca3ee306639243 29 main/binary-amd64/Packages.gz
