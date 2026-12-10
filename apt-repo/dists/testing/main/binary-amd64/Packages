@@ -92,14 +92,14 @@ Description: the plugin of network service for deepin-service-manager
  deepin-service-plugin-network module
 
 Package: fihri-api-dock-1
-Version: 2
+Version: 3
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
-Filename: pilot-pool/main/fihri-api-dock-1_2_all.deb
+Filename: pilot-pool/main/fihri-api-dock-1_3_all.deb
 Size: 3952
-MD5sum: 7c645ff542bc4f2844cd34ebc8dc033a
-SHA1: e565390ec6da93b33b600be30e3a93be60f91962
-SHA256: ab6faf34679ec725e722dd3e66e78fd8309641dc005629ee140fb3c7751cb53f
+MD5sum: 6b1ec8f5d7fbb2e8c02f6f0c5b3ba83b
+SHA1: 146701778b620a5cbb5cde7e350d99d59854c050
+SHA256: 96f95d83026729795acfab4f789830851d888e6cd369fed825fb693b230ff515
 Section: x11
 Priority: optional
 Description: Fihri OS module: api-dock-1
@@ -108,14 +108,14 @@ Description: Fihri OS module: api-dock-1
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-apps
-Version: 1.0.3
+Version: 1.0.4
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
-Filename: pilot-pool/main/fihri-mod-apps_1.0.3_all.deb
-Size: 38712
-MD5sum: 072952eb1d876b4d3e815274847f03fc
-SHA1: 76de774cd8c671533804d7bafa2dc623e5effe44
-SHA256: 9c936301382f8e68b41af23e41a87e7087405d6aba659b732b39296884288285
+Filename: pilot-pool/main/fihri-mod-apps_1.0.4_all.deb
+Size: 40092
+MD5sum: af788fd590da7c115c045fc7a2f463bb
+SHA1: deb6139be31f839b4effff4fbbd1fca15dde3234
+SHA256: dadf18553b8db852993f11aad3863a1beef2e933235e80e6babafecfecf23216
 Section: x11
 Priority: optional
 Description: Fihri OS module: apps
@@ -124,15 +124,15 @@ Description: Fihri OS module: apps
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-desktop
-Version: 1.0.5
+Version: 1.0.6
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: python3
-Filename: pilot-pool/main/fihri-mod-desktop_1.0.5_all.deb
-Size: 134604
-MD5sum: 577253ecac806dccda00bae3f9cb92dc
-SHA1: 82e9dfdbba63d735b898743d33a0710f095bfeb4
-SHA256: 6eab8881a3fb12dc56b438adf880356f111a3f56fcd92a8e730b394339b3e850
+Filename: pilot-pool/main/fihri-mod-desktop_1.0.6_all.deb
+Size: 145120
+MD5sum: 5dc1aac49ae8cd1ea1a27a9c6f40a285
+SHA1: bd1a65c3edf9763aafe40752b36f29f36b2f0b40
+SHA256: 515df2f5b67e68f85808aec2b1ea8f39a1a3b81644f0ea27fd816850feab02a6
 Section: x11
 Priority: optional
 Description: Fihri OS module: desktop
@@ -141,15 +141,15 @@ Description: Fihri OS module: desktop
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-dock
-Version: 1.1.8
+Version: 1.1.9
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: fihri-api-dock-1
-Filename: pilot-pool/main/fihri-mod-dock_1.1.8_all.deb
-Size: 19248
-MD5sum: 26d67b401619923e8b53f8ead2452cbd
-SHA1: 47b5007cbdf82225762093d3e6bb118db6d11f4e
-SHA256: 794b461f655ae8d5bec7450a85ddea415f8faaa6264433f8ad3cba286c698566
+Filename: pilot-pool/main/fihri-mod-dock_1.1.9_all.deb
+Size: 23352
+MD5sum: d77cde9c7f48b6d1e08a733713b9d4c0
+SHA1: 1b929ddb9db4d4beecdcfbaf44093d3272eac1ce
+SHA256: 62535a04d13407bd7646d9ef9896fe87ba235a35c2728c1ce0a2730dd901e254
 Section: x11
 Priority: optional
 Description: Fihri OS module: dock
@@ -158,17 +158,17 @@ Description: Fihri OS module: dock
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-gates
-Version: 1.0.3
+Version: 1.0.4
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: python3, python3-pil, python3-numpy, xdotool, scrot, x11-utils
 Breaks: fihri-service-pack-1 (<< 1.5.69)
 Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-gates_1.0.3_all.deb
+Filename: pilot-pool/main/fihri-mod-gates_1.0.4_all.deb
 Size: 15588
-MD5sum: f3283586a7bbb7a3f35e742dde03593b
-SHA1: 254cee8f6cc29430222ddfa2b79269672eeacdde
-SHA256: 091aa8fcb92b22972abcc0e9cff94d55b1821f6006a48aa29e11c2b6251cb2df
+MD5sum: 856311b4923cd35fb4d20b66bc9b55ff
+SHA1: ebd5365eceea1e2bfb6dc977adf3cd24ca26398a
+SHA256: ef854502a53ce1fbc0a635ac7701b142c591c3e460198c817fc57c3118e1e203
 Section: x11
 Priority: optional
 Description: Fihri OS module: gates
@@ -177,15 +177,15 @@ Description: Fihri OS module: gates
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-launchpad
-Version: 1.0.3
+Version: 1.0.4
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: dde-launchpad, fihri-api-dock-1
-Filename: pilot-pool/main/fihri-mod-launchpad_1.0.3_all.deb
-Size: 8136
-MD5sum: 07f53c60d104a97a2463d2bbef184aba
-SHA1: e0fac491cbc0ab63dc2029a5940c3d50a47064ac
-SHA256: 71b0bfa1c9f86a9ffb88c8356d5928ecba549d816b7eb0e9fffc45567d6d707f
+Filename: pilot-pool/main/fihri-mod-launchpad_1.0.4_all.deb
+Size: 10060
+MD5sum: 06d5a10d459a3d00ccb351c94fb9d6d8
+SHA1: 91b55d81d6d760bf75a610d3a9662b86cfb48d1b
+SHA256: af3e4d544bca67ba25503bd6d5b01816f1943fed0dcb15dfaded49c223a79696
 Section: x11
 Priority: optional
 Description: Fihri OS module: launchpad
@@ -194,17 +194,17 @@ Description: Fihri OS module: launchpad
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-network
-Version: 1.1.1
+Version: 1.1.2
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: network-manager
 Breaks: fihri-service-pack-1 (<< 1.5.69)
 Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-network_1.1.1_all.deb
-Size: 66568
-MD5sum: 1f4f87264465df3a4143ff4732d2f89c
-SHA1: edb719d1eefe7b9d2a1167bab3139511bfb67c1f
-SHA256: 6fc0a38b1e6f7ede2c2cb07977dff7afded239d0f3ada3411d428c52d3d60a6c
+Filename: pilot-pool/main/fihri-mod-network_1.1.2_all.deb
+Size: 70296
+MD5sum: b5f34613d1a251a8fe226210b6de1ab8
+SHA1: e217d867d054beb28b5470a9345d10a329be3f9a
+SHA256: c0c5a85bc0fde1d6a2529a430863744843b5ac7984cbaf44f3e50f04d61113f5
 Section: x11
 Priority: optional
 Description: Fihri OS module: network
@@ -213,15 +213,15 @@ Description: Fihri OS module: network
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-quickpanel
-Version: 1.0.5
+Version: 1.0.6
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: fihri-api-dock-1
-Filename: pilot-pool/main/fihri-mod-quickpanel_1.0.5_all.deb
-Size: 4152
-MD5sum: a8cd707cb438ef3791dec8fb613e2b9d
-SHA1: de40e79755996b16b4aac58b038b947c063fd08e
-SHA256: bf0251eab549b3cb4f95a4e655c926af3248febc2a4656f1046a074ad6cdd136
+Filename: pilot-pool/main/fihri-mod-quickpanel_1.0.6_all.deb
+Size: 10004
+MD5sum: 73f29a6aec00eada8dc3ddfc9301a924
+SHA1: 0b75774daf97acdbdfa7319246de917b6971e6ef
+SHA256: a4b1d6d1e3149dbc3124810c77b68a89da46344302a1f4b47a01dafe0eaa4f99
 Section: x11
 Priority: optional
 Description: Fihri OS module: quickpanel
@@ -230,17 +230,17 @@ Description: Fihri OS module: quickpanel
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-rdp
-Version: 1.1.2
+Version: 1.1.3
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: freerdp2-x11
 Breaks: fihri-service-pack-1 (<< 1.5.69)
 Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-rdp_1.1.2_all.deb
-Size: 73732
-MD5sum: ed0b863e16c18672e0cdaab1511fc907
-SHA1: 2cc6d10485570141b40478b31b12e5a430abc5da
-SHA256: 46b0490403fb85a3b14f1881ea47bd0bf90b3e748f84def6a84d27213488479a
+Filename: pilot-pool/main/fihri-mod-rdp_1.1.3_all.deb
+Size: 79452
+MD5sum: 1702e9d0c8d31427b7a471dddc23e16f
+SHA1: 04695d3d7d4956ed71d2a320481154fa38ae49b8
+SHA256: 55abce506472b3fa933383bf9a758da389be5e6999590965bc271d75b30be649
 Section: x11
 Priority: optional
 Description: Fihri OS module: rdp
@@ -249,15 +249,15 @@ Description: Fihri OS module: rdp
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-tray
-Version: 1.0.3
+Version: 1.0.4
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: fihri-api-dock-1
-Filename: pilot-pool/main/fihri-mod-tray_1.0.3_all.deb
-Size: 7216
-MD5sum: be6e0948c0e558db978c4039c0c983ef
-SHA1: be9d91a55f3455fa7cd7abb21f94fa92e9c92e25
-SHA256: 1d7b0c30e550ac8ead0eae74807a9c2d2885946fe80da7476e284510e3d94523
+Filename: pilot-pool/main/fihri-mod-tray_1.0.4_all.deb
+Size: 10492
+MD5sum: 678e802096d7e052c9c05e1572f7268d
+SHA1: 6b38b6511f07a66f8a6215163422ad5ad8855704
+SHA256: 2febe3f07086a0e2c04f89c9015b3d708a08f32cd72a141c6a6550762d51ec65
 Section: x11
 Priority: optional
 Description: Fihri OS module: tray
@@ -266,17 +266,17 @@ Description: Fihri OS module: tray
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-update-center
-Version: 1.1.8
+Version: 1.1.9
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: fihri-mod-gates
 Breaks: fihri-service-pack-1 (<< 1.5.69)
 Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-update-center_1.1.8_all.deb
-Size: 103500
-MD5sum: 8144161b63895ca5498e36c0ef25d34f
-SHA1: 834f06077a3a313832e2606dd952a59db9dcfdd9
-SHA256: a15a897515272316f1752206a34f4742b0878f57953d4f9cc9f005530aa8471d
+Filename: pilot-pool/main/fihri-mod-update-center_1.1.9_all.deb
+Size: 114620
+MD5sum: 994166083a7df91a40fb66b2c8c4710b
+SHA1: 5ab4eb20e5b7481d48a18f5b547b96d45050dfd5
+SHA256: f7aff1204c47d334e9bd9027ee227138f9b6e154ffaaad02a382240246657930
 Section: x11
 Priority: optional
 Description: Fihri OS module: update-center
