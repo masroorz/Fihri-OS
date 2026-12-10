@@ -91,6 +91,200 @@ Homepage: http://www.deepin.org/
 Description: the plugin of network service for deepin-service-manager
  deepin-service-plugin-network module
 
+Package: fihri-api-dock-1
+Version: 1
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: dde-shell (>= 1.0.10-1+canlinux19)
+Filename: pilot-pool/main/fihri-api-dock-1_1_all.deb
+Size: 3980
+MD5sum: 023853ca553495b063f5ca165e494208
+SHA1: d41722c7d0100c80513b56f8d0f0894d132eb707
+SHA256: 90f9847f9faabaeacff93d1bdc944a79a84e26d99810de90d160c14d02d1abf5
+Section: x11
+Priority: optional
+Description: Fihri OS module: api-dock-1
+ contract package dock-api v1 + plugin-geometry v1 + theme-tokens v1 (ships the contract documents)
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-apps
+Version: 1.0.3
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Filename: pilot-pool/main/fihri-mod-apps_1.0.3_all.deb
+Size: 38712
+MD5sum: 072952eb1d876b4d3e815274847f03fc
+SHA1: 76de774cd8c671533804d7bafa2dc623e5effe44
+SHA256: 9c936301382f8e68b41af23e41a87e7087405d6aba659b732b39296884288285
+Section: x11
+Priority: optional
+Description: Fihri OS module: apps
+ Fihri apps/integrations: Citrix launcher + certs/media, Cryptpad services, Elixiroffice updater, feedback, smart-store, allowed origins
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-desktop
+Version: 1.0.4
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: python3, dde-shell (>= 1.0.10-1+canlinux19)
+Filename: pilot-pool/main/fihri-mod-desktop_1.0.4_all.deb
+Size: 134928
+MD5sum: abdb27d4b9714c50b90d44a05709903e
+SHA1: 27762b247f3b777f9fe64347aad7be580c874468
+SHA256: b7f7329235dcf5c782e6e30eb13fb1c57da51ff4e9e816222beb13ff21ff2b2c
+Section: x11
+Priority: optional
+Description: Fihri OS module: desktop
+ desktop session bridges and watchdogs: theme/cc/power/dnd bridges, locker, nettray, launcher, screenshot/wallpaper, session enforcement, keepalive, storage/oom/zswap/driver tools, visual watchdog, ws sentinel
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-dock
+Version: 1.1.7
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: dde-shell (>= 1.0.10-1+canlinux19), fihri-api-dock-1
+Filename: pilot-pool/main/fihri-mod-dock_1.1.7_all.deb
+Size: 19252
+MD5sum: c48919d9b4a20fa19cf4c4c48ed2ecbb
+SHA1: fd3b8590269de00e9530d2fa8c836d6bd0689cf0
+SHA256: 7d407a803f0adf437d2ab214e0d584eb38387609709afe225a96d8767644942e
+Section: x11
+Priority: optional
+Description: Fihri OS module: dock
+ dock panel applets (taskmanager, launcher/search items, app items, context menu)
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-gates
+Version: 1.0.3
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: python3, python3-pil, python3-numpy, xdotool, scrot, x11-utils
+Breaks: fihri-service-pack-1 (<< 1.5.69)
+Replaces: fihri-service-pack-1 (<< 1.5.69)
+Filename: pilot-pool/main/fihri-mod-gates_1.0.3_all.deb
+Size: 15588
+MD5sum: f3283586a7bbb7a3f35e742dde03593b
+SHA1: 254cee8f6cc29430222ddfa2b79269672eeacdde
+SHA256: 091aa8fcb92b22972abcc0e9cff94d55b1821f6006a48aa29e11c2b6251cb2df
+Section: x11
+Priority: optional
+Description: Fihri OS module: gates
+ shared gate tooling: GUI gate, launchpad shape proof, regression watchdog
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-launchpad
+Version: 1.0.2
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: dde-launchpad, fihri-api-dock-1
+Filename: pilot-pool/main/fihri-mod-launchpad_1.0.2_all.deb
+Size: 8140
+MD5sum: fd4e0c7812114ea45e19c9eb9aa2f037
+SHA1: d42e95e28828c7de7eebfc43a1a175b949973aa8
+SHA256: bb4c9589297152149b5ec22f0e319ede350c209dfb7627bd4671b3448f9644b3
+Section: x11
+Priority: optional
+Description: Fihri OS module: launchpad
+ launchpad applet (OVALFIX radius clamp, shape proof)
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-network
+Version: 1.1.1
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: network-manager
+Breaks: fihri-service-pack-1 (<< 1.5.69)
+Replaces: fihri-service-pack-1 (<< 1.5.69)
+Filename: pilot-pool/main/fihri-mod-network_1.1.1_all.deb
+Size: 66568
+MD5sum: 1f4f87264465df3a4143ff4732d2f89c
+SHA1: edb719d1eefe7b9d2a1167bab3139511bfb67c1f
+SHA256: 6fc0a38b1e6f7ede2c2cb07977dff7afded239d0f3ada3411d428c52d3d60a6c
+Section: x11
+Priority: optional
+Description: Fihri OS module: network
+ network: uplink selection, live-wired netplan, domain join (adjoin) helper
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-quickpanel
+Version: 1.0.4
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: dde-shell (>= 1.0.10-1+canlinux19), fihri-api-dock-1
+Filename: pilot-pool/main/fihri-mod-quickpanel_1.0.4_all.deb
+Size: 4168
+MD5sum: a151d7867b4abb7b674d85391b8e5dcd
+SHA1: 3cb724c80e2ce4853155468695897969e35ed8c8
+SHA256: 4c26028f97276e73f4ba746b8ef5ea35012e974242242a2fadd12a49bd8ddb0f
+Section: x11
+Priority: optional
+Description: Fihri OS module: quickpanel
+ quick-panel applet and its panel popups (volume, bluetooth, battery, eye comfort, network, clock)
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-rdp
+Version: 1.1.2
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: freerdp2-x11
+Breaks: fihri-service-pack-1 (<< 1.5.69)
+Replaces: fihri-service-pack-1 (<< 1.5.69)
+Filename: pilot-pool/main/fihri-mod-rdp_1.1.2_all.deb
+Size: 73732
+MD5sum: ed0b863e16c18672e0cdaab1511fc907
+SHA1: 2cc6d10485570141b40478b31b12e5a430abc5da
+SHA256: 46b0490403fb85a3b14f1881ea47bd0bf90b3e748f84def6a84d27213488479a
+Section: x11
+Priority: optional
+Description: Fihri OS module: rdp
+ RDP stack: client, shadow server, session/geometry/audio helpers, guard, defaults
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-tray
+Version: 1.0.2
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: dde-shell (>= 1.0.10-1+canlinux19), dde-tray-loader (>= 1.0.4-3+canlinux28), fihri-api-dock-1
+Filename: pilot-pool/main/fihri-mod-tray_1.0.2_all.deb
+Size: 7244
+MD5sum: 7dc8b91d68c24cda1096250adace5c6e
+SHA1: 72be543486046b4000f957789f9c48b68ab554ee
+SHA256: 951164c45827644c0fe856a7dca7922fa0e75af4c81ecb5027412fd8fd598f90
+Section: x11
+Priority: optional
+Description: Fihri OS module: tray
+ tray applet, tray popups and the tray plugins (SNI, menus, tooltips)
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-update-center
+Version: 1.1.8
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fihri-mod-gates
+Breaks: fihri-service-pack-1 (<< 1.5.69)
+Replaces: fihri-service-pack-1 (<< 1.5.69)
+Filename: pilot-pool/main/fihri-mod-update-center_1.1.8_all.deb
+Size: 103500
+MD5sum: 8144161b63895ca5498e36c0ef25d34f
+SHA1: 834f06077a3a313832e2606dd952a59db9dcfdd9
+SHA256: a15a897515272316f1752206a34f4742b0878f57953d4f9cc9f005530aa8471d
+Section: x11
+Priority: optional
+Description: Fihri OS module: update-center
+ update center: updater, feed refresh, update guard + tray, applier, apt wrappers
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
 Package: libdde-shell
 Source: dde-shell
 Version: 1.0.10-1+canlinux19

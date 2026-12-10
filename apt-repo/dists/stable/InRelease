@@ -5,95 +5,95 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: stable
 Codename: stable
-Date: Wed, 09 Dec 2026 16:34:41 UTC
+Date: Thu, 10 Dec 2026 00:40:34 UTC
 Architectures: amd64
 Components: main hw-apple-macbook hw-lenovo-thinkpad hw-lenovo-other hw-dell-laptop hw-hp-laptop hw-asus-laptop hw-generic-laptop hw-desktop hw-gpu-nvidia apps 
 Description: Fihri OS update repository (stable + per-hardware suites + smart-store apps)
 MD5Sum:
  e0a4e4330bc29fa6893d2af40e9f9f2f 13347 apps/binary-amd64/Packages
- 15efe37d2851119b8059d50c1dca0540 5146 apps/binary-amd64/Packages.gz
- e21a55d4c92a9621af9e6f1032a0e8d2 8383 apps/dep11/Components-amd64.yml
- 0f5290d22528c1bc27cc844f8ffd1022 2324 apps/dep11/Components-amd64.yml.gz
+ 11b35590cbcaa35855cf6434794b78ed 5146 apps/binary-amd64/Packages.gz
+ 6face8576848fab8e5a66ee376898122 8383 apps/dep11/Components-amd64.yml
+ f4965c66001ce6d5ec86387bdfca245b 2323 apps/dep11/Components-amd64.yml.gz
  03c169ab3b142aaa33a667e1091aa156 440320 apps/dep11/icons-48x48.tar
  d6bb6daeb5f29477ee9694fa86ac1fc9 460800 apps/dep11/icons-64x64.tar
- 45b8220bbc471b360de1a3904ffd9b67 7406 hw-apple-macbook/binary-amd64/Packages
- d3bc7ca9a58baef0af297bbbd5731d80 3284 hw-apple-macbook/binary-amd64/Packages.gz
+ 501b66d8b88897cdb9a51c4dcdf2c8c1 12158 hw-apple-macbook/binary-amd64/Packages
+ 51093f4bc802b3c2d1a9885d5f00e590 3552 hw-apple-macbook/binary-amd64/Packages.gz
  054b453f93529b41a2fadcfeeeea6183 830 hw-asus-laptop/binary-amd64/Packages
- c5cfa9061ac849d1416e93c59af3c166 550 hw-asus-laptop/binary-amd64/Packages.gz
+ b4a7a46c8311313493b8cade0b4ef3c1 550 hw-asus-laptop/binary-amd64/Packages.gz
  8184d5200b877224b9da90a46f3765df 830 hw-dell-laptop/binary-amd64/Packages
- 944fac8d6b9163a216edf28072e75c07 550 hw-dell-laptop/binary-amd64/Packages.gz
+ 4ca16fa171093763f27fafe8cd1da94c 550 hw-dell-laptop/binary-amd64/Packages.gz
  aed95baf049fae10000de67b7076bdcf 803 hw-desktop/binary-amd64/Packages
- 3c76ef289e8356f17feb7e390a32fd35 539 hw-desktop/binary-amd64/Packages.gz
+ 35520277c0ce2fb30bafd55a5b5c0c72 539 hw-desktop/binary-amd64/Packages.gz
  a6b51aee0d82f95d3eb43131bb700d41 845 hw-generic-laptop/binary-amd64/Packages
- 48d550b9b1688f803b6421fcc6cd3ef1 547 hw-generic-laptop/binary-amd64/Packages.gz
+ ef272b0498bf40f725679fe901e69d87 547 hw-generic-laptop/binary-amd64/Packages.gz
  c20962325c68b35d5f30d8dead3dc4f6 1931 hw-gpu-nvidia/binary-amd64/Packages
- cb5e2afb9ebfccf349adbe79fa616aba 1033 hw-gpu-nvidia/binary-amd64/Packages.gz
+ 1cb1cf62af6b6de59d6d7b33be9c9f20 1033 hw-gpu-nvidia/binary-amd64/Packages.gz
  a454f98a20668014891e9462397f7d8c 818 hw-hp-laptop/binary-amd64/Packages
- f052f6ec21c9980beefecf112a4e19ad 542 hw-hp-laptop/binary-amd64/Packages.gz
+ 14e347074075bec3931517056f7e4fa2 542 hw-hp-laptop/binary-amd64/Packages.gz
  5a6fad86ddb0f28357915f1dcb1f7f57 845 hw-lenovo-other/binary-amd64/Packages
- 8b8fbeca7a94471a7f2dcaf62c59e18d 561 hw-lenovo-other/binary-amd64/Packages.gz
+ 90931b9484821d8e37d1447dc5eeef10 561 hw-lenovo-other/binary-amd64/Packages.gz
  516543abfa735e49ff35284b0fed958c 1041 hw-lenovo-thinkpad/binary-amd64/Packages
- 2a9cb33d904d569318e6ccf8f21f0ec8 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- a32369249d1f4c8df623c019dc181fad 3344510 main/binary-amd64/Packages
- 45507fb7b6ecdabfef37f59741239d98 1102406 main/binary-amd64/Packages.gz
+ a45a2e6d6a91a31b56a24c477d54f3d7 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
+ 98c63d5454c21d6cf50aaa2da1b1fa25 3426573 main/binary-amd64/Packages
+ 713eab503a55ff37eb1136aef2970cca 1133304 main/binary-amd64/Packages.gz
 SHA1:
  a8aee18a94b6f5339779a9e0b3f6a6635337956a 13347 apps/binary-amd64/Packages
- e4cd253f7eb5d32d77dbd04d4557d4c9f9c88856 5146 apps/binary-amd64/Packages.gz
- bff9b9c5637d356f7248625a67d79f3d530d4043 8383 apps/dep11/Components-amd64.yml
- ef7a57766fd2f5ecb9775e7f0d214fd9456d19b5 2324 apps/dep11/Components-amd64.yml.gz
+ 626e1b6cf4410760fc1decd73aeb3b14c84ec678 5146 apps/binary-amd64/Packages.gz
+ b56de2cd15f33106e8ccbc8570bd6fc88971fe69 8383 apps/dep11/Components-amd64.yml
+ 31ceb9f2807d67b362cfa49df5709840082a3316 2323 apps/dep11/Components-amd64.yml.gz
  5bbee09916ca130cd3d3ee8ca1d7945909a6b4cd 440320 apps/dep11/icons-48x48.tar
  cc079a5cab78e590f8074e5607555b2b8ffbde00 460800 apps/dep11/icons-64x64.tar
- ab0bb1cb0e389964813ba9963b20dd7fb734d225 7406 hw-apple-macbook/binary-amd64/Packages
- 2c48d556f4d43f36b0aed01dd79b5f74a6e6ffd4 3284 hw-apple-macbook/binary-amd64/Packages.gz
+ 47d52cf1ca6efdb4ff17050828a53f0428db7d82 12158 hw-apple-macbook/binary-amd64/Packages
+ 1acda2fc4c02409ec92a4ca01e46c43bd4cbeac6 3552 hw-apple-macbook/binary-amd64/Packages.gz
  b91948a7f6119a67f9f98aff76c8e8d541d9fb4a 830 hw-asus-laptop/binary-amd64/Packages
- ee407abd03c0e937f197a956e384b0470d4cca5c 550 hw-asus-laptop/binary-amd64/Packages.gz
+ 2c2625b601263858511091c7adb2504170a1e42e 550 hw-asus-laptop/binary-amd64/Packages.gz
  a81b7b0361f324a81859b786963bacb671d34f3c 830 hw-dell-laptop/binary-amd64/Packages
- 2723f5b11181bf91fd698298c1b86d46ea23c89d 550 hw-dell-laptop/binary-amd64/Packages.gz
+ 8abcba30a9464062ab7e59b2e0a25718a411cf08 550 hw-dell-laptop/binary-amd64/Packages.gz
  4ec2775b4f6de63c23eec9a0ded083dec7fa996f 803 hw-desktop/binary-amd64/Packages
- a547a6d89ba4f58b55af16798b176843e9dabce9 539 hw-desktop/binary-amd64/Packages.gz
+ be1fc488710af00ea66a22274b377789a1d70637 539 hw-desktop/binary-amd64/Packages.gz
  d9435ed9ddc8aecbf85da03c527fe59029826372 845 hw-generic-laptop/binary-amd64/Packages
- 9c2ed5d98c8ed257ba4812a4227da3572ab972e5 547 hw-generic-laptop/binary-amd64/Packages.gz
+ 7f57fa0d868d7c85f86cd96b85263f03c1d6baa4 547 hw-generic-laptop/binary-amd64/Packages.gz
  4ba11fb17aad75405bd0dc1558c67387b93b52b9 1931 hw-gpu-nvidia/binary-amd64/Packages
- 6e7ae75579318f5360c156ae7cb7a6addc4df769 1033 hw-gpu-nvidia/binary-amd64/Packages.gz
+ dcc529f6b14848756f80f057fef614b2574bfc1f 1033 hw-gpu-nvidia/binary-amd64/Packages.gz
  9425ffab1cb1010da8b890de402be121abf6f810 818 hw-hp-laptop/binary-amd64/Packages
- 6d77f81d27c2aa09ef1b6b1500cd0284e646347f 542 hw-hp-laptop/binary-amd64/Packages.gz
+ a148b84d7dce7d37cd30287a419cc3ca113f381e 542 hw-hp-laptop/binary-amd64/Packages.gz
  499d488b71bcd36f15b7a2890a0246a3c6c34226 845 hw-lenovo-other/binary-amd64/Packages
- 4da2035776b7690e9cd46860bcf48b96dfd416b3 561 hw-lenovo-other/binary-amd64/Packages.gz
+ 92407a075c30dcb41fa67a6c47238c48ec0feae2 561 hw-lenovo-other/binary-amd64/Packages.gz
  ac5eb0a316531ac8b1458089014f8503d7491992 1041 hw-lenovo-thinkpad/binary-amd64/Packages
- d48ce789cf7a15ab759c50bde16698da0c99af8d 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- 894fd37b6c98218a22393c962c0a944ea9da4b29 3344510 main/binary-amd64/Packages
- 454fb601ab2d8099f152365ba470f505b05a6d3f 1102406 main/binary-amd64/Packages.gz
+ 581f734bbb94162987c152e790ceb52836a2ef7d 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
+ 95f75a946ebb1125aecfd8dce69dab34916c9128 3426573 main/binary-amd64/Packages
+ aa280e6fa4ebd0000691b0b10afe702c09b2d9b6 1133304 main/binary-amd64/Packages.gz
 SHA256:
  89ae9ea7aabb80a324a9f124041039382f553d9c2312817a668600a310f0ea17 13347 apps/binary-amd64/Packages
- 22dac4992abfa7a407ff1388896bca08449c4a4320f414e901f22c59b797c074 5146 apps/binary-amd64/Packages.gz
- 33fdacc8b27195b0949949f7d0caf6e6618cc1fe1bfda06650b700d639590431 8383 apps/dep11/Components-amd64.yml
- 1cdf405f7ce0106c8954fd3b575076815f498c740226488e9e54be63bd43053c 2324 apps/dep11/Components-amd64.yml.gz
+ e7849ae401bf2588284d48434e0014474d5419c6095c47b5303b7ed2671cde67 5146 apps/binary-amd64/Packages.gz
+ d7d49f6d88b1b1958d182d2a4c6803fa0d1c6b1f6c1230aa3bc5488c4b35c143 8383 apps/dep11/Components-amd64.yml
+ e085c4d2d6e16b5f3995b528d71b87582dcb55ee99da74a76fb50a4a956c44a9 2323 apps/dep11/Components-amd64.yml.gz
  cc04be0bc4fdb24df36a5e05e880923eaed6b40d06a665a4d93ccfd6d0ae1ccb 440320 apps/dep11/icons-48x48.tar
  d2ba37b6701c7c4ef3db9b6e561aa77f9f4bc1934a151e85268b8c6762971f88 460800 apps/dep11/icons-64x64.tar
- 374f2f33c6722dda926286a0e95dda9a02d6bce48eca12df8c0c7918a637448a 7406 hw-apple-macbook/binary-amd64/Packages
- a97479aaee144cfae61fcfeecdbc835cc9837871dcdbff22729ae707b9ecd78c 3284 hw-apple-macbook/binary-amd64/Packages.gz
+ fc23f805df16efcd6ecd9d2852207096abb4e5a35aaaf6ddb1bf7e222da167ac 12158 hw-apple-macbook/binary-amd64/Packages
+ 272d70acd85e064af0bf55f2974278c081710599a1fe1ff93ed4a076846a8da0 3552 hw-apple-macbook/binary-amd64/Packages.gz
  80d3f96679b1db81d6bf6a84c1e972857a04f3e9c9167ded645923338fdc4653 830 hw-asus-laptop/binary-amd64/Packages
- 8db1ec4f4f7cef47302f371c835c3530e9327c5becaabb0bd699c320f20b8fc9 550 hw-asus-laptop/binary-amd64/Packages.gz
+ 36786d997e319919272d28cbb65f484f22a8ed74e90f147007c22479d2b689ba 550 hw-asus-laptop/binary-amd64/Packages.gz
  fea5a095c7a124ba37d2dd4479d9cbcc02c22cf664c3a8d7b99be38410357270 830 hw-dell-laptop/binary-amd64/Packages
- 2a1db1bd32ed16559e90351b5c8ac93399329a79df0cfef4b35d24e34b42fc4b 550 hw-dell-laptop/binary-amd64/Packages.gz
+ c447f6d9ec71bb98cfba12164a8b79baf74edd7562f98a4cfcdcf8619673f315 550 hw-dell-laptop/binary-amd64/Packages.gz
  a653904128e80420695a4389c9bc15206c54b49769edaef15a521d340aae6be3 803 hw-desktop/binary-amd64/Packages
- 8e967618bc324f9274e990329675ca2eb2fadc46df38caf31c60cefe2842f8eb 539 hw-desktop/binary-amd64/Packages.gz
+ ea05059a3ed2edf9573d48b504a482098bf0dae1bfd690bef702db8b59751ce1 539 hw-desktop/binary-amd64/Packages.gz
  d6831e3cff95ebf1fd121af0d2b38e317c9ce0d515d09b5152755b8e366d474b 845 hw-generic-laptop/binary-amd64/Packages
- a3e924f7c201bb6b7652b6f0fff4c90cf1e3999de76538c8cd713159a924adee 547 hw-generic-laptop/binary-amd64/Packages.gz
+ 0b4211e3b509a260f92cc229a26e95c2c5a2c918bf2813b38b70cf5c17a07302 547 hw-generic-laptop/binary-amd64/Packages.gz
  28ee80fb2dd9de6b6b4511eedfcf817a53f63f3fe058700693cdf67efdf4670b 1931 hw-gpu-nvidia/binary-amd64/Packages
- 9e9535d2b98972fad95438675ef80133f4dc6c61b58fbef287e7ea73a9140a6f 1033 hw-gpu-nvidia/binary-amd64/Packages.gz
+ 89cdc8342e123564261c2c4640f1746112b4bc3ecd9a4fa584178a2fe886782e 1033 hw-gpu-nvidia/binary-amd64/Packages.gz
  98ad58b621d17bd5bf6b12dab11b470500bf4eb7c2622a9e46b68774e0162d40 818 hw-hp-laptop/binary-amd64/Packages
- a46e8fcb286c893e409c470d5c633f3a45e0cd95f0013b3a97f4196e76b7afe0 542 hw-hp-laptop/binary-amd64/Packages.gz
+ 447567be4de000609a7c4ab2ea4ca248c2a21cceccba3207f00131a1586ccbe6 542 hw-hp-laptop/binary-amd64/Packages.gz
  4fc6a2d7259b892e5bf5af4ce5bcaeb14bc4ea60353d162e100220e86b328e96 845 hw-lenovo-other/binary-amd64/Packages
- 98ed993af0a3f1cf319054dc7bccc716629a549c29bc8546aa79238ebcf4aa87 561 hw-lenovo-other/binary-amd64/Packages.gz
+ 4f897e24b14af5f5d54e9a71e628cd0e393f972ee86492411e5603b926e7b9e0 561 hw-lenovo-other/binary-amd64/Packages.gz
  7bda4b1d8cb5434fa33eb5dcc655db8a10cdac8906d9a44f379feae9f16ba1c2 1041 hw-lenovo-thinkpad/binary-amd64/Packages
- 224a696a022ddd9746fdbcabe59d03dd2d04c0f30c64630dd140d2dbc11348d8 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- 2b84f6df1947e9d1cc0efc97aebf54fd8715499fb173a260e35e2fb0d034378c 3344510 main/binary-amd64/Packages
- 0264baf392cf7ee12aab59dffd6bcb8d214d27e79320365dc19c884b1bf1168b 1102406 main/binary-amd64/Packages.gz
+ 28cd2faaf3676c97f3675c1508bb52c94263e728d8e0bd1ff98ea26f15bd5b2e 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
+ c06e512a1fd03e44ad8b83efb0ca11a1265ddf06ec9a90b99636bc46f87ccae5 3426573 main/binary-amd64/Packages
+ 037cfea400caf22581b0b131b9fb50d94a2a1c24b03ed10f670edd9f8a5a8b02 1133304 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxmDIRYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwDcQA/AswFq/P74ecYmdJsn25pNEo8p1/
-5DZCeL5IrF6a519vAQDmw+ExCDLS7oUaOOlZDg8g8cq+LgAhY3cdCvzTY3CuCA==
-=CUPl
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCaxn1AxYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwQjUBAIMFYOa6hromJwZ6LrZ3wVCNKJUv
+LhrpA57eiskVdVeOAP0euNJ6PL2RfwT2XdGwKBPSJuQgQs7e4RDKCiep3ttIAA==
+=/cwU
 -----END PGP SIGNATURE-----
