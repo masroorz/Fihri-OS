@@ -92,23 +92,6 @@ Description: the plugin of network service for deepin-service-manager
  deepin-service-plugin-network module
 
 Package: fihri-api-dock-1
-Version: 1
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: dde-shell (>= 1.0.10-1+canlinux19)
-Filename: pilot-pool/main/fihri-api-dock-1_1_all.deb
-Size: 3980
-MD5sum: 023853ca553495b063f5ca165e494208
-SHA1: d41722c7d0100c80513b56f8d0f0894d132eb707
-SHA256: 90f9847f9faabaeacff93d1bdc944a79a84e26d99810de90d160c14d02d1abf5
-Section: x11
-Priority: optional
-Description: Fihri OS module: api-dock-1
- contract package dock-api v1 + plugin-geometry v1 + theme-tokens v1 (ships the contract documents)
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
-Package: fihri-api-dock-1
 Version: 2
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
@@ -141,23 +124,6 @@ Description: Fihri OS module: apps
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-desktop
-Version: 1.0.4
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: python3, dde-shell (>= 1.0.10-1+canlinux19)
-Filename: pilot-pool/main/fihri-mod-desktop_1.0.4_all.deb
-Size: 134928
-MD5sum: abdb27d4b9714c50b90d44a05709903e
-SHA1: 27762b247f3b777f9fe64347aad7be580c874468
-SHA256: b7f7329235dcf5c782e6e30eb13fb1c57da51ff4e9e816222beb13ff21ff2b2c
-Section: x11
-Priority: optional
-Description: Fihri OS module: desktop
- desktop session bridges and watchdogs: theme/cc/power/dnd bridges, locker, nettray, launcher, screenshot/wallpaper, session enforcement, keepalive, storage/oom/zswap/driver tools, visual watchdog, ws sentinel
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
-Package: fihri-mod-desktop
 Version: 1.0.5
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
@@ -171,23 +137,6 @@ Section: x11
 Priority: optional
 Description: Fihri OS module: desktop
  desktop session bridges and watchdogs: theme/cc/power/dnd bridges, locker, nettray, launcher, screenshot/wallpaper, session enforcement, keepalive, storage/oom/zswap/driver tools, visual watchdog, ws sentinel
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
-Package: fihri-mod-dock
-Version: 1.1.7
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: dde-shell (>= 1.0.10-1+canlinux19), fihri-api-dock-1
-Filename: pilot-pool/main/fihri-mod-dock_1.1.7_all.deb
-Size: 19252
-MD5sum: c48919d9b4a20fa19cf4c4c48ed2ecbb
-SHA1: fd3b8590269de00e9530d2fa8c836d6bd0689cf0
-SHA256: 7d407a803f0adf437d2ab214e0d584eb38387609709afe225a96d8767644942e
-Section: x11
-Priority: optional
-Description: Fihri OS module: dock
- dock panel applets (taskmanager, launcher/search items, app items, context menu)
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
@@ -228,23 +177,6 @@ Description: Fihri OS module: gates
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-launchpad
-Version: 1.0.2
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: dde-launchpad, fihri-api-dock-1
-Filename: pilot-pool/main/fihri-mod-launchpad_1.0.2_all.deb
-Size: 8140
-MD5sum: fd4e0c7812114ea45e19c9eb9aa2f037
-SHA1: d42e95e28828c7de7eebfc43a1a175b949973aa8
-SHA256: bb4c9589297152149b5ec22f0e319ede350c209dfb7627bd4671b3448f9644b3
-Section: x11
-Priority: optional
-Description: Fihri OS module: launchpad
- launchpad applet (OVALFIX radius clamp, shape proof)
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
-Package: fihri-mod-launchpad
 Version: 1.0.3
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
@@ -281,23 +213,6 @@ Description: Fihri OS module: network
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-quickpanel
-Version: 1.0.4
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: dde-shell (>= 1.0.10-1+canlinux19), fihri-api-dock-1
-Filename: pilot-pool/main/fihri-mod-quickpanel_1.0.4_all.deb
-Size: 4168
-MD5sum: a151d7867b4abb7b674d85391b8e5dcd
-SHA1: 3cb724c80e2ce4853155468695897969e35ed8c8
-SHA256: 4c26028f97276e73f4ba746b8ef5ea35012e974242242a2fadd12a49bd8ddb0f
-Section: x11
-Priority: optional
-Description: Fihri OS module: quickpanel
- quick-panel applet and its panel popups (volume, bluetooth, battery, eye comfort, network, clock)
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
-Package: fihri-mod-quickpanel
 Version: 1.0.5
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
@@ -330,23 +245,6 @@ Section: x11
 Priority: optional
 Description: Fihri OS module: rdp
  RDP stack: client, shadow server, session/geometry/audio helpers, guard, defaults
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
-Package: fihri-mod-tray
-Version: 1.0.2
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: dde-shell (>= 1.0.10-1+canlinux19), dde-tray-loader (>= 1.0.4-3+canlinux28), fihri-api-dock-1
-Filename: pilot-pool/main/fihri-mod-tray_1.0.2_all.deb
-Size: 7244
-MD5sum: 7dc8b91d68c24cda1096250adace5c6e
-SHA1: 72be543486046b4000f957789f9c48b68ab554ee
-SHA256: 951164c45827644c0fe856a7dca7922fa0e75af4c81ecb5027412fd8fd598f90
-Section: x11
-Priority: optional
-Description: Fihri OS module: tray
- tray applet, tray popups and the tray plugins (SNI, menus, tooltips)
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
