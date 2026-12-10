@@ -1794,6 +1794,22 @@ Homepage: https://github.com/linuxdeepin/deepin-system-monitor
 Description: A system monitor tool.
  System Monitor is a system tool monitoring and managing hardware load, program running and system services. It's capable to real-time monitor CPU status, memory footprint, and upload/download speed, manage system and application processes, search and force end processes as well.
 
+Package: fihri-api-dock-1
+Version: 2
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Filename: pool/main/fihri-api-dock-1_2_all.deb
+Size: 3952
+MD5sum: 7c645ff542bc4f2844cd34ebc8dc033a
+SHA1: e565390ec6da93b33b600be30e3a93be60f91962
+SHA256: ab6faf34679ec725e722dd3e66e78fd8309641dc005629ee140fb3c7751cb53f
+Section: x11
+Priority: optional
+Description: Fihri OS module: api-dock-1
+ contract package dock-api v1 + plugin-geometry v1 + theme-tokens v1 (ships the contract documents)
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
 Package: fihri-macbook-support
 Version: 1.0.0
 Architecture: all
@@ -1969,6 +1985,40 @@ Description: Fihri OS module: apps
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
+Package: fihri-mod-desktop
+Version: 1.0.5
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: python3
+Filename: pool/main/fihri-mod-desktop_1.0.5_all.deb
+Size: 134604
+MD5sum: 577253ecac806dccda00bae3f9cb92dc
+SHA1: 82e9dfdbba63d735b898743d33a0710f095bfeb4
+SHA256: 6eab8881a3fb12dc56b438adf880356f111a3f56fcd92a8e730b394339b3e850
+Section: x11
+Priority: optional
+Description: Fihri OS module: desktop
+ desktop session bridges and watchdogs: theme/cc/power/dnd bridges, locker, nettray, launcher, screenshot/wallpaper, session enforcement, keepalive, storage/oom/zswap/driver tools, visual watchdog, ws sentinel
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-dock
+Version: 1.1.8
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fihri-api-dock-1
+Filename: pool/main/fihri-mod-dock_1.1.8_all.deb
+Size: 19248
+MD5sum: 26d67b401619923e8b53f8ead2452cbd
+SHA1: 47b5007cbdf82225762093d3e6bb118db6d11f4e
+SHA256: 794b461f655ae8d5bec7450a85ddea415f8faaa6264433f8ad3cba286c698566
+Section: x11
+Priority: optional
+Description: Fihri OS module: dock
+ dock panel applets (taskmanager, launcher/search items, app items, context menu)
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
 Package: fihri-mod-gates
 Version: 1.0.3
 Architecture: all
@@ -1985,6 +2035,23 @@ Section: x11
 Priority: optional
 Description: Fihri OS module: gates
  shared gate tooling: GUI gate, launchpad shape proof, regression watchdog
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-launchpad
+Version: 1.0.3
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: dde-launchpad, fihri-api-dock-1
+Filename: pool/main/fihri-mod-launchpad_1.0.3_all.deb
+Size: 8136
+MD5sum: 07f53c60d104a97a2463d2bbef184aba
+SHA1: e0fac491cbc0ab63dc2029a5940c3d50a47064ac
+SHA256: 71b0bfa1c9f86a9ffb88c8356d5928ecba549d816b7eb0e9fffc45567d6d707f
+Section: x11
+Priority: optional
+Description: Fihri OS module: launchpad
+ launchpad applet (OVALFIX radius clamp, shape proof)
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
@@ -2007,6 +2074,23 @@ Description: Fihri OS module: network
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
+Package: fihri-mod-quickpanel
+Version: 1.0.5
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fihri-api-dock-1
+Filename: pool/main/fihri-mod-quickpanel_1.0.5_all.deb
+Size: 4152
+MD5sum: a8cd707cb438ef3791dec8fb613e2b9d
+SHA1: de40e79755996b16b4aac58b038b947c063fd08e
+SHA256: bf0251eab549b3cb4f95a4e655c926af3248febc2a4656f1046a074ad6cdd136
+Section: x11
+Priority: optional
+Description: Fihri OS module: quickpanel
+ quick-panel applet and its panel popups (volume, bluetooth, battery, eye comfort, network, clock)
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
 Package: fihri-mod-rdp
 Version: 1.1.2
 Architecture: all
@@ -2023,6 +2107,23 @@ Section: x11
 Priority: optional
 Description: Fihri OS module: rdp
  RDP stack: client, shadow server, session/geometry/audio helpers, guard, defaults
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-tray
+Version: 1.0.3
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fihri-api-dock-1
+Filename: pool/main/fihri-mod-tray_1.0.3_all.deb
+Size: 7216
+MD5sum: be6e0948c0e558db978c4039c0c983ef
+SHA1: be9d91a55f3455fa7cd7abb21f94fa92e9c92e25
+SHA256: 1d7b0c30e550ac8ead0eae74807a9c2d2885946fe80da7476e284510e3d94523
+Section: x11
+Priority: optional
+Description: Fihri OS module: tray
+ tray applet, tray popups and the tray plugins (SNI, menus, tooltips)
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
