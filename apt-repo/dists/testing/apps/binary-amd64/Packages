@@ -1,17 +1,17 @@
 Package: fihri-service-pack-1
-Version: 1.5.78
+Version: 1.5.79
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: fihri-api-dock-1, fihri-api-gates-1, fihri-mod-apps (>= 1.1.0), fihri-mod-audio (>= 1.0.0), fihri-mod-desktop (>= 1.2.0), fihri-mod-dock (>= 1.3.0), fihri-mod-gates (>= 1.3.0), fihri-mod-launchpad (>= 1.2.0), fihri-mod-network (>= 1.3.0), fihri-mod-quickpanel (>= 1.2.0), fihri-mod-rdp (>= 1.3.0), fihri-mod-tray (>= 1.2.0), fihri-mod-update-center (>= 1.4.1), curl, ca-certificates, gnupg, dpkg-dev, python3, python3-gi, gir1.2-gtk-3.0, python3-secretstorage, python3-yaml, ntfs-3g, exfatprogs, bluez (>= 5.64), libspa-0.2-bluetooth, pulseaudio-module-bluetooth, network-manager-openvpn, network-manager-l2tp, network-manager-openconnect, network-manager-strongswan, network-manager-vpnc, network-manager-sstp, libkf5itemviews5, libkf5widgetsaddons5, dde-calendar (= 5.9.1-4build2+canlinux1), canlinux-laptop-hotkeys (= 1.0.1)
-Recommends: dcc-network-plugin (>= 2.0.34-1+canlinux1), libdde-network-core (>= 2.0.34-1+canlinux1), fihri-usb-tethering-support (= 1.0.0), ipheth-utils, libimobiledevice-utils, deepin-fcitx5configtool-plugin (>= 6.0.9-0+canlinux1), dde-disk-mount-plugin (>= 6.0.55-0+canlinux1), touchegg (>= 1.1.1), fihri-nvidia-open, fihri-steam-native
+Depends: fihri-api-dock-1, fihri-api-gates-1, fihri-mod-apps (>= 1.1.0), fihri-mod-audio (>= 1.0.1), fihri-mod-desktop (>= 1.2.0), fihri-mod-dock (>= 1.3.2), fihri-mod-gates (>= 1.3.0), fihri-mod-launchpad (>= 1.2.0), fihri-mod-network (>= 1.3.0), fihri-mod-quickpanel (>= 1.2.0), fihri-mod-rdp (>= 1.3.0), fihri-mod-tray (>= 1.2.0), fihri-mod-update-center (>= 1.4.2), curl, ca-certificates, gnupg, dpkg-dev, python3, python3-gi, gir1.2-gtk-3.0, python3-secretstorage, python3-yaml, ntfs-3g, exfatprogs, bluez (>= 5.64), libspa-0.2-bluetooth, pulseaudio-module-bluetooth, network-manager-openvpn, network-manager-l2tp, network-manager-openconnect, network-manager-strongswan, network-manager-vpnc, network-manager-sstp, libkf5itemviews5, libkf5widgetsaddons5, dde-calendar (= 5.9.1-4build2+canlinux1), canlinux-laptop-hotkeys (= 1.0.1)
+Recommends: dcc-network-plugin (>= 2.0.34-1+canlinux1), libdde-network-core (>= 2.0.34-1+canlinux1), fihri-usb-tethering-support (= 1.0.0), ipheth-utils, libimobiledevice-utils, deepin-fcitx5configtool-plugin (>= 6.0.9-0+canlinux1), dde-disk-mount-plugin (>= 6.0.55-0+canlinux1), touchegg (>= 1.1.1)
 Breaks: fihri-macbook-fixes (<< 1.0.3), fihri-mod-desktop (<< 1.0.4)
 Replaces: fihri-update-bootstrap (<< 1.1.0), fihri-macbook-support (<< 1.2.5), fihri-macbook-fixes (<< 1.0.3), fihri-mod-desktop (<< 1.0.4)
 Provides: fihri-update-bootstrap
-Filename: pilot-pool/apps/fihri-service-pack-1_1.5.78_all.deb
-Size: 4304550
-MD5sum: 6a64eb68b31bfc576279bc69a2cad3e1
-SHA1: f6e1c59ba40e285d9a96ae07e9766c09ec81957c
-SHA256: d3098a1c387d5d59e9f419ace867ea380386801dda9954c6ed12ec061baf3e42
+Filename: pilot-pool/apps/fihri-service-pack-1_1.5.79_all.deb
+Size: 4305042
+MD5sum: 3594ebe1ee512a578d1113e245602e78
+SHA1: 3125d0a5182352e4253eb689f2ce5dd80a5d0048
+SHA256: 27bdba0b841fc8bda70cde0b7d005730a717c234e97a62e116f1b199a1bb2621
 Section: admin
 Priority: optional
 Description: Fihri OS 1.0 Service Pack 1
@@ -28,7 +28,7 @@ Description: Fihri OS 1.0 Service Pack 1
  1.5.60/61 LANGBAR anchor never ran on it): Fcitx menus anchored at the
  embedded (0,0) and the geometry echo walked the surface until the icon
  died. SNI menu + Activate now anchored on EmbedPlugin::rawGlobalPos
- (dde-tray-loader canlinux30); single translucent popup layer
+ (dde-tray-loader canlinux31); single translucent popup layer
  scope level (TTSIDE3 anchorItem, dead toolTip.id bind removed).
  1.5.61 (2026-12-08) - FIHRI-LANGBAR-GATE: same payload as 1.5.60; the
  LANGBAR selftest gate used nm | grep -q under pipefail (SIGPIPE false FAIL).

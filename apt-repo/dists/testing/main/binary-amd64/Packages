@@ -35,18 +35,18 @@ Description: DDE Shell example
  This package contains some plugins based on dde-shell plugin system.
 
 Package: dde-tray-loader
-Version: 1.0.4-3+canlinux30
+Version: 1.0.4-3+canlinux31
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 13969
+Installed-Size: 13955
 Depends: dde-daemon (>= 5.13.12), dde-qt5xcb-plugin (>= 5.0.25), deepin-desktop-schemas (>= 5.9.14), deepin-service-plugin-network, libdframeworkdbus2 (>= 6.0.1), libdtkcore5 (>= 5.4.14), libdtkgui5 (>= 5.7), libdtkwidget5 (>= 5.4.19), qtxdg-dev-tools, startdde (>= 5.8.9), libc6 (>= 2.34), libdbusmenu-qt5-2 (>= 0.9.3+14.10.20140619), libdtklog (>= 0.0), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.12.0), libgsettings-qt1 (>= 0.1+14.04.20140408), libkf5networkmanagerqt6 (>= 5.103.0-1deepin2), libnm0 (>= 1.22.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.12.2) | libqt5gui5-gles (>= 5.12.2), libqt5network5t64 (>= 5.0.2), libqt5svg5 (>= 5.6.0~beta), libqt5waylandclient5 (>= 5.10.1), libqt5widgets5t64 (>= 5.15.1), libstdc++6 (>= 6), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-ewmh2 (>= 0.4.1), libxcb-image0 (>= 0.2), libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-xtest0, libxcb1, libxcursor1 (>> 1.1.2), libxtst6, qtbase-abi-5-15-13, qtwayland-client-abi-5-15-13
 Conflicts: dde-dock, dde-dock-onboard-plugin
 Replaces: dde-dock, dde-dock-onboard-plugin
-Filename: pilot-pool/main/dde-tray-loader_1.0.4-3+canlinux30_amd64.deb
-Size: 2583836
-MD5sum: 55bb89391da568c2969f0a27f0b0cada
-SHA1: d65b475bae826de23daabcd049150cd5381949fd
-SHA256: 5e8e40d34bcae060e1ba045cbbe9d7a2ec92a522b0846b6661af12ad8effe2f1
+Filename: pilot-pool/main/dde-tray-loader_1.0.4-3+canlinux31_amd64.deb
+Size: 2569296
+MD5sum: 47c4f6bd68e1ef6b55e1edd774f8f2cf
+SHA1: aa6098a35eeb4f1b19302be044c9481956617c21
+SHA256: 8f6149b7fe03322201a956604e7d1fbdb5326dbbb52fb52c4712ddefcbc547ac
 Section: devel
 Priority: optional
 Homepage: http://www.deepin.org/
@@ -55,18 +55,18 @@ Description: deepin desktop-environment - the plugins of tray for dde-dock
 
 Package: dde-tray-loader-dev
 Source: dde-tray-loader
-Version: 1.0.4-3+canlinux30
+Version: 1.0.4-3+canlinux31
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 157
+Installed-Size: 143
 Conflicts: dde-dock-dev
 Replaces: dde-dock-dev
 Provides: dde-dock-dev (= 6.1.0)
-Filename: pilot-pool/main/dde-tray-loader-dev_1.0.4-3+canlinux30_amd64.deb
-Size: 45146
-MD5sum: 13d98509c2f211a6882e9694c120df0d
-SHA1: 5ff850c1029c4246abd3dd375c74e6ad6d1b92be
-SHA256: aedb1b3167b66b9364904a078a3c2e72da1ce6b75fbdaedc8a89e26f26640471
+Filename: pilot-pool/main/dde-tray-loader-dev_1.0.4-3+canlinux31_amd64.deb
+Size: 31014
+MD5sum: c42793e88db9b8e15ffbf2bf8bb979a7
+SHA1: 33a0198f7875c7461bf645466020c423f6b65a1b
+SHA256: 1ddd904c68f49306cd91b27d5fe1b38d052025c381aa5544d95fe36b2e8c671a
 Section: devel
 Priority: optional
 Homepage: http://www.deepin.org/
@@ -75,16 +75,16 @@ Description: deepin desktop-environment - tray plugins module development files
 
 Package: deepin-service-plugin-network
 Source: dde-tray-loader
-Version: 1.0.4-3+canlinux30
+Version: 1.0.4-3+canlinux31
 Architecture: amd64
 Maintainer: Deepin Packages Builder <packages@deepin.com>
-Installed-Size: 470
+Installed-Size: 456
 Depends: curl, libc6 (>= 2.14), libdtkcore5 (>= 5.4.0), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.12.0), libkf5networkmanagerqt6 (>= 5.103.0-1deepin2), libnm0 (>= 1.22.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5network5t64 (>= 5.0.2), libstdc++6 (>= 5.2)
-Filename: pilot-pool/main/deepin-service-plugin-network_1.0.4-3+canlinux30_amd64.deb
-Size: 152348
-MD5sum: 394d80f9c00b312c2d424e4500adb115
-SHA1: bdc292b181d4e33f5e4131e80a11d08b8c40b8a1
-SHA256: 1aba6fe07fe9b6dc5b6856f4ffda4c80e6bdcf8445741e8841ffaaf2594902b8
+Filename: pilot-pool/main/deepin-service-plugin-network_1.0.4-3+canlinux31_amd64.deb
+Size: 137844
+MD5sum: 3c6ce4767f9758cfa482ad971942d6d9
+SHA1: 64781a2907b22b61e85675eac71dc553cb889d14
+SHA256: 0b566eb9a38e811055cbb0311abbb966ac084c7efd8c816a9e2c5db42f4a5cc6
 Section: devel
 Priority: optional
 Homepage: http://www.deepin.org/
@@ -140,15 +140,15 @@ Description: Fihri OS module: apps
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-audio
-Version: 1.0.1
+Version: 1.0.0
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: python3, dde-daemon, pulseaudio-utils
-Filename: pilot-pool/main/fihri-mod-audio_1.0.1_all.deb
-Size: 7120
-MD5sum: 735d831b4e63e7b08c2e06c01d5efed2
-SHA1: 0c532e7823b9e8eaf54d7557ffc0c6751f1323c8
-SHA256: 457e666bb60f270596ed7d38b59e714c88e9b6292058130d216f14c75487989e
+Filename: pilot-pool/main/fihri-mod-audio_1.0.0_all.deb
+Size: 6976
+MD5sum: 1d22dd1b0f3703637940b603adf1eb86
+SHA1: 9435dbe7c92ad067f6dc8bb884d4904034d8203c
+SHA256: 375fe0ff772f50a5c6a655f0331a2a466f0e2468f6aff4ef87e50b4b7dd8d7d6
 Section: x11
 Priority: optional
 Description: Fihri OS module: audio
@@ -174,15 +174,15 @@ Description: Fihri OS module: desktop
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-dock
-Version: 1.3.1
+Version: 1.3.2
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: fihri-api-dock-1 (>= 4)
-Filename: pilot-pool/main/fihri-mod-dock_1.3.1_all.deb
-Size: 25268
-MD5sum: 7b40eba1f24ba4c34d7e36d7ed4746ff
-SHA1: 3fee2ec6d0dcf0f8df2905d02204b11f6b9e8848
-SHA256: b2cf6142a389bae1902b0334e813a1dc3612cf30dfbcff5a76505a92549a9f12
+Filename: pilot-pool/main/fihri-mod-dock_1.3.2_all.deb
+Size: 25616
+MD5sum: 891458b5958e79e337e8ec806e9c4e4b
+SHA1: 909c46ffdbd4bc34f367f2bcbfb51ef63b2b4bb2
+SHA256: 4883d61bf0187742d55aded85a0711fc885753f27152972ca01487ba064eda18
 Section: x11
 Priority: optional
 Description: Fihri OS module: dock
@@ -191,17 +191,17 @@ Description: Fihri OS module: dock
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-gates
-Version: 1.3.2
+Version: 1.3.3
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: python3, python3-pil, python3-numpy, xdotool, scrot, x11-utils
 Breaks: fihri-service-pack-1 (<< 1.5.69)
 Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-gates_1.3.2_all.deb
-Size: 36004
-MD5sum: f9870e0e6a4e7cdbc83ce5f4543fb020
-SHA1: b06dff6a8629c96e78d78e93a7db93d223fac7c6
-SHA256: cdfb3f128992d4af8c638864b15e00330213fcc90496762aa502c909bf326687
+Filename: pilot-pool/main/fihri-mod-gates_1.3.3_all.deb
+Size: 36016
+MD5sum: 3357119a3dd9d8654e71ae9fd6618c99
+SHA1: c6264cdafe27791f9fcb6969f1eb8c7859717f71
+SHA256: 25748966e705c394ff0a2c0fccaa2bd660feaa76695880a3cbf41dd2d1d02ca3
 Section: x11
 Priority: optional
 Description: Fihri OS module: gates
@@ -227,17 +227,17 @@ Description: Fihri OS module: launchpad
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-network
-Version: 1.3.0
+Version: 1.3.1
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: network-manager
 Breaks: fihri-service-pack-1 (<< 1.5.69)
 Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-network_1.3.0_all.deb
+Filename: pilot-pool/main/fihri-mod-network_1.3.1_all.deb
 Size: 71300
-MD5sum: bbc05deda4e6787e2f2128a7424f828e
-SHA1: 5be46fdc60c6ab755d83ec271508b5e00c676f4e
-SHA256: 0a2c2213540c8e36b710f71b47366acd16aa3619354ebbd53794462effca2c68
+MD5sum: 298dcea94dbb82983f3d81262106d82d
+SHA1: 4796c61f449ca6f65d8d2d88372ddeb50411a1eb
+SHA256: e21659f01130c9f37c79d30c69748eeabc29986f0b773fb2e81bb5f2ef89954a
 Section: x11
 Priority: optional
 Description: Fihri OS module: network
@@ -246,15 +246,15 @@ Description: Fihri OS module: network
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-quickpanel
-Version: 1.2.0
+Version: 1.2.1
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: fihri-api-dock-1 (>= 4)
-Filename: pilot-pool/main/fihri-mod-quickpanel_1.2.0_all.deb
-Size: 11744
-MD5sum: 3734ee0ffb0b83b3cdfc64a4ab95ba84
-SHA1: 9b9900770d92e68ef01448dda1adf109c6126e0e
-SHA256: 82840a1442e92865c97295581a3ad1d23002bf6193bbb9e258c155455e46a57c
+Filename: pilot-pool/main/fihri-mod-quickpanel_1.2.1_all.deb
+Size: 11748
+MD5sum: 101b0ccc31891e8a336fc29480b5c260
+SHA1: 99dd37a7e89f34eb998e8048cefc5caa57863dbb
+SHA256: a05a9e7a407fdc5da7baabf447794fe01193d227b8856fb850d78e673a654542
 Section: x11
 Priority: optional
 Description: Fihri OS module: quickpanel
@@ -299,17 +299,17 @@ Description: Fihri OS module: tray
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-update-center
-Version: 1.4.1
+Version: 1.4.2
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: fihri-api-gates-1, python3-dbus, python3-gi
 Breaks: fihri-service-pack-1 (<< 1.5.69)
 Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-update-center_1.4.1_all.deb
-Size: 130544
-MD5sum: d3b80747a2e72b2d4045634d140a70e3
-SHA1: c2e2594c1f8e499e4afa3ece2555f05cb642a57c
-SHA256: bc999968aae88eacab01d37f2ea86aa0809ceeb65f52dfdba2076ff69105e3ef
+Filename: pilot-pool/main/fihri-mod-update-center_1.4.2_all.deb
+Size: 132700
+MD5sum: 1002e7513876fae234dc4751d69dd507
+SHA1: e3c4b665e216a2db75e168a597786f4cf95ac324
+SHA256: 70136aba33d738fb105ebf61792ea4c5a628a91a40124f391a43f34d95e12b19
 Section: x11
 Priority: optional
 Description: Fihri OS module: update-center
