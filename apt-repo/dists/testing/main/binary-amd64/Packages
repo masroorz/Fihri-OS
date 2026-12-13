@@ -299,21 +299,21 @@ Description: Fihri OS module: tray
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-update-center
-Version: 1.4.0
+Version: 1.4.1
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: fihri-api-gates-1
+Depends: fihri-api-gates-1, python3-dbus, python3-gi
 Breaks: fihri-service-pack-1 (<< 1.5.69)
 Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-update-center_1.4.0_all.deb
-Size: 120680
-MD5sum: 323ffcdeb45c29242e17a60b86ecdef0
-SHA1: 337b62a3cbf4418a4f8f02b31c03cd79d89d8faa
-SHA256: bf76e1d77239d772a62af9299a9b0a01a4b2f6977c9f02df616b09a80de847c1
+Filename: pilot-pool/main/fihri-mod-update-center_1.4.1_all.deb
+Size: 130544
+MD5sum: d3b80747a2e72b2d4045634d140a70e3
+SHA1: c2e2594c1f8e499e4afa3ece2555f05cb642a57c
+SHA256: bc999968aae88eacab01d37f2ea86aa0809ceeb65f52dfdba2076ff69105e3ef
 Section: x11
 Priority: optional
 Description: Fihri OS module: update-center
- update center: updater, feed refresh, update guard + tray, applier, apt wrappers
+ update center: updater, feed refresh, update guard + tray, applier, apt wrappers; session-authorized installs (FIHRI-UPAUTH1)
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
