@@ -140,15 +140,15 @@ Description: Fihri OS module: apps
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-audio
-Version: 1.0.0
+Version: 1.0.1
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: python3, dde-daemon, pulseaudio-utils
-Filename: pilot-pool/main/fihri-mod-audio_1.0.0_all.deb
-Size: 6976
-MD5sum: 1d22dd1b0f3703637940b603adf1eb86
-SHA1: 9435dbe7c92ad067f6dc8bb884d4904034d8203c
-SHA256: 375fe0ff772f50a5c6a655f0331a2a466f0e2468f6aff4ef87e50b4b7dd8d7d6
+Filename: pilot-pool/main/fihri-mod-audio_1.0.1_all.deb
+Size: 7120
+MD5sum: 735d831b4e63e7b08c2e06c01d5efed2
+SHA1: 0c532e7823b9e8eaf54d7557ffc0c6751f1323c8
+SHA256: 457e666bb60f270596ed7d38b59e714c88e9b6292058130d216f14c75487989e
 Section: x11
 Priority: optional
 Description: Fihri OS module: audio
