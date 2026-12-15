@@ -1,3 +1,20 @@
+Package: fihri-mod-desktop
+Version: 1.2.3
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: python3
+Filename: pilot-pool/main/fihri-mod-desktop_1.2.3_all.deb
+Size: 149856
+MD5sum: 4d0905730c7c4b54cb464169007922ab
+SHA1: 2b6599b8e62ac5764902e835230b0b5da5d08d01
+SHA256: e6731052a33005a49b471df86e20d2fd21daacd8fe780b56256e00d3c3d749fa
+Section: x11
+Priority: optional
+Description: Fihri OS module: desktop
+ desktop session bridges and watchdogs: theme/cc/power/dnd bridges, locker, nettray, launcher, screenshot/wallpaper, session enforcement, keepalive, storage/oom/zswap/driver tools, visual watchdog, ws sentinel
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
 Package: fihri-mod-network
 Version: 1.3.2
 Architecture: all
