@@ -1482,6 +1482,23 @@ Description: Fihri OS module: desktop
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
+Package: fihri-mod-desktop
+Version: 1.2.2
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: python3
+Filename: pool/main/fihri-mod-desktop_1.2.2_all.deb
+Size: 149552
+MD5sum: 890053148acacac30dca82ed3ca3f7ec
+SHA1: 2d1e54f4ea39bc1620c9afdfd9bff0c726e85e61
+SHA256: 471e65b34fb43a20641b5188da90db121007d1005e716d909837d36bdc90afc5
+Section: x11
+Priority: optional
+Description: Fihri OS module: desktop
+ desktop session bridges and watchdogs: theme/cc/power/dnd bridges, locker, nettray, launcher, screenshot/wallpaper, session enforcement, keepalive, storage/oom/zswap/driver tools, visual watchdog, ws sentinel
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
 Package: fihri-mod-dock
 Version: 1.1.9
 Architecture: all

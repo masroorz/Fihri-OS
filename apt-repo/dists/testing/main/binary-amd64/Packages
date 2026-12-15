@@ -1,13 +1,13 @@
 Package: fihri-mod-desktop
-Version: 1.2.1
+Version: 1.2.2
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: python3
-Filename: pilot-pool/main/fihri-mod-desktop_1.2.1_all.deb
-Size: 148272
-MD5sum: d0296a00c98db8f6747ad0bcbe0eb7e5
-SHA1: cdb5fc7aeafc2eb4c31fe660f9b14f5ee39f4a9a
-SHA256: 8037c413c1d1d6adce2aa6c4d199f1af4f695c6f42616e958d69059b9dcd3c77
+Filename: pilot-pool/main/fihri-mod-desktop_1.2.2_all.deb
+Size: 149552
+MD5sum: 890053148acacac30dca82ed3ca3f7ec
+SHA1: 2d1e54f4ea39bc1620c9afdfd9bff0c726e85e61
+SHA256: 471e65b34fb43a20641b5188da90db121007d1005e716d909837d36bdc90afc5
 Section: x11
 Priority: optional
 Description: Fihri OS module: desktop
