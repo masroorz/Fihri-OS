@@ -1,20 +1,3 @@
-Package: fihri-mod-desktop
-Version: 1.2.4
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: python3
-Filename: pilot-pool/main/fihri-mod-desktop_1.2.4_all.deb
-Size: 147228
-MD5sum: c50baae2780ceca4ecd8f36cc21a7ffa
-SHA1: 8806208327235c8198b9be803cd2607856f5e4b4
-SHA256: 4f61417e37cf8b4372c9b8199c56adbb969eaf8934d252b9880346227afbd8ee
-Section: x11
-Priority: optional
-Description: Fihri OS module: desktop
- desktop session bridges and watchdogs: theme/cc/power/dnd bridges, locker, nettray, launcher, screenshot/wallpaper, session enforcement, keepalive, storage/oom/zswap/driver tools, visual watchdog, ws sentinel
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
 Package: fihri-mod-network
 Version: 1.3.2
 Architecture: all
@@ -54,40 +37,21 @@ Description: Fihri OS module: rdp
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-rdp
-Version: 1.3.2
+Version: 1.3.3
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: freerdp2-x11
 Breaks: fihri-service-pack-1 (<< 1.5.69)
 Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-rdp_1.3.2_all.deb
-Size: 82084
-MD5sum: e77e67bc5cd0b3b97f24fc4152c109b6
-SHA1: 01a22bdc0e9e2eac6bbfa1fac7fe19547a3c56b3
-SHA256: b6f5014a2c272bec96fd91405d62e6dc35c9f315949ff6e685be50384eeecf96
+Filename: pilot-pool/main/fihri-mod-rdp_1.3.3_all.deb
+Size: 83240
+MD5sum: 930c6762b1209a0cc1029c9dc05b871e
+SHA1: 2e897bee552caca8cbef13311a72d01b5a0ee9c9
+SHA256: 5d04901ab3eaff822b200e6d116a7309adc0c61a81311144a47b3025e43e4512
 Section: x11
 Priority: optional
 Description: Fihri OS module: rdp
  RDP stack: client, shadow server, session/geometry/audio helpers, guard, defaults
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
-Package: fihri-mod-update-center
-Version: 1.4.3
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: fihri-api-gates-1, python3-dbus, python3-gi
-Breaks: fihri-service-pack-1 (<< 1.5.69)
-Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-update-center_1.4.3_all.deb
-Size: 132716
-MD5sum: 37e62a56c6b806a599b68e23ceb22378
-SHA1: c48c1161e5942efb6a4b6e1e4a7071e328d16938
-SHA256: a7a93f6d69aba7621d1eea3590518c6f6d63ede2f3962937f40f1c8e6a8bbfdd
-Section: x11
-Priority: optional
-Description: Fihri OS module: update-center
- update center: updater, feed refresh, update guard + tray, applier, apt wrappers; session-authorized installs (FIHRI-UPAUTH1)
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
