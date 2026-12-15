@@ -1,20 +1,3 @@
-Package: fihri-mod-desktop
-Version: 1.2.2
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: python3
-Filename: pilot-pool/main/fihri-mod-desktop_1.2.2_all.deb
-Size: 149552
-MD5sum: 890053148acacac30dca82ed3ca3f7ec
-SHA1: 2d1e54f4ea39bc1620c9afdfd9bff0c726e85e61
-SHA256: 471e65b34fb43a20641b5188da90db121007d1005e716d909837d36bdc90afc5
-Section: x11
-Priority: optional
-Description: Fihri OS module: desktop
- desktop session bridges and watchdogs: theme/cc/power/dnd bridges, locker, nettray, launcher, screenshot/wallpaper, session enforcement, keepalive, storage/oom/zswap/driver tools, visual watchdog, ws sentinel
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
 Package: fihri-mod-network
 Version: 1.3.2
 Architecture: all
@@ -50,6 +33,23 @@ Section: x11
 Priority: optional
 Description: Fihri OS module: rdp
  RDP stack: client, shadow server, session/geometry/audio helpers, guard, defaults
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-safeboot
+Version: 1.0.0
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: bash, systemd, python3
+Filename: pilot-pool/main/fihri-mod-safeboot_1.0.0_all.deb
+Size: 10836
+MD5sum: 265d9131dfa329bb68125fa8ded073d2
+SHA1: f8f210d92c9b9314146972133c125a0056a2f8dd
+SHA256: 28185eccff0195b590e16f9923af5b1c12ecc1d6994ee85600ff44d5018e4886
+Section: x11
+Priority: optional
+Description: Fihri OS module: safeboot
+ SafeBoot — package-set snapshots, one-command rollback, boot bless and greeter-rescue auto-rollback (FIHRI-SAFEBOOT)
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
