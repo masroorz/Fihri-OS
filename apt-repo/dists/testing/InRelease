@@ -5,35 +5,35 @@ Origin: Fihri OS
 Label: Fihri OS Updates
 Suite: testing
 Codename: testing
-Date: Tue, 15 Dec 2026 22:12:15 UTC
+Date: Thu, 17 Dec 2026 17:29:34 UTC
 Architectures: amd64
 Components: apps hw-apple-macbook main
 Description: Fihri OS pilot channel — candidates under test on the pilot device before promotion to stable
 MD5Sum:
- c88ecfe4d9b099c33ee9e50d120d65e3 74056 apps/binary-amd64/Packages
- db3b4142cf3b0f17966a963992a08ce7 29931 apps/binary-amd64/Packages.gz
+ b253bf4c94b48419c45657dadfbcfc89 74091 apps/binary-amd64/Packages
+ 034c880e39b40eb3a40a340be3cdcb49 29932 apps/binary-amd64/Packages.gz
  d41d8cd98f00b204e9800998ecf8427e 0 hw-apple-macbook/binary-amd64/Packages
- 69e9a9278331f8535265439199307b01 29 hw-apple-macbook/binary-amd64/Packages.gz
- 153a51eecd165ddde24253e6ed09eb5a 2237 main/binary-amd64/Packages
- 9c76764a275984d77ea55f86fad00bd0 830 main/binary-amd64/Packages.gz
+ 9f589bbb9120ab31b030d3a5198643f4 29 hw-apple-macbook/binary-amd64/Packages.gz
+ 4805b9bd1ebb0bb23a8df7548449ab98 3789 main/binary-amd64/Packages
+ f7b345143c560f04135920ead1db93a2 1285 main/binary-amd64/Packages.gz
 SHA1:
- 1576b1cdc9741b9ecdede4a1ac7ef7de5008b7e8 74056 apps/binary-amd64/Packages
- 9a1e830537337610089488524c86d2f9dfe1e4ae 29931 apps/binary-amd64/Packages.gz
+ f3f6bb45445cebdaee6575b238fdda7d7e53ad1d 74091 apps/binary-amd64/Packages
+ b7feb2d02fbc41bb858114ea7e4b5662ffecc1d5 29932 apps/binary-amd64/Packages.gz
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 hw-apple-macbook/binary-amd64/Packages
- e6e5f5589ed146584c1051362ff7a8f289c2fb77 29 hw-apple-macbook/binary-amd64/Packages.gz
- c1b90135f9a362d1962be8a59fa2011eee883733 2237 main/binary-amd64/Packages
- 7cea2669e01ad0b10dff116bbddd6ef5d9f6cce5 830 main/binary-amd64/Packages.gz
+ e8fa49091326835f4ec2c91398274acea243e1ed 29 hw-apple-macbook/binary-amd64/Packages.gz
+ bda04a258776f624ec802c5dbab8efd4f08b8b2a 3789 main/binary-amd64/Packages
+ f2e20cbca739c89f348ace84ec1ad8479cbffa51 1285 main/binary-amd64/Packages.gz
 SHA256:
- 3c3c55e15d325e98bbbdf0ba6c1549e1a877de876ac111fe6af97bb39d0f72c0 74056 apps/binary-amd64/Packages
- b3a2f5e3773d7273092c350d14118748db32ff71a2d347d475f4fe564bbf5f8e 29931 apps/binary-amd64/Packages.gz
+ d19c0fd109148600d1931a58efbdf79b7555435385635897096fd650af28a81e 74091 apps/binary-amd64/Packages
+ 4f1e84d3319a397d89474eac54db41a2d6a9d68f915018befb843a0cb1760e29 29932 apps/binary-amd64/Packages.gz
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 hw-apple-macbook/binary-amd64/Packages
- faba6c50d212a37740e341fbaa2fcd3601b022844f33ae89b8ec3c0cb197a907 29 hw-apple-macbook/binary-amd64/Packages.gz
- d54afd185936066ad51304bfb48f083a762bb27e7bc5d006528d566774323ee0 2237 main/binary-amd64/Packages
- f4612da40892baf3227adfcebef55fd7e30386c0995de6ab531bbac8a26e600c 830 main/binary-amd64/Packages.gz
+ ecc69da273a3adcee5e5144aef4d8f55404d9f7e171ace5d6cb003862fe79662 29 hw-apple-macbook/binary-amd64/Packages.gz
+ 39ec77fbe6850466df30e474274e3cdbaf3bab4ca149c880017e89e19a0cde9d 3789 main/binary-amd64/Packages
+ 8c67349fef77843efba30be88db8b19d9bc548c8fc903973b2048c511e4e1da3 1285 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCayG7PxYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUw3i8A/0DbPJSDj/IkOcyrBNDbymFLoGZH
-G8mQrK4Z+Pq6W4oUAQCauMOLa8E6SAg1Nk+YxVfgXtUTDqVxNGAU2DLpearKDQ==
-=hrd4
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCayQb/hYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwWtQA/0wCqlxwSEqSmxtPdJIKXEfo1bLd
+BIqVtffVhuxdQXoDAP4hrGp0IvIPUaZWKeFC2G905SK7trlid6caHpPLZwtCDQ==
+=GZ52
 -----END PGP SIGNATURE-----

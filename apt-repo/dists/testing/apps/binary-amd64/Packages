@@ -1,17 +1,17 @@
 Package: fihri-service-pack-1
-Version: 1.5.84
+Version: 1.5.85
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: fihri-api-dock-1, fihri-api-gates-1, fihri-mod-safeboot (>= 1.0.0), fihri-mod-apps (>= 1.1.0), fihri-mod-audio (>= 1.0.1), fihri-mod-desktop (>= 1.2.4), fihri-mod-dock (>= 1.3.2), fihri-mod-gates (>= 1.3.0), fihri-mod-launchpad (>= 1.2.0), fihri-mod-network (>= 1.3.2), fihri-mod-quickpanel (>= 1.2.0), fihri-mod-rdp (>= 1.3.3), fihri-mod-tray (>= 1.2.0), fihri-mod-update-center (>= 1.4.3), curl, ca-certificates, gnupg, dpkg-dev, python3, python3-gi, gir1.2-gtk-3.0, python3-secretstorage, python3-yaml, ntfs-3g, exfatprogs, bluez (>= 5.64), libspa-0.2-bluetooth, pulseaudio-module-bluetooth, network-manager-openvpn, network-manager-l2tp, network-manager-openconnect, network-manager-strongswan, network-manager-vpnc, network-manager-sstp, libkf5itemviews5, libkf5widgetsaddons5, dde-calendar (= 5.9.1-4build2+canlinux1), canlinux-laptop-hotkeys (= 1.0.1)
+Depends: fihri-api-dock-1, fihri-api-gates-1, fihri-mod-safeboot (>= 1.0.0), fihri-mod-dock-support (>= 1.0.0), fihri-mod-apps (>= 1.1.0), fihri-mod-audio (>= 1.0.1), fihri-mod-desktop (>= 1.2.4), fihri-mod-dock (>= 1.3.2), fihri-mod-gates (>= 1.3.4), fihri-mod-launchpad (>= 1.2.0), fihri-mod-network (>= 1.3.2), fihri-mod-quickpanel (>= 1.2.0), fihri-mod-rdp (>= 1.3.3), fihri-mod-tray (>= 1.2.0), fihri-mod-update-center (>= 1.4.3), curl, ca-certificates, gnupg, dpkg-dev, python3, python3-gi, gir1.2-gtk-3.0, python3-secretstorage, python3-yaml, ntfs-3g, exfatprogs, bluez (>= 5.64), libspa-0.2-bluetooth, pulseaudio-module-bluetooth, network-manager-openvpn, network-manager-l2tp, network-manager-openconnect, network-manager-strongswan, network-manager-vpnc, network-manager-sstp, libkf5itemviews5, libkf5widgetsaddons5, dde-calendar (= 5.9.1-4build2+canlinux1), canlinux-laptop-hotkeys (= 1.0.1)
 Recommends: dcc-network-plugin (>= 2.0.34-1+canlinux1), libdde-network-core (>= 2.0.34-1+canlinux1), fihri-usb-tethering-support (= 1.0.0), ipheth-utils, libimobiledevice-utils, deepin-fcitx5configtool-plugin (>= 6.0.9-0+canlinux1), dde-disk-mount-plugin (>= 6.0.55-0+canlinux1), touchegg (>= 1.1.1)
 Breaks: fihri-macbook-fixes (<< 1.0.3), fihri-mod-desktop (<< 1.0.4)
 Replaces: fihri-update-bootstrap (<< 1.1.0), fihri-macbook-support (<< 1.2.5), fihri-macbook-fixes (<< 1.0.3), fihri-mod-desktop (<< 1.0.4)
 Provides: fihri-update-bootstrap
-Filename: pilot-pool/apps/fihri-service-pack-1_1.5.84_all.deb
-Size: 3524888
-MD5sum: 12d9848507e7d5de0ff8fdff0604506d
-SHA1: 210a23f4016bdcf56199a347d0a1731e2293febe
-SHA256: 720809344ee5ee818b638df815036c3806df113a9ef9e6d15e1a4ea6d87220b9
+Filename: pilot-pool/apps/fihri-service-pack-1_1.5.85_all.deb
+Size: 3525008
+MD5sum: 8b50636e1d5a7ecf279f6c587fa046f7
+SHA1: 90914a4e1a91dd77c683e2863525f34a2fe3803a
+SHA256: baa54236c3cc8807ec72171e7728fc17dd5a33a6d1799921f6d5710762e67091
 Section: admin
 Priority: optional
 Description: Fihri OS 1.0 Service Pack 1
