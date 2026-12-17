@@ -36,6 +36,24 @@ Description: Fihri OS MacBook-only fixes (Apple hardware gate)
  seat-user-aware wants-links. Fleet-safe no-op on non-Apple.
 
 Package: fihri-macbook-fixes
+Version: 1.0.10
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fihri-macbook-support (>= 1.2.5), python3
+Filename: hw-pool/apple-macbook/fihri-macbook-fixes_1.0.10_all.deb
+Size: 6306
+MD5sum: 51402921fdefb7db596f479964e1ce02
+SHA1: 1e556ec0ca7c2a9511c02966b292d67ffca17d3e
+SHA256: 4adeb9dd88dca3d67b6d4d0e222b94e0ab1e08e553e0949672faf37f67845879
+Section: admin
+Priority: optional
+Description: Fihri OS MacBook-only fixes (Apple hardware gate)
+ FIHRI-MACFLICKER 1.0.1 + FIHRI-MACSHIFT 1.0.2: heal-bubble guard keyed
+ on check names; right-shift ghost-slash guard daemon (evdev-level,
+ Apple Internal Keyboard only). Plus session-aware DefaultSink probe
+ and seat-user wants-links. Fleet-safe no-op on non-Apple hardware.
+
+Package: fihri-macbook-fixes
 Version: 1.0.2
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>

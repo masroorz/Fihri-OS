@@ -1,39 +1,3 @@
-Package: fihri-mod-dock-support
-Version: 1.0.0
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: udev, python3, x11-xserver-utils
-Filename: pilot-pool/main/fihri-mod-dock-support_1.0.0_all.deb
-Size: 4692
-MD5sum: 102337838bc382f4664f36bbcdeedc57
-SHA1: a98d04918389d0421eae4361b3bda0c93d2dab92
-SHA256: b5e8100b4a1e855d8334ae14fe638d11edafc5e5fc6f26d9f59693585a7e4168
-Section: x11
-Priority: optional
-Description: Fihri OS module: dock-support
- Dock automation — vendor/product identification, firmware readout, compatibility matrix, automatic diagnostics capture (FIHRI-DOCKAUTO)
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
-Package: fihri-mod-gates
-Version: 1.3.4
-Architecture: all
-Maintainer: Zia Masroor <support@abisinaai.com>
-Depends: python3, python3-pil, python3-numpy, xdotool, scrot, x11-utils
-Breaks: fihri-service-pack-1 (<< 1.5.69)
-Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-gates_1.3.4_all.deb
-Size: 36396
-MD5sum: e1192baad27feb6fd9feacd81f45931c
-SHA1: 92f63dbb55f327ad39e99afcd5ea42771a118f6d
-SHA256: 1f1e38c1c04c8cb05f3c0a1c123dd381ddc9b76a90cf8507c52bb8dcb06136a0
-Section: x11
-Priority: optional
-Description: Fihri OS module: gates
- shared gate tooling: GUI gate, launchpad shape proof, regression watchdog
- Installed at its live paths; the upstream originals are kept as dpkg diversions
- (<path>.distrib) and restored automatically when this package is removed.
-
 Package: fihri-mod-network
 Version: 1.3.2
 Architecture: all
@@ -73,21 +37,40 @@ Description: Fihri OS module: rdp
  (<path>.distrib) and restored automatically when this package is removed.
 
 Package: fihri-mod-rdp
-Version: 1.3.3
+Version: 1.3.4
 Architecture: all
 Maintainer: Zia Masroor <support@abisinaai.com>
 Depends: freerdp2-x11
 Breaks: fihri-service-pack-1 (<< 1.5.69)
 Replaces: fihri-service-pack-1 (<< 1.5.69)
-Filename: pilot-pool/main/fihri-mod-rdp_1.3.3_all.deb
-Size: 83240
-MD5sum: 930c6762b1209a0cc1029c9dc05b871e
-SHA1: 2e897bee552caca8cbef13311a72d01b5a0ee9c9
-SHA256: 5d04901ab3eaff822b200e6d116a7309adc0c61a81311144a47b3025e43e4512
+Filename: pilot-pool/main/fihri-mod-rdp_1.3.4_all.deb
+Size: 83032
+MD5sum: 67b798d481426547ea9ae5e556739bfa
+SHA1: a0031f9c9b2610f8980f2e50bc6a1139aaa943d1
+SHA256: 14efc983f61c9816afb2ca7bbdc36f6a0b7736760d1364a7d822c5be880d91d5
 Section: x11
 Priority: optional
 Description: Fihri OS module: rdp
  RDP stack: client, shadow server, session/geometry/audio helpers, guard, defaults
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
+Package: fihri-mod-update-center
+Version: 1.4.4
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fihri-api-gates-1, python3-dbus, python3-gi
+Breaks: fihri-service-pack-1 (<< 1.5.69)
+Replaces: fihri-service-pack-1 (<< 1.5.69)
+Filename: pilot-pool/main/fihri-mod-update-center_1.4.4_all.deb
+Size: 132696
+MD5sum: 5e7adbea923870a91266002dd8e43e38
+SHA1: d0e2129dc39702b73177de0951059cdaade80e76
+SHA256: 3c76f151c2b17b1b8e73135922921b46fd7fff76524c22f471b442a933153638
+Section: x11
+Priority: optional
+Description: Fihri OS module: update-center
+ update center: updater, feed refresh, update guard + tray, applier, apt wrappers; session-authorized installs (FIHRI-UPAUTH1)
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
