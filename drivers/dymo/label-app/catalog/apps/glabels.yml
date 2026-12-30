@@ -1,0 +1,20 @@
+id: glabels
+name: gLabels Label Designer
+summary: Design and print DYMO labels and barcodes
+details: GTK label designer with 19 DYMO template formats, text, images, barcodes and CSV merge. Prints through CUPS. GPL-3.0+.
+categories: [Office, Graphics]
+keywords: [glabels, label, labels, dymo, labelwriter, barcode, print]
+icon: glabels-3.0
+license: GPL-3.0+
+redistributable: true
+package: glabels
+strategy: [prebuilt]
+source:
+  kind: ubuntu
+  url: https://launchpad.net/ubuntu/+source/glabels/3.4.1-4build3
+  version: 3.4.1-4build3
+prebuilt:
+  pool: apps-pool/glabels/glabels_3.4.1-4build3_amd64.deb
+  sha256: 3a8d8d5bc2f2fb87830ebfd846eb3555856fb93f9ea76b4271bba79a40539a0a
+status: prebuilt
+playbook_version: 2

@@ -1,3 +1,24 @@
+Package: barcode
+Version: 0.99-7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 247
+Depends: libc6 (>= 2.38), libpaper1
+Suggests: info
+Filename: apps-pool/glabels/barcode_0.99-7_amd64.deb
+Size: 65958
+MD5sum: 0de0b66bf7943f7deebdba6e604d875a
+SHA1: 4ed1a8434f7fb4073384c7a9b3d04bcb467f9ad6
+SHA256: cfda4a63c84333f24a72d43ceec5f0a29af27841d21e4a501a6382fb18a0f336
+Section: graphics
+Priority: optional
+Homepage: https://www.gnu.org/software/barcode/
+Description: Utility for barcode generation
+ GNU-barcode can create printouts for the conventional product-tagging
+ standards: UPC-A, UPC-E, EAN-13, EAN-8, ISBN, and several others. Output is
+ generated as either Postscript, Encapsulated Postscript, SVG, or PCL.
+Original-Maintainer: Debian QA Group <packages@qa.debian.org>
+
 Package: fihri-betterbird
 Version: 128.10.0esr+fihri1
 Architecture: amd64
@@ -277,4 +298,79 @@ Description: Xournal++ — open-source hand note-taking and PDF annotation (Fihr
  Upstream v1.3.8 built in a bwrap sandbox (cmake, -Dv4l2 N/A; manpages need
  help2man on host). Tablet/stylus notes, PDF markup, LaTeX, audio-synced
  writing. Upstream: https://github.com/xournalpp/xournalpp (GPL-2.0).
+
+Package: glabels
+Version: 3.4.1-4build3
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 1158
+Depends: glabels-data (= 3.4.1-4build3), barcode (>= 0.99), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-4t64 (>= 3.16.2), libedataserver-1.2-27t64 (>= 3.17), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.79.0), libgtk-3-0t64 (>= 3.0.0), libiec16022-0 (>= 0.2.4), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libqrencode4 (>= 3.2.0), librsvg2-2 (>= 2.14.4), libxml2 (>= 2.7.4)
+Recommends: evince | atril
+Suggests: evolution-data-server
+Provides: libglabels5
+Filename: apps-pool/glabels/glabels_3.4.1-4build3_amd64.deb
+Size: 315280
+MD5sum: 49e2b2aa0235eb19dec8e161acbdf723
+SHA1: fb5687785d7862bd3417c5bd57628826c4d128b3
+SHA256: 3a8d8d5bc2f2fb87830ebfd846eb3555856fb93f9ea76b4271bba79a40539a0a
+Section: gnome
+Priority: optional
+Homepage: http://glabels.org/
+Description: label, business card and media cover creation program for GNOME
+ gLabels is a lightweight program for creating labels, barcodes, business
+ cards and media covers for the GNOME desktop environment. It is designed to
+ work with various laser/ink-jet peel-off label and business card sheets that
+ you'll find at most office supply stores.
+ .
+ gLabels also supports mail merge from sources such as CSV files, vCards and
+ Evolution data servers.
+Original-Maintainer: Jakob Haufe <sur5r@debian.org>
+
+Package: glabels-data
+Source: glabels
+Version: 3.4.1-4build3
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 6966
+Depends: gnome-desktop3-data, dconf-gsettings-backend | gsettings-backend
+Filename: apps-pool/glabels/glabels-data_3.4.1-4build3_all.deb
+Size: 2363148
+MD5sum: 6410af15d6605694bc7ffd9feec1cc13
+SHA1: 6b96530fa2fe33458b7b24f0b9b1d879a261a775
+SHA256: e70727b00bd461cec8c8cd9818e0679b1a51f159423e8872655b50feca0a31f1
+Section: gnome
+Priority: optional
+Homepage: http://glabels.org/
+Description: data files for gLabels
+ gLabels is a lightweight program for creating labels, barcodes, business
+ cards and media covers for the GNOME desktop environment.
+ .
+ This package contains gLabel's default set of label, business card and media
+ cover templates.
+Original-Maintainer: Jakob Haufe <sur5r@debian.org>
+
+Package: libiec16022-0
+Source: iec16022
+Version: 0.2.7-1
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 49
+Depends: libc6 (>= 2.4), zlib1g (>= 1:1.1.4)
+Filename: apps-pool/glabels/libiec16022-0_0.2.7-1_amd64.deb
+Size: 18928
+MD5sum: 1d4f644fdf07b01a8a7688589d695af1
+SHA1: 007f858dce4044c5eebc0479125c1cc29ecfcdfc
+SHA256: 0b511808736cd057cb317bc5b0ec99154169e7a849f7f5778d36c578bdb22b0d
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/rdoeffinger/iec16022
+Description: Library to generate 2d ISO/IEC 16022 barcodes (data matrix/semacode)
+ The library generates a 2d datamatrix/semacode barcode from a
+ parameter or from a file and produces output in various formats (png,
+ eps, ascii-art).
+ .
+ http://www.semapedia.org/ for example uses semacode tags to create
+ real-world "links" to wikipedia articles.
+Original-Maintainer: Jakob Haufe <sur5r@debian.org>
 

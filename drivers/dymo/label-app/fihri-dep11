@@ -1,0 +1,222 @@
+#!/usr/bin/env python3
+"""fihri-dep11 — emit DEP-11 Components + icon tarballs for catalog apps."""
+import glob
+import os
+import subprocess
+import sys
+import tarfile
+import tempfile
+try:
+    import yaml
+except ImportError:
+    print("needs python3-yaml", file=sys.stderr)
+    raise SystemExit(3)
+CATALOG = os.environ.get("FIHRI_SMART_STORE_CATALOG", "/etc/fihri/smart-store/catalog/apps")
+ASSETS = os.environ.get("FIHRI_SMART_STORE_ASSETS", "/home/ubuntu/fihri-smart-store/catalog/assets")
+
+def deb_extract(deb, member_prefix, destdir):
+    r = subprocess.run(["dpkg-deb", "--fsys-tarfile", deb],
+                       stdout=subprocess.PIPE, timeout=120)
+    if r.returncode != 0:
+        return []
+    got = []
+    import io as _io
+    with tarfile.open(fileobj=_io.BytesIO(r.stdout)) as tf:
+        for m in tf.getmembers():
+            if m.name.startswith(member_prefix) and m.isfile():
+                tf.extract(m, destdir)
+                got.append(os.path.join(destdir, m.name.lstrip("./")))
+    return got
+
+
+def emit_guided(r):
+    """Guided (commercial) entry: details + vendor link, no binary.
+    No fetch, no repackage, no activation logic — hands off by design."""
+    g = r.get("guided") or {}
+    url = g.get("vendor_url") or r.get("purchase_url", "")
+    desk_id = r.get("guided_desktop_id") or (str(r.get("id", "app")) + "-guided.desktop")
+    icon = (r.get("icon") or r.get("id", "") or "").strip()
+    cats = "\n".join("- " + str(c) for c in (r.get("categories") or ["Utility"]))
+    kws = ";".join(r.get("keywords") or [])
+    summ = str(r.get("summary") or r.get("name") or "").replace("\n", " ")
+    det = str(r.get("details") or summ).replace("\n", " ")
+    lic = r.get("license", "proprietary")
+    rid = str(r.get("id", "app"))
+    base = rid[:-len("-guided")] if rid.endswith("-guided") else rid
+    doc = ("---\nType: desktop-application\nID: " + desk_id + "\n"
+           + "Package: fihri-" + base + "-guided\n"
+           + "ProjectLicense: " + str(lic) + "\n"
+           + "Name:\n  C: " + str(r.get("name", r.get("id"))) + "\n"
+           + "Summary:\n  C: " + summ + "\n"
+           + "Description:\n  C: >-\n    <p>" + det + "</p>\n"
+           + "    <p>Get it from the vendor (Fihri never mirrors commercial bits): " + url + "</p>\n"
+           + "Categories:\n" + cats + "\nKeywords:\n  C: [" + kws + "]\n"
+           + "Icon:\n  cached:\n  - name: " + icon + "\n")
+    det_bin = str(g.get("detect_binary") or "").strip()
+    det_dsk = str(g.get("detect_desktop") or "").strip()
+    sid = str(g.get("steam_appid") or "").strip()
+    if det_bin:
+        doc += "Launchable:\n  check-executable:\n  - " + det_bin + "\n"
+    if det_dsk:
+        doc += "Launchable:\n  desktop-id:\n  - " + det_dsk + "\n"
+    if sid:
+        doc += "Custom:\n  x-fihri-steam-appid: " + sid + "\n  x-fihri-guided-url: " + url + "\n"
+    print("dep11 guided ok " + str(r.get("id")) + " -> " + desk_id)
+    return doc
+
+
+def emit_app_meta(r, out_icons64, out_icons48):
+    """Fallback for fetcher-wrappers (no vendor .desktop inside the wrapper
+    deb — it arrives with the postinst vendor payload). Uses recipe metadata
+    (dep11_desktop_id) + vendored icon files under catalog/assets/<id>/.
+    No conflict: the wrapper never ships the vendor desktop file."""
+    desk_id = str(r.get("dep11_desktop_id") or "").strip()
+    if not desk_id:
+        print(f"skip no-meta-desktop {r.get('id')}", file=sys.stderr)
+        return None
+    here = os.path.dirname(os.path.abspath(__file__))
+    adir = os.path.normpath(os.path.join(here, "..", "..", "..", "..",
+                                         "fihri-smart-store", "catalog", "assets",
+                                         str(r.get("id", ""))))
+    if not os.path.isdir(adir):
+        adir = os.path.join("/home/ubuntu/fihri-smart-store/catalog/assets",
+                            str(r.get("id", "")))
+    hits = []
+    for cand in (os.path.join(adir, "icons", "64x64", r.get("icon", "") + ".png"),
+                 os.path.join(adir, r.get("icon", "") + ".png"),
+                 os.path.join(adir, "icons", "48x48", r.get("icon", "") + ".png")):
+        if os.path.isfile(cand):
+            hits.append(("64", cand))
+            break
+    for cand in (os.path.join(adir, "icons", "48x48", r.get("icon", "") + ".png"),
+                 os.path.join(adir, "icons", "64x64", r.get("icon", "") + ".png"),
+                 os.path.join(adir, r.get("icon", "") + ".png")):
+        if os.path.isfile(cand):
+            hits.append(("48", cand))
+            break
+    for size, src in hits:
+        store = out_icons64 if size == "64" else out_icons48
+        store[os.path.basename(src)] = src
+    icon = (r.get("icon") or r.get("id", "")).strip()
+    cats = "\n".join("- " + str(c) for c in (r.get("categories") or ["Utility"]))
+    kws = ";".join(r.get("keywords") or [])
+    summ = str(r.get("summary") or r.get("name") or "").replace("\n", " ")
+    det = str(r.get("details") or summ).replace("\n", " ")
+    lic = r.get("license", "unknown")
+    doc = ("---\nType: desktop-application\nID: " + desk_id + "\n"
+           + "Package: " + str(r.get("package") or ("fihri-" + str(r.get("id", "")))) + "\n"
+           + "ProjectLicense: " + str(lic) + "\n"
+           + "Name:\n  C: " + str(r.get("name", r.get("id"))) + "\n"
+           + "Summary:\n  C: " + summ + "\n"
+           + "Description:\n  C: >-\n    <p>" + det + "</p>\n"
+           + "Categories:\n" + cats + "\nKeywords:\n  C: [" + kws + "]\n"
+           + "Icon:\n  cached:\n  - name: " + icon + "\n"
+           + "Launchable:\n  desktop-id:\n  - " + desk_id + "\n")
+    print("dep11 meta ok " + str(r.get("id")) + " -> " + desk_id + " icon=" + icon)
+    return doc
+
+
+def emit_app(r, pooldir, workdir, out_icons64, out_icons48):
+    pool = str((r.get("prebuilt") or {}).get("pool", ""))
+    # Accept historical basenames and safe nested paths under apps-pool.
+    pool_rel = os.path.normpath(pool.removeprefix("apps-pool/")) if pool else ""
+    deb = os.path.join(pooldir, pool_rel) if pool and not pool_rel.startswith("..") else None
+    if not deb or not os.path.isfile(deb):
+        print(f"skip no-deb {r.get('id')}", file=sys.stderr)
+        return None
+    tmp = os.path.join(workdir, r.get("id", "app"))
+    os.makedirs(tmp, exist_ok=True)
+    try:
+        desks = deb_extract(deb, "./usr/share/applications/", tmp)
+        desk_id = None
+        for d in desks:
+            if d.endswith(".desktop"):
+                desk_id = os.path.basename(d)
+                break
+        if not desk_id:
+            print(f"skip no-desktop {r.get('id')}", file=sys.stderr)
+            return None
+        for size, store in ((64, out_icons64), (48, out_icons48)):
+            for h in deb_extract(deb, f"./usr/share/icons/hicolor/{size}x{size}/apps/", tmp):
+                store[os.path.basename(h)] = h
+        icon = (r.get("icon") or r.get("id", "")).strip()
+        # Native packages may provide scalable icons rather than pre-rendered
+        # 48/64 px files. A catalog asset is a fallback only; packaged icons win.
+        for size, store in ((64, out_icons64), (48, out_icons48)):
+            if icon and (icon + ".png") not in store:
+                candidate = os.path.join(ASSETS, str(r.get("id", "")), "icons",
+                                         f"{size}x{size}", icon + ".png")
+                if os.path.isfile(candidate):
+                    store[icon + ".png"] = candidate
+        cats = "\n".join(f"- {c}" for c in (r.get("categories") or ["Utility"]))
+        kws = ";".join(r.get("keywords") or [])
+        summ = (r.get("summary") or r.get("name") or "").replace("\n", " ")
+        package_name = str(r.get("package") or ("fihri-" + str(r.get("id", ""))))
+        doc = ("---\nType: desktop-application\n" f"ID: {desk_id}\n"
+               f"Package: {package_name}\n"
+               f"ProjectLicense: {r.get('license', 'unknown')}\n"
+               f"Name:\n  C: {r.get('name', r.get('id'))}\n"
+               f"Summary:\n  C: {summ}\n"
+               "Description:\n  C: >-\n    <p>" + summ + "</p>\n"
+               f"Categories:\n{cats}\n" f"Keywords:\n  C: [{kws}]\n"
+               "Icon:\n  cached:\n" f"  - name: {icon}\n"
+               "Launchable:\n  desktop-id:\n" f"  - {desk_id}\n")
+        print(f"dep11 ok {r.get('id')} -> {desk_id} icon={icon}")
+        return doc
+    except Exception as e:
+        print(f"skip emit-fail {r.get('id')}: {e}", file=sys.stderr)
+        return None
+
+
+def main(a):
+    if len(a) != 3:
+        print("usage: fihri-dep11 <pool-dir-with-debs> <dep11-outdir>")
+        return 3
+    import shutil as _sh
+    pooldir, outdir = a[1], a[2]
+    os.makedirs(outdir, exist_ok=True)
+    workdir = tempfile.mkdtemp(prefix="dep11-work-")
+    docs, i64, i48 = [], {}, {}
+    for yf in sorted(glob.glob(os.path.join(CATALOG, "*.yml"))):
+        try:
+            r = yaml.safe_load(open(yf)) or {}
+        except Exception as e:
+            print(f"skip bad yaml {yf}: {e}", file=sys.stderr)
+            continue
+        if r.get("status") == "guided-only":
+            d = emit_guided(r)
+            if d:
+                docs.append(d)
+            continue
+        if r.get("status") != "prebuilt":
+            continue
+        d = emit_app(r, pooldir, workdir, i64, i48)
+        if d is None and r.get("dep11_desktop_id"):
+            d = emit_app_meta(r, i64, i48)
+        if d:
+            docs.append(d)
+    import datetime as _dt
+    yml = os.path.join(outdir, "Components-amd64.yml")
+    header = ("---\nFile: DEP-11\nVersion: '1.0'\nOrigin: fihri-apps\n"
+              "MediaBaseUrl: https://masroorz.github.io/Fihri-OS/apt\n"
+              f"Time: {_dt.datetime.utcnow():%Y%m%dT%H%M%S}\n")
+    open(yml, "w").write(header + "".join(docs))
+    import gzip as _gz
+    with open(yml, "rb") as f, _gz.open(yml + ".gz", "wb") as g:
+        g.write(f.read())
+    for tarname, store in (("icons-64x64.tar", i64), ("icons-48x48.tar", i48)):
+        import io as _io
+        with tarfile.open(os.path.join(outdir, tarname), "w") as tf:
+            for arc, src in sorted(store.items()):
+                ti = tf.gettarinfo(src, arcname=arc)
+                ti.mtime = 0
+                with open(src, "rb") as f:
+                    tf.addfile(ti, _io.BytesIO(f.read()))
+        print(f"wrote {tarname} ({len(store)} icons)")
+    _sh.rmtree(workdir, ignore_errors=True)
+    print(f"DEP-11: {len(docs)} apps")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))
