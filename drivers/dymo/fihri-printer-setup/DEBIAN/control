@@ -1,0 +1,15 @@
+Package: fihri-printer-setup
+Version: 1.1.0
+Section: admin
+Priority: optional
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: cups, cups-client, system-config-printer, udev, python3
+Recommends: printer-driver-gutenprint, openprinting-ppds
+Suggests: printer-driver-dymo
+Description: Fihri OS printer setup with DYMO USB hotplug support
+ Detects connected and network printers, searches configured online
+ repositories for drivers, and installs the DYMO CUPS driver on demand.
+ DYMO USB hotplug events start a bounded systemd service that selects an
+ exact supported PPD and creates an idempotent CUPS queue without changing
+ the system default printer. Unsupported models are rejected explicitly.

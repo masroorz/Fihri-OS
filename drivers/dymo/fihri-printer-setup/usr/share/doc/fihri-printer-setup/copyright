@@ -1,0 +1,12 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: fihri-printer-setup
+Source: https://github.com/masroorz/Fihri-OS/tree/main/drivers/dymo
+
+Files: *
+Copyright: 2026 Fihri OS contributors
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify it
+ under the terms of the GNU General Public License as published by the
+ Free Software Foundation, either version 3 of the License, or (at your
+ option) any later version. It is distributed WITHOUT ANY WARRANTY.
+ On Debian systems, see /usr/share/common-licenses/GPL-3.

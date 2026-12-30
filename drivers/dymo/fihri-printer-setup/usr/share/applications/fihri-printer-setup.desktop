@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Printer Setup
+Name[zh_CN]=打印机设置
+GenericName=Find printer drivers online
+Comment=Detect printers, search online drivers, and configure supported DYMO USB printers automatically
+Exec=fihri-printer-setup
+Icon=preferences-system-printing
+Terminal=true
+Categories=System;Settings;HardwareSettings;
+Keywords=printer;driver;cups;ipp;airprint;dymo;labelwriter;

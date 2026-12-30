@@ -2192,6 +2192,27 @@ Description: Fihri OS printer setup — detection + driverless IPP + online driv
  Ships a vendor→driver knowledge base (HP/EPSON/Canon/Brother/Samsung
  ...), a desktop launcher, and --detect/--search/--install CLI modes.
 
+Package: fihri-printer-setup
+Version: 1.1.0
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: cups, cups-client, system-config-printer, udev, python3
+Recommends: printer-driver-gutenprint, openprinting-ppds
+Suggests: printer-driver-dymo
+Filename: pool/main/f/fihri-printer-setup/fihri-printer-setup_1.1.0_all.deb
+Size: 6246
+MD5sum: f061b2c437bdab8b6fe30a9adcb9a03b
+SHA1: 13afffbf15e7a2ff51239e83a4dcab0950af95c0
+SHA256: 5ee44f049000f0357f978a64ebde0a9cbdb9d131437bd0317ec8c0d29f93476b
+Section: admin
+Priority: optional
+Description: Fihri OS printer setup with DYMO USB hotplug support
+ Detects connected and network printers, searches configured online
+ repositories for drivers, and installs the DYMO CUPS driver on demand.
+ DYMO USB hotplug events start a bounded systemd service that selects an
+ exact supported PPD and creates an idempotent CUPS queue without changing
+ the system default printer. Unsupported models are rejected explicitly.
+
 Package: fihri-service-pack-1
 Version: 1.4.0
 Architecture: all
@@ -15437,6 +15458,32 @@ Description: printer driver for PDF writing via CUPS
  Desktop users might find it simpler to use the Print To File feature
  provided by GTK+ and QT or the LibreOffice's Export to PDF feature.
 Original-Maintainer: Debian CUPS Maintainers <debian-printing@lists.debian.org>
+
+Package: printer-driver-dymo
+Source: dymo-cups-drivers
+Version: 1.4.0-12build2
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 154
+Depends: python3:any, xz-utils, libc6 (>= 2.38), libcups2t64 (>= 1.4.0), libcupsimage2t64 (>= 1.4.0), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5.2)
+Recommends: usb-modeswitch (>= 1.2.5+repack0-2~)
+Filename: pool/main/d/dymo-cups-drivers/printer-driver-dymo_1.4.0-12build2_amd64.deb
+Size: 54394
+MD5sum: 1e2928238b04f9fd8dd0bd7dfd3e678b
+SHA1: afe88d679005a78f0e1f5e241e2187cb880a0a98
+SHA256: b6c74cce8f728cea35a5d6d4e42ccb29ab27720ed68060673c9328b781478953
+Section: text
+Priority: optional
+Homepage: https://www.dymo-label-printers.co.uk/news/download-dymo-sdk-for-linux.html
+Description: printer driver for DYMO label printers
+ CUPS filter driver for various DYMO label printers: LabelManager 400, 450, PC,
+ PC II and PnP; LabelPoint 350 and LabelWriter 300, 310, 315, 320, 330,
+ 330 Turbo, 400, 400 Turbo, 450, 450 DUO Label, 450 DUO Tape, 450 Turbo,
+ 450 Twin Turbo, 4XL, DUO Label, DUO Tape, DUO Tape 128, SE450 and Twin Turbo.
+ .
+ This package contains the CUPS filter driver and the compressed PPDs for the
+ supported label printers.
+Original-Maintainer: Debian Printing Team <debian-printing@lists.debian.org>
 
 Package: printer-driver-escpr
 Source: epson-inkjet-printer-escpr

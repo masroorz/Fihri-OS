@@ -1,0 +1,13 @@
+[Unit]
+Description=Fihri DYMO USB printer setup
+After=cups.service network-online.target
+Wants=network-online.target
+ConditionPathExists=/usr/bin/fihri-printer-setup
+
+[Service]
+Type=oneshot
+ExecStartPre=/usr/bin/flock -w 60 /var/lib/dpkg/lock-frontend true
+ExecStart=/usr/bin/fihri-printer-setup --auto-dymo
+TimeoutStartSec=420
+Nice=10
+IOSchedulingClass=idle

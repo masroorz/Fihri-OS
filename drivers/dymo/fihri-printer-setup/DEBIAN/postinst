@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ]; then
+    systemctl daemon-reload >/dev/null 2>&1 || true
+    udevadm control --reload-rules >/dev/null 2>&1 || true
+    # Handles a DYMO device that was already connected during installation.
+    systemctl start --no-block fihri-printer-hotplug.service >/dev/null 2>&1 || true
+fi
+exit 0

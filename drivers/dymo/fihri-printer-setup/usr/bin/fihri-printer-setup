@@ -1,0 +1,239 @@
+#!/bin/bash
+# Fihri OS printer detection, driver search, and DYMO USB hotplug setup.
+set -u
+ORIG_ARGS=("$@")
+LPINFO=${FIHRI_PRINTER_LPINFO:-lpinfo}
+LPSTAT=${FIHRI_PRINTER_LPSTAT:-lpstat}
+LPADMIN=${FIHRI_PRINTER_LPADMIN:-lpadmin}
+APT_GET=${FIHRI_PRINTER_APT_GET:-apt-get}
+APT_CACHE=${FIHRI_PRINTER_APT_CACHE:-apt-cache}
+DYMO_DRIVER=${FIHRI_PRINTER_DYMO_DRIVER:-/usr/lib/cups/driver/dymo}
+
+say() {
+    echo "[printer-setup] $*"
+    [ "${FIHRI_TEST_NO_LOGGER:-0}" = 1 ] || logger -t fihri-printer-setup -- "$*" 2>/dev/null || true
+}
+die() { say "ERROR: $*" >&2; exit 1; }
+need_root() {
+    [ "${FIHRI_TEST_ROOT:-0}" = 1 ] && return 0
+    [ "$(id -u)" -eq 0 ] || {
+        say "needs root — re-running with sudo…"
+        exec sudo -E bash "$0" "${ORIG_ARGS[@]}"
+    }
+}
+
+suggest_pkg_for() {
+    local m
+    m=$(printf '%s' "$1" | tr '[:upper:]' '[:lower:]')
+    case "$m" in
+        *hp*|*laserjet*|*deskjet*|*officejet*|*photosmart*|*pagewide*|*envy*) echo "hplip printer-driver-hpcups printer-driver-hpijs";;
+        *epson*|*stylus*|*workforce*|*ecotank*|*expression*) echo "printer-driver-escpr printer-driver-gutenprint";;
+        *canon*|*pixma*|*imageclass*|*maxify*|*selphy*) echo "printer-driver-gutenprint openprinting-ppds cnijfilter2";;
+        *brother*|*hl-*|*dcp-*|*mfc-*) echo "printer-driver-brlaser printer-driver-gutenprint";;
+        *samsung*|*xerox*|*dell*|*lexmark*|*oki*|*kyocera*|*ricoh*) echo "printer-driver-splix openprinting-ppds printer-driver-gutenprint";;
+        *dymo*|*labelwriter*|*labelmanager*|*labelpoint*) echo "printer-driver-dymo";;
+        *kodak*) echo "printer-driver-c2esp";;
+        *) echo "printer-driver-gutenprint openprinting-ppds";;
+    esac
+}
+
+# CUPS may hide USB devices from an unprivileged lpinfo invocation. Prefer the
+# non-interactive privileged query when available, then fall back to the user.
+lpinfo_devices() {
+    local out
+    if [ "$(id -u)" -ne 0 ] && command -v sudo >/dev/null 2>&1; then
+        if out=$(sudo -n "$LPINFO" -v 2>/dev/null) && [ -n "$out" ]; then
+            printf '%s\n' "$out"
+            return 0
+        fi
+    fi
+    "$LPINFO" -v
+}
+
+detect_printers() {
+    echo "== Connected / discovered printers =="
+    local devices
+    devices=$(lpinfo_devices 2>/dev/null) || true
+    printf '%s\n' "$devices" | grep -E '^(direct[[:space:]]+usb|usb|network|dnssd|ipp)' || \
+        echo "  (none found — is the printer powered on / on the network?)"
+    echo
+    echo "== Driverless (IPP-Everywhere / AirPrint) capable printers on the network =="
+    if command -v driverless >/dev/null 2>&1; then
+        timeout 15 driverless 2>/dev/null | sed 's|^|  |'
+    fi
+    if command -v ippfind >/dev/null 2>&1; then
+        timeout 15 ippfind 2>/dev/null | sed 's|^|  |' | head -10
+    fi
+    echo "  (driverless printers above need NO driver — CUPS talks IPP directly)"
+}
+
+search_online() {
+    local model=$1
+    say "searching the ONLINE repositories for a driver for: $model"
+    "$APT_GET" update -o Acquire::Retries=1 >/dev/null 2>&1 || say "(warning: repo refresh failed — searching the cached index)"
+    echo
+    echo "== Recommended driver packages (from the vendor knowledge base) =="
+    local recs p ver desc
+    recs=$(suggest_pkg_for "$model")
+    for p in $recs; do
+        if "$APT_CACHE" show "$p" >/dev/null 2>&1; then
+            ver=$("$APT_CACHE" policy "$p" 2>/dev/null | awk '/Candidate:/{print $2}')
+            desc=$("$APT_CACHE" show "$p" 2>/dev/null | grep -m1 '^Description-en:' | cut -c17-)
+            [ -n "$desc" ] || desc=$("$APT_CACHE" show "$p" 2>/dev/null | grep -m1 '^Description:' | cut -c13-)
+            printf '  %-28s %-28s %s\n' "$p" "${ver:0:28}" "${desc:0:60}"
+        fi
+    done
+    echo
+    echo "== Full online index matches for '$model' =="
+    local words
+    words=$(printf '%s' "$model" | tr -d '.,')
+    "$APT_CACHE" search "printer driver" 2>/dev/null | grep -iE "$(printf '%s' "$words" | tr ' ' '|')" | head -10 || echo "  (no extra matches)"
+    echo
+    echo "To install:  sudo fihri-printer-setup --install <package>"
+}
+
+install_driver() {
+    need_root
+    local pkg=$1
+    "$APT_CACHE" show "$pkg" >/dev/null 2>&1 || die "package '$pkg' not found in any configured repository"
+    say "installing $pkg from the online repositories…"
+    "$APT_GET" install -y "$pkg" || die "install failed"
+    say "done. Now add the printer with: system-config-printer (or Settings → Printers)"
+}
+
+install_dymo_driver() {
+    say "refreshing repositories for the DYMO CUPS driver"
+    timeout 120 "$APT_GET" update -o Acquire::Retries=1 || die "repository refresh failed; reconnect or retry Printer Setup"
+    "$APT_CACHE" show printer-driver-dymo >/dev/null 2>&1 || die "printer-driver-dymo is absent after the repository refresh"
+    # The Fihri feed uses suite 'stable'; Ubuntu uses 'noble'. This explicitly
+    # selects the signed Fihri GitHub repository instead of the Ubuntu mirror.
+    say "installing printer-driver-dymo from the Fihri stable repository"
+    timeout 180 "$APT_GET" install -y -t stable printer-driver-dymo || die "DYMO driver installation from the Fihri stable repository failed"
+    [ -x "$DYMO_DRIVER" ] || die "the DYMO CUPS driver was not installed correctly"
+}
+
+uri_model() {
+    python3 - "$1" <<'PY'
+import sys
+from urllib.parse import unquote, urlsplit
+u = urlsplit(sys.argv[1])
+if u.scheme != "usb" or not u.netloc or not u.path.strip("/"):
+    raise SystemExit(1)
+print(u.netloc + " " + unquote(u.path).strip("/"))
+PY
+}
+
+select_dymo_ppd() {
+    python3 - "$DYMO_DRIVER" "$1" <<'PY'
+import re
+import subprocess
+import sys
+
+def norm(value):
+    return re.sub(r"[^a-z0-9]+", "", value.lower())
+
+driver, wanted = sys.argv[1:]
+result = subprocess.run([driver, "list"], capture_output=True, text=True, check=True)
+for line in result.stdout.splitlines():
+    fields = line.split('"')
+    if len(fields) > 5 and norm(fields[5]) == norm(wanted):
+        print(fields[1])
+        break
+else:
+    raise SystemExit(1)
+PY
+}
+
+configured_uri() {
+    local wanted=$1 line rest uri
+    while IFS= read -r line; do
+        case "$line" in
+            "device for "*)
+                rest=${line#device for }
+                uri=${rest#*: }
+                [ "$uri" = "$wanted" ] && return 0
+                ;;
+        esac
+    done < <("$LPSTAT" -v 2>/dev/null || true)
+    return 1
+}
+
+queue_exists() {
+    "$LPSTAT" -p 2>/dev/null | awk -v q="$1" '$2 == q {found=1} END {exit !found}'
+}
+
+queue_name_for() {
+    python3 - "$1" <<'PY'
+import re
+import sys
+base = re.sub(r"[^A-Za-z0-9]+", "-", sys.argv[1]).strip("-")[:55]
+print(base or "DYMO-LabelWriter")
+PY
+}
+
+auto_dymo() {
+    need_root
+    command -v python3 >/dev/null 2>&1 || die "python3 is required for DYMO setup"
+    local devices rc=0
+    devices=$(lpinfo_devices 2>/dev/null) || die "CUPS could not enumerate USB printers"
+    if ! printf '%s\n' "$devices" | grep -qE '^direct[[:space:]]+usb://DYMO/'; then
+        return 0
+    fi
+    if [ ! -x "$DYMO_DRIVER" ]; then
+        install_dymo_driver
+    fi
+    local class uri model ppd queue base suffix
+    while read -r class uri; do
+        [ -n "$uri" ] || continue
+        if configured_uri "$uri"; then
+            say "DYMO USB printer is already configured: $uri"
+            continue
+        fi
+        model=$(uri_model "$uri") || { say "ERROR: invalid DYMO USB URI"; rc=1; continue; }
+        say "selecting the closest exact supported driver for $model"
+        if ! ppd=$(select_dymo_ppd "$model"); then
+            say "ERROR: no exact supported DYMO PPD for '$model'; no incompatible driver was selected"
+            rc=1
+            continue
+        fi
+        base=$(queue_name_for "$model")
+        queue=$base
+        if queue_exists "$queue"; then
+            suffix=$(printf '%s' "$uri" | sha256sum | cut -c1-8)
+            queue="$base-$suffix"
+        fi
+        if ! "$LPADMIN" -p "$queue" -E -v "$uri" -m "$ppd" -D "$model" -o printer-is-shared=false; then
+            say "ERROR: CUPS could not create queue $queue"
+            rc=1
+            continue
+        fi
+        say "READY: $model is configured as $queue with $ppd (system default unchanged)"
+    done < <(printf '%s\n' "$devices" | awk '$1 == "direct" && $2 ~ /^usb:\/\/DYMO\// {print $1, $2}')
+    return "$rc"
+}
+
+interactive() {
+    echo "=========================================================="
+    echo "  Fihri OS — Printer Setup (detect + online driver search)"
+    echo "=========================================================="
+    detect_printers
+    echo
+    read -r -p "Enter your printer MODEL for an online driver search (or press Enter to skip): " model
+    [ -n "$model" ] || { say "bye."; exit 0; }
+    search_online "$model"
+    read -r -p "Package to install (or Enter to skip): " pkg
+    [ -n "$pkg" ] || exit 0
+    install_driver "$pkg"
+}
+
+if [ "${FIHRI_PRINTER_SETUP_LIBRARY_ONLY:-0}" = 1 ]; then
+    return 0 2>/dev/null || exit 0
+fi
+case "${1:---interactive}" in
+    --detect) detect_printers ;;
+    --search) [ -n "${2:-}" ] || die "usage: $0 --search 'MODEL NAME'"; search_online "$2" ;;
+    --install) [ -n "${2:-}" ] || die "usage: $0 --install PACKAGE"; install_driver "$2" ;;
+    --auto-dymo) auto_dymo ;;
+    --interactive|-i|'') interactive ;;
+    *) echo "usage: $0 [--detect | --search MODEL | --install PKG | --auto-dymo]"; exit 2 ;;
+esac
