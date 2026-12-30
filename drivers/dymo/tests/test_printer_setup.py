@@ -28,6 +28,7 @@ class PrinterSetupTests(unittest.TestCase):
         self.uri = self.base / "uri"
         self.ppd = self.base / "ppd"
         self.ppd.mkdir()
+        self.notifications = self.base / "notifications.tsv"
         self.write_executable(self.driver, "#!/bin/bash\n[ \"$1\" = list ] && cat <<'DRIVER_EOF'\n" + DRIVER_LIST + "DRIVER_EOF\n")
         self.driver.chmod(0o644)
         self.write_stub("apt-cache", "exit 0")
@@ -107,6 +108,7 @@ exit 0
             "FIHRI_PRINTER_APT_CACHE": str(self.bin / "apt-cache"),
             "FIHRI_PRINTER_DYMO_DRIVER": str(self.driver),
             "FIHRI_PRINTER_PPD_DIR": str(self.ppd),
+            "FIHRI_TEST_NOTIFY_FILE": str(self.notifications),
         })
         return result
 
@@ -171,6 +173,76 @@ exit 0
         self.assertNotIn("lpadmin ", self.log.read_text())
         self.assertFalse(self.queue.exists())
 
+
+    def notification_stages(self):
+        return [line.split("\t", 1)[0]
+                for line in self.notifications.read_text().splitlines()]
+
+    def test_notification_progress_is_complete_and_secret_free(self):
+        result = self.run_setup("--auto-dymo")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(self.notification_stages(),
+                         ["detected", "searching", "installing", "configuring", "ready"])
+        text = self.notifications.read_text()
+        self.assertIn("DYMO LabelWriter 450 Turbo", text)
+        self.assertNotIn("TEST450", text)
+        self.assertNotIn("usb://", text)
+
+    def test_already_ready_reconnect_does_not_reinstall(self):
+        self.queue.write_text("Apollo-2100")
+        self.uri.write_text(URI_450)
+        (self.ppd / "Apollo-2100.ppd").write_text(
+            '*Product: "(DYMO LabelWriter 450 Turbo)"\n')
+        self.driver.chmod(0o755)
+        result = self.run_setup("--auto-dymo")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(self.notification_stages(), ["detected", "already-ready"])
+        self.assertNotIn("apt-get install", self.log.read_text())
+        self.assertNotIn("lpadmin ", self.log.read_text())
+
+    def test_unsupported_model_notifies_failure_without_changes(self):
+        self.driver.chmod(0o755)
+        result = self.run_setup("--auto-dymo", uri=URI_550)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual(self.notification_stages(),
+                         ["detected", "searching", "unsupported"])
+        self.assertNotIn("TEST550", self.notifications.read_text())
+        self.assertNotIn("lpadmin ", self.log.read_text())
+
+
+    def test_notification_failure_does_not_block_setup(self):
+        script = """FIHRI_PRINTER_SETUP_LIBRARY_ONLY=1
+FIHRI_TEST_NOTIFY_FILE=
+FIHRI_PRINTER_NOTIFY_SEND=/bin/false
+source \"$1\"
+notify_stage ready \"test printer\"
+"""
+        result = subprocess.run(["bash", "-c", script, "_", str(SCRIPT)],
+                                text=True, capture_output=True, timeout=10)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_hotplug_retries_delayed_cups_discovery(self):
+        self.driver.chmod(0o755)
+        counter = self.base / "lpinfo-count"
+        stub = self.bin / "lpinfo"
+        stub.write_text("""#!/bin/bash
+n=0
+[ ! -f \"$FIHRI_TEST_DISCOVERY_COUNT\" ] || n=$(cat \"$FIHRI_TEST_DISCOVERY_COUNT\")
+n=$((n+1))
+printf '%s' \"$n\" > \"$FIHRI_TEST_DISCOVERY_COUNT\"
+if [ \"$n\" -lt 2 ]; then exit 0; fi
+printf 'direct %s\\n' \"$FIHRI_STUB_URI\"
+""")
+        stub.chmod(0o755)
+        env = self.env()
+        env["FIHRI_PRINTER_DISCOVERY_DELAY"] = "0"
+        env["FIHRI_TEST_DISCOVERY_COUNT"] = str(counter)
+        result = subprocess.run([str(SCRIPT), "--auto-dymo", "--retry-discovery"],
+                                env=env, text=True, capture_output=True, timeout=20)
+        self.assertEqual(result.returncode, 0, result.stderr + result.stdout)
+        self.assertEqual(counter.read_text(), "2")
+        self.assertIn("ready", self.notification_stages())
+
     def test_hotplug_is_async_and_vendor_scoped(self):
         root = ROOT / "fihri-printer-setup"
         rules = (root / "usr/lib/udev/rules.d/99-fihri-dymo.rules").read_text()
@@ -178,7 +250,7 @@ exit 0
         self.assertIn('ATTR{idVendor}=="0922"', rules)
         self.assertIn("SYSTEMD_WANTS", rules)
         self.assertNotIn("RUN+=", rules)
-        self.assertIn("ExecStart=/usr/bin/fihri-printer-setup --auto-dymo", unit)
+        self.assertIn("ExecStart=/usr/bin/fihri-printer-setup --auto-dymo --retry-discovery", unit)
         self.assertIn("TimeoutStartSec=420", unit)
 
 

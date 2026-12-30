@@ -7,7 +7,7 @@ ConditionPathExists=/usr/bin/fihri-printer-setup
 [Service]
 Type=oneshot
 ExecStartPre=/usr/bin/flock -w 60 /var/lib/dpkg/lock-frontend true
-ExecStart=/usr/bin/fihri-printer-setup --auto-dymo
+ExecStart=/usr/bin/fihri-printer-setup --auto-dymo --retry-discovery
 TimeoutStartSec=420
 Nice=10
 IOSchedulingClass=idle

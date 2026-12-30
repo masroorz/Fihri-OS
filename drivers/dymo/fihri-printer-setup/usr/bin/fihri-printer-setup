@@ -9,6 +9,9 @@ APT_GET=${FIHRI_PRINTER_APT_GET:-apt-get}
 APT_CACHE=${FIHRI_PRINTER_APT_CACHE:-apt-cache}
 DYMO_DRIVER=${FIHRI_PRINTER_DYMO_DRIVER:-/usr/lib/cups/driver/dymo}
 PPD_DIR=${FIHRI_PRINTER_PPD_DIR:-/etc/cups/ppd}
+NOTIFY_SEND=${FIHRI_PRINTER_NOTIFY_SEND:-notify-send}
+DISCOVERY_DELAY=${FIHRI_PRINTER_DISCOVERY_DELAY:-2}
+LOGINCTL=${FIHRI_PRINTER_LOGINCTL:-loginctl}
 
 say() {
     echo "[printer-setup] $*"
@@ -21,6 +24,54 @@ need_root() {
         say "needs root — re-running with sudo…"
         exec sudo -E bash "$0" "${ORIG_ARGS[@]}"
     }
+}
+
+# Notifications are optional desktop feedback, never a dependency of printing.
+# The root hotplug service targets only the first ACTIVE graphical user session.
+notify_user() {
+    local stage=$1 message=$2 urgency=${3:-normal} timeout_ms=${4:-10000}
+    if [ -n "${FIHRI_TEST_NOTIFY_FILE:-}" ]; then
+        printf '%s\t%s\n' "$stage" "$message" >> "$FIHRI_TEST_NOTIFY_FILE"
+        return 0
+    fi
+    command -v "$NOTIFY_SEND" >/dev/null 2>&1 || return 1
+    command -v "$LOGINCTL" >/dev/null 2>&1 || return 1
+    local sid uid user type state class runtime
+    while read -r sid uid user _rest; do
+        [ -n "$sid" ] || continue
+        type=$(timeout 3 "$LOGINCTL" show-session "$sid" -p Type --value 2>/dev/null || true)
+        state=$(timeout 3 "$LOGINCTL" show-session "$sid" -p State --value 2>/dev/null || true)
+        class=$(timeout 3 "$LOGINCTL" show-session "$sid" -p Class --value 2>/dev/null || true)
+        case "$type" in x11|wayland) ;; *) continue;; esac
+        [ "$state" = active ] && [ "$class" = user ] || continue
+        case "$uid" in ''|*[!0-9]*) continue;; esac
+        runtime=/run/user/$uid
+        [ -S "$runtime/bus" ] || continue
+        timeout 6 sudo -n -u "$user" env \
+            XDG_RUNTIME_DIR="$runtime" \
+            DBUS_SESSION_BUS_ADDRESS="unix:path=$runtime/bus" \
+            "$NOTIFY_SEND" -a "Fihri OS Printer Setup" -i printer \
+            -u "$urgency" -t "$timeout_ms" "Printer Setup" "$message" \
+            >/dev/null 2>&1
+        return $?
+    done < <(timeout 5 "$LOGINCTL" list-sessions --no-legend 2>/dev/null || true)
+    return 1
+}
+
+notify_stage() {
+    local stage=$1 model=$2
+    case "$stage" in
+        detected) notify_user detected "$model connected. Starting automatic printer setup." normal 10000 ;;
+        searching) notify_user searching "Searching for a compatible driver for $model." normal 10000 ;;
+        installing) notify_user installing "Installing the DYMO driver for $model." normal 15000 ;;
+        configuring) notify_user configuring "Configuring $model. This takes only a moment." normal 10000 ;;
+        ready) notify_user ready "$model is ready to print." normal 12000 ;;
+        already-ready) notify_user already-ready "$model is connected and already configured." normal 8000 ;;
+        unsupported) notify_user unsupported "No supported Linux driver was found for $model. Nothing was changed." critical 15000 ;;
+        failed) notify_user failed "Automatic setup for $model failed. Open Printer Setup to retry." critical 15000 ;;
+    esac
+    # Progress feedback is strictly best-effort; printing setup continues.
+    return 0
 }
 
 suggest_pkg_for() {
@@ -103,14 +154,28 @@ install_driver() {
 }
 
 install_dymo_driver() {
+    local model=${1:-DYMO printer}
+    notify_stage installing "$model"
     say "refreshing repositories for the DYMO CUPS driver"
-    timeout 120 "$APT_GET" update -o Acquire::Retries=1 || die "repository refresh failed; reconnect or retry Printer Setup"
-    "$APT_CACHE" show printer-driver-dymo >/dev/null 2>&1 || die "printer-driver-dymo is absent after the repository refresh"
+    timeout 120 "$APT_GET" update -o Acquire::Retries=1 || {
+        notify_stage failed "$model"
+        die "repository refresh failed; reconnect or retry Printer Setup"
+    }
+    "$APT_CACHE" show printer-driver-dymo >/dev/null 2>&1 || {
+        notify_stage failed "$model"
+        die "printer-driver-dymo is absent after the repository refresh"
+    }
     # The Fihri feed uses suite 'stable'; Ubuntu uses 'noble'. This explicitly
     # selects the signed Fihri GitHub repository instead of the Ubuntu mirror.
     say "installing printer-driver-dymo from the Fihri stable repository"
-    timeout 180 "$APT_GET" install -y -t stable printer-driver-dymo || die "DYMO driver installation from the Fihri stable repository failed"
-    [ -x "$DYMO_DRIVER" ] || die "the DYMO CUPS driver was not installed correctly"
+    timeout 180 "$APT_GET" install -y -t stable printer-driver-dymo || {
+        notify_stage failed "$model"
+        die "DYMO driver installation from the Fihri stable repository failed"
+    }
+    [ -x "$DYMO_DRIVER" ] || {
+        notify_stage failed "$model"
+        die "the DYMO CUPS driver was not installed correctly"
+    }
 }
 
 uri_model() {
@@ -183,29 +248,50 @@ PY
 auto_dymo() {
     need_root
     command -v python3 >/dev/null 2>&1 || die "python3 is required for DYMO setup"
-    local devices rc=0
-    devices=$(lpinfo_devices 2>/dev/null) || die "CUPS could not enumerate USB printers"
-    if ! printf '%s\n' "$devices" | grep -qE '^direct[[:space:]]+usb://DYMO/'; then
+    local devices rc=0 attempt devices_rc=0
+    # udev can start the service before CUPS publishes the new USB URI.
+    # Only the hotplug invocation retries; a manual sweep exits immediately.
+    for attempt in 1 2 3 4 5 6 7 8; do
+        devices=$(lpinfo_devices 2>/dev/null); devices_rc=$?
+        if printf '%s
+' "$devices" | grep -qE '^direct[[:space:]]+usb://DYMO/'; then
+            break
+        fi
+        [ "${1:-}" = --retry-discovery ] || {
+            [ "$devices_rc" -eq 0 ] || die "CUPS could not enumerate USB printers"
+            return 0
+        }
+        [ "$attempt" -lt 8 ] || break
+        sleep "$DISCOVERY_DELAY"
+    done
+    printf '%s
+' "$devices" | grep -qE '^direct[[:space:]]+usb://DYMO/' || {
+        [ "$devices_rc" -eq 0 ] || die "CUPS could not enumerate USB printers"
         return 0
-    fi
-    if [ ! -x "$DYMO_DRIVER" ]; then
-        install_dymo_driver
-    fi
+    }
     local class uri model ppd queue base suffix existing action
     while read -r class uri; do
         [ -n "$uri" ] || continue
         model=$(uri_model "$uri") || { say "ERROR: invalid DYMO USB URI"; rc=1; continue; }
-        say "selecting the closest exact supported driver for $model"
-        if ! ppd=$(select_dymo_ppd "$model"); then
-            say "ERROR: no exact supported DYMO PPD for '$model'; no incompatible driver was selected"
-            rc=1
-            continue
-        fi
+        notify_stage detected "$model"
         existing=$(queue_for_uri "$uri" || true)
         if [ -n "$existing" ] && queue_driver_matches "$existing" "$model"; then
             say "DYMO USB printer is already configured with the exact driver: $existing"
+            notify_stage already-ready "$model"
             continue
         fi
+        notify_stage searching "$model"
+        say "selecting the closest exact supported driver for $model"
+        if [ ! -x "$DYMO_DRIVER" ]; then
+            install_dymo_driver "$model"
+        fi
+        if ! ppd=$(select_dymo_ppd "$model"); then
+            say "ERROR: no exact supported DYMO PPD for '$model'; no incompatible driver was selected"
+            notify_stage unsupported "$model"
+            rc=1
+            continue
+        fi
+        notify_stage configuring "$model"
         if [ -n "$existing" ]; then
             queue=$existing
             action=REPAIRED
@@ -220,10 +306,12 @@ auto_dymo() {
         fi
         if ! "$LPADMIN" -p "$queue" -E -v "$uri" -m "$ppd" -D "$model" -o printer-is-shared=false; then
             say "ERROR: CUPS could not update queue $queue"
+            notify_stage failed "$model"
             rc=1
             continue
         fi
         say "$action: $model is configured as $queue with $ppd (system default unchanged)"
+        notify_stage ready "$model"
     done < <(printf '%s\n' "$devices" | awk '$1 == "direct" && $2 ~ /^usb:\/\/DYMO\// {print $1, $2}')
     return "$rc"
 }
@@ -250,6 +338,13 @@ case "${1:---interactive}" in
     --search) [ -n "${2:-}" ] || die "usage: $0 --search 'MODEL NAME'"; search_online "$2" ;;
     --install) [ -n "${2:-}" ] || die "usage: $0 --install PACKAGE"; install_driver "$2" ;;
     --auto-dymo) auto_dymo ;;
+    --notify-test)
+        if notify_user test "Printer notifications are working." normal 10000; then
+            say "NOTIFICATION_DELIVERED to the active graphical session"
+        else
+            die "NOTIFICATION_UNAVAILABLE: no active graphical notification path accepted the test"
+        fi
+        ;;
     --interactive|-i|'') interactive ;;
-    *) echo "usage: $0 [--detect | --search MODEL | --install PKG | --auto-dymo]"; exit 2 ;;
+    *) echo "usage: $0 [--detect | --search MODEL | --install PKG | --auto-dymo | --notify-test]"; exit 2 ;;
 esac

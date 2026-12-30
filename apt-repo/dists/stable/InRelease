@@ -34,8 +34,8 @@ MD5Sum:
  d339c874f8dcfa5453248c4a22002a4c 561 hw-lenovo-other/binary-amd64/Packages.gz
  516543abfa735e49ff35284b0fed958c 1041 hw-lenovo-thinkpad/binary-amd64/Packages
  c0f46e3ad2a269bb179b742999ac1633 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- a28fecd1c7ddf36d67bd8074bb9f531d 1552484 main/binary-amd64/Packages
- 613fc2d93eeef7bfa35546bcac7f30cc 568585 main/binary-amd64/Packages.gz
+ ac8b4587238e38b489ec2de171c5a19f 1554325 main/binary-amd64/Packages
+ 2830161a61d94bcfb06e9157cca6b864 568654 main/binary-amd64/Packages.gz
 SHA1:
  a8aee18a94b6f5339779a9e0b3f6a6635337956a 13347 apps/binary-amd64/Packages
  559f25e3a01b57edaebbf95e1ebd9ee5ff86f85d 5146 apps/binary-amd64/Packages.gz
@@ -61,8 +61,8 @@ SHA1:
  d4c5cc3c95a7bb5f3896b07df63ffc06982a4146 561 hw-lenovo-other/binary-amd64/Packages.gz
  ac5eb0a316531ac8b1458089014f8503d7491992 1041 hw-lenovo-thinkpad/binary-amd64/Packages
  a98a93a2c4104a4443b4b14fe97cf786333563ac 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- 2c5ed7c36511080c5e242b1a477c925ca10a3696 1552484 main/binary-amd64/Packages
- 5791ca045c1de07aa27253d1808853681212c326 568585 main/binary-amd64/Packages.gz
+ 570cd510b94ac54460c53af52873a487ffa2ab60 1554325 main/binary-amd64/Packages
+ 4e5430a3483926d1ab3d57a82e301b515ebe84a6 568654 main/binary-amd64/Packages.gz
 SHA256:
  89ae9ea7aabb80a324a9f124041039382f553d9c2312817a668600a310f0ea17 13347 apps/binary-amd64/Packages
  16370b38c2edca8a08e205aef05af47d046a586d10e154c1e8ee69416ec622c6 5146 apps/binary-amd64/Packages.gz
@@ -88,12 +88,12 @@ SHA256:
  0f30c30c15774ade14add988fb5af108f2449c94c426a6e697b2b11c011fdbee 561 hw-lenovo-other/binary-amd64/Packages.gz
  7bda4b1d8cb5434fa33eb5dcc655db8a10cdac8906d9a44f379feae9f16ba1c2 1041 hw-lenovo-thinkpad/binary-amd64/Packages
  12ca79be2d7d2e2423be2d61074bece805d3307e69930889700046d261fdf21f 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- c16193673ecaf95d0439f873978de397d33ef9eeeb92af63fe0c25d486452df7 1552484 main/binary-amd64/Packages
- 20f48d9a569dbe65913146bc64dd3a8518f657b1e03bb24e246f2fc069f028eb 568585 main/binary-amd64/Packages.gz
+ 3da2d8bd33815d121ebd72ff5c7034261ac877a2d9c8fc7af07b4353ffc5e45f 1554325 main/binary-amd64/Packages
+ 1199fbe2548daf35b6aa928ad8a764b9e8b5cdb90a9cc704eb235e8bd0b3ba5d 568654 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCazVoDRYcc3VwcG9ydEBh
-YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwLmMBAI81wQPHO1f7f4T7OoRVUVklfJnh
-ZENMdH8EjGmub3iGAQDqq3MuWWIqCQyv4uJf98A4a9kksmjlj2ns5XOaEl1EAw==
-=UtML
+iIwEARYKADQWIQQGHD32+AEK+rYmBS3yjRlp7EBFMAUCazVv1RYcc3VwcG9ydEBh
+YmlzaW5hYWkuY29tAAoJEPKNGWnsQEUwhk4A/13K5xc3ty+NxrbxW3OibzPHFKEv
+GSjZ5BHhiYxAnvG5AP9mLkj+NkpkBCgz7qiEdgZEWk5091gZsithqG3Cr+8FBQ==
+=Cqgu
 -----END PGP SIGNATURE-----

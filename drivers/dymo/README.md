@@ -14,7 +14,7 @@ unknown models fail closed instead of receiving an incompatible PPD.
 
 ## Fihri integration
 
-`fihri-printer-setup/` builds `fihri-printer-setup 1.1.1`. It corrects the old
+`fihri-printer-setup/` builds `fihri-printer-setup 1.1.2`. It corrects the old
 DYMO package mapping, handles CUPS USB permission restrictions, and installs
 an asynchronous vendor-specific udev/systemd hotplug path. The service installs
 `printer-driver-dymo` from Fihri's signed `stable` suite, selects an exact model
@@ -22,6 +22,13 @@ match, and creates an idempotent CUPS queue without changing the default
 printer. It never runs apt from a udev process and never guesses an unsupported
 model. Existing queues and the DYMO driver are left in place if the Fihri
 integration package is removed.
+
+The active graphical user receives best-effort notifications for detection,
+driver search, installation, configuration, readiness, and failure. Messages
+contain only the model, never USB URIs or serial numbers. Notification failure
+never stops setup. `--notify-test` verifies delivery without changing printer
+state; hotplug setup retries delayed CUPS discovery up to eight times.
+
 
 ## Validate and build
 
@@ -36,3 +43,9 @@ bash -n fihri-printer-setup/usr/bin/fihri-printer-setup
 For a physical print test, use CUPS's test-page action only after the operator
 confirms that consuming one label is acceptable. Queue creation alone does not
 print anything.
+
+To test desktop delivery without changing printer state:
+
+```sh
+sudo fihri-printer-setup --notify-test
+```

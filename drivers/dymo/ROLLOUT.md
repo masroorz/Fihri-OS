@@ -4,28 +4,27 @@
 
 - `printer-driver-dymo 1.4.0-12build2`: Ubuntu Noble payload, GPL-2+ source
   included, SHA-256 verified, exact 450 Turbo PPD confirmed.
-- `fihri-printer-setup 1.1.1`: seven offline tests pass, including repair of
-  an existing `Apollo-2100` queue with a DYMO URI and wrong PPD.
-- `fihri-mod-update-center 1.4.5`: changes only the printer pin to 1.1.1 and
-  its validated payload hash, the generated pin data, and a regression test.
+- `fihri-printer-setup 1.1.2`: twelve offline tests cover exact driver choice,
+  wrong-driver repair, idempotence, delayed CUPS discovery, and secret-free
+  desktop notifications at every automatic setup stage.
+- `fihri-mod-update-center 1.4.6`: advances only the printer pin to 1.1.2,
+  its validated payload hash, generated pin data, and regression test.
 - All three packages pass signed local apt index/download verification.
 
-The source patch `update-center-pin-1.4.5.patch` applies to `fihri-os-src`
-commit `2f37830d83db3f9f346a64af3d99ba4e1745cd1b`. Build with:
+The source patch `update-center-pin-1.4.6.patch` applies to `fihri-os-src`
+commit `59517bb`. Build with:
 
 ```sh
-python3 release/gen-modules-json.py
-release/build-module.sh update-center 1.4.5
+release/build-module.sh update-center 1.4.6
 release/check-modules.py --files \
   modules/update-center/usr/local/sbin/fihri-sp1-apply \
   modules/update-center/fihri-pins.env \
   modules/update-center/selftest/2970-dymopin.sh \
-  modules/update-center/manifest.tsv release/fihri-pins.env modules.json
+  modules/update-center/manifest.tsv release/fihri-pins.env
 ```
 
-No file in `modules/rdp/` is changed by this rollout. The update-center
-rollout package remains unpublished until the T14's exact DYMO queue has been
-validated. Older package versions remain in the apt pool for rollback.
+No file in `modules/rdp/` is changed by this rollout. Older package versions
+remain in the apt pool for rollback.
 
 ## T14 hardware validation (2026-12-30)
 
@@ -36,3 +35,10 @@ were preserved, PDF remained the default, the hotplug service returned
 `Result=success`, and a second setup run was idempotent. RDP client/server
 hashes were unchanged and `freerdp2-shadow.service` remained active. No
 physical test label was printed.
+
+The notification update `fihri-printer-setup 1.1.2` and rollout
+`fihri-mod-update-center 1.4.6` were then installed on the same T14. The
+privileged `--notify-test` returned `NOTIFICATION_DELIVERED`, the actual
+hotplug service emitted detected/already-ready notifications and returned
+`Result=success`, and the update-center gate remained PASS. PDF remained the
+default and RDP hashes/service were unchanged.

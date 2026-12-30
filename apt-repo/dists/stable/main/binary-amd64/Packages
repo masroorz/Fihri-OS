@@ -2189,6 +2189,25 @@ Description: Fihri OS module: update-center
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
+Package: fihri-mod-update-center
+Version: 1.4.6
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fihri-api-gates-1, python3-dbus, python3-gi
+Breaks: fihri-service-pack-1 (<< 1.5.69)
+Replaces: fihri-service-pack-1 (<< 1.5.69)
+Filename: pool/main/f/fihri-mod-update-center/fihri-mod-update-center_1.4.6_all.deb
+Size: 132796
+MD5sum: aa16522f65e00c5f3a2a33757dc4106b
+SHA1: ebc7feb63539ff6e577287bb87aa669f24d00d4e
+SHA256: 57646fb8a33650c34a9bb4edd8504449e214a32e522288f531eb2a5bd6eca1b8
+Section: x11
+Priority: optional
+Description: Fihri OS module: update-center
+ update center: updater, feed refresh, update guard + tray, applier, apt wrappers; session-authorized installs (FIHRI-UPAUTH1)
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
 Package: fihri-printer-setup
 Version: 1.0.0
 Architecture: all
@@ -2244,6 +2263,27 @@ Size: 6540
 MD5sum: 830334a056f8df7f8960c8a2a90f2f09
 SHA1: bc162f8d7e537a645d33f50f95094f111077a636
 SHA256: ac8c8ff16466617252cfeb4b456a44b74ed42ab26b83cfe970ae5cb2463976a5
+Section: admin
+Priority: optional
+Description: Fihri OS printer setup with DYMO USB hotplug support
+ Detects connected and network printers, searches configured online
+ repositories for drivers, and installs the DYMO CUPS driver on demand.
+ DYMO USB hotplug events start a bounded systemd service that selects an
+ exact supported PPD and creates an idempotent CUPS queue without changing
+ the system default printer. Unsupported models are rejected explicitly.
+
+Package: fihri-printer-setup
+Version: 1.1.2
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: cups, cups-client, system-config-printer, udev, python3
+Recommends: printer-driver-gutenprint, openprinting-ppds
+Suggests: printer-driver-dymo
+Filename: pool/main/f/fihri-printer-setup/fihri-printer-setup_1.1.2_all.deb
+Size: 7964
+MD5sum: 65e3cc7e4c3fc0cd250f7fd68134dbf2
+SHA1: a84e11277f78e6475d51862481139a2ace64898f
+SHA256: 0a2f9a65523dada88523b8afce66761f326009c6b17eec0162bf169ad6e531c4
 Section: admin
 Priority: optional
 Description: Fihri OS printer setup with DYMO USB hotplug support
