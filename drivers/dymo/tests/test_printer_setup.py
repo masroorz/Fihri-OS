@@ -26,6 +26,8 @@ class PrinterSetupTests(unittest.TestCase):
         self.driver = self.base / "dymo-driver"
         self.queue = self.base / "queue"
         self.uri = self.base / "uri"
+        self.ppd = self.base / "ppd"
+        self.ppd.mkdir()
         self.write_executable(self.driver, "#!/bin/bash\n[ \"$1\" = list ] && cat <<'DRIVER_EOF'\n" + DRIVER_LIST + "DRIVER_EOF\n")
         self.driver.chmod(0o644)
         self.write_stub("apt-cache", "exit 0")
@@ -62,16 +64,18 @@ fi
 exit 0
 """)
         self.write_stub("lpadmin", """
-q= u=
+q= u= d=
 while [ \"$#\" -gt 0 ]; do
     case \"$1\" in
         -p) q=$2; shift 2 ;;
         -v) u=$2; shift 2 ;;
+        -D) d=$2; shift 2 ;;
         *) shift ;;
     esac
 done
 printf '%s' \"$q\" > \"$FIHRI_TEST_QUEUE_FILE\"
 printf '%s' \"$u\" > \"$FIHRI_TEST_URI_FILE\"
+printf '*Product: "(%s)"\\n' \"$d\" > \"$FIHRI_PRINTER_PPD_DIR/$q.ppd\"
 exit 0
 """)
 
@@ -102,6 +106,7 @@ exit 0
             "FIHRI_PRINTER_APT_GET": str(self.bin / "apt-get"),
             "FIHRI_PRINTER_APT_CACHE": str(self.bin / "apt-cache"),
             "FIHRI_PRINTER_DYMO_DRIVER": str(self.driver),
+            "FIHRI_PRINTER_PPD_DIR": str(self.ppd),
         })
         return result
 
@@ -143,6 +148,21 @@ exit 0
         self.assertEqual(second.returncode, 0, second.stderr)
         self.assertEqual(self.log.read_text().count("lpadmin "), before)
         self.assertIn("already configured", second.stdout)
+
+    def test_existing_wrong_driver_queue_is_repaired_in_place(self):
+        self.queue.write_text("Apollo-2100")
+        self.uri.write_text(URI_450)
+        (self.ppd / "Apollo-2100.ppd").write_text('*Product: "(Apollo 2100)"\n')
+        self.driver.chmod(0o755)
+        result = self.run_setup("--auto-dymo")
+        self.assertEqual(result.returncode, 0, result.stderr + result.stdout)
+        log = self.log.read_text()
+        self.assertIn("-p Apollo-2100", log)
+        self.assertIn("dymo:0/cups/model/lw450t.ppd", log)
+        self.assertIn("REPAIRED", result.stdout)
+        self.assertEqual(self.queue.read_text(), "Apollo-2100")
+        self.assertIn("DYMO LabelWriter 450 Turbo", (self.ppd / "Apollo-2100.ppd").read_text())
+        self.assertNotIn("lpadmin -d ", log)
 
     def test_unsupported_550_never_guesses_a_ppd(self):
         result = self.run_setup("--auto-dymo", uri=URI_550)

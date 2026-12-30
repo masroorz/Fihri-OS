@@ -2213,6 +2213,27 @@ Description: Fihri OS printer setup with DYMO USB hotplug support
  exact supported PPD and creates an idempotent CUPS queue without changing
  the system default printer. Unsupported models are rejected explicitly.
 
+Package: fihri-printer-setup
+Version: 1.1.1
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: cups, cups-client, system-config-printer, udev, python3
+Recommends: printer-driver-gutenprint, openprinting-ppds
+Suggests: printer-driver-dymo
+Filename: pool/main/f/fihri-printer-setup/fihri-printer-setup_1.1.1_all.deb
+Size: 6540
+MD5sum: 830334a056f8df7f8960c8a2a90f2f09
+SHA1: bc162f8d7e537a645d33f50f95094f111077a636
+SHA256: ac8c8ff16466617252cfeb4b456a44b74ed42ab26b83cfe970ae5cb2463976a5
+Section: admin
+Priority: optional
+Description: Fihri OS printer setup with DYMO USB hotplug support
+ Detects connected and network printers, searches configured online
+ repositories for drivers, and installs the DYMO CUPS driver on demand.
+ DYMO USB hotplug events start a bounded systemd service that selects an
+ exact supported PPD and creates an idempotent CUPS queue without changing
+ the system default printer. Unsupported models are rejected explicitly.
+
 Package: fihri-service-pack-1
 Version: 1.4.0
 Architecture: all

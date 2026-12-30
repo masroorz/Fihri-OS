@@ -31,8 +31,8 @@ MD5Sum:
  d339c874f8dcfa5453248c4a22002a4c 561 hw-lenovo-other/binary-amd64/Packages.gz
  516543abfa735e49ff35284b0fed958c 1041 hw-lenovo-thinkpad/binary-amd64/Packages
  c0f46e3ad2a269bb179b742999ac1633 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- 6c287a7ae97979ea327e4c753c967b87 1550643 main/binary-amd64/Packages
- a3216051be4fde20e67c71b9a1248dc0 568409 main/binary-amd64/Packages.gz
+ ff6891db89b8e0df9789985605c2ee5f 1551615 main/binary-amd64/Packages
+ 04f46929b4e6a459ec4adf89a1ea17a2 568500 main/binary-amd64/Packages.gz
 SHA1:
  a8aee18a94b6f5339779a9e0b3f6a6635337956a 13347 apps/binary-amd64/Packages
  559f25e3a01b57edaebbf95e1ebd9ee5ff86f85d 5146 apps/binary-amd64/Packages.gz
@@ -58,8 +58,8 @@ SHA1:
  d4c5cc3c95a7bb5f3896b07df63ffc06982a4146 561 hw-lenovo-other/binary-amd64/Packages.gz
  ac5eb0a316531ac8b1458089014f8503d7491992 1041 hw-lenovo-thinkpad/binary-amd64/Packages
  a98a93a2c4104a4443b4b14fe97cf786333563ac 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- 0ad5f03cd23fa72c86ae7e306ef3b89fca40e24d 1550643 main/binary-amd64/Packages
- 69bcdcbaa9fb7982e4e4d3faa624edec29f5d03d 568409 main/binary-amd64/Packages.gz
+ adcc421e08ff7ed4e3729843edc9e519d23c1950 1551615 main/binary-amd64/Packages
+ 948f92967960bdc68d0584154b9da67ed5a9dfed 568500 main/binary-amd64/Packages.gz
 SHA256:
  89ae9ea7aabb80a324a9f124041039382f553d9c2312817a668600a310f0ea17 13347 apps/binary-amd64/Packages
  16370b38c2edca8a08e205aef05af47d046a586d10e154c1e8ee69416ec622c6 5146 apps/binary-amd64/Packages.gz
@@ -85,5 +85,5 @@ SHA256:
  0f30c30c15774ade14add988fb5af108f2449c94c426a6e697b2b11c011fdbee 561 hw-lenovo-other/binary-amd64/Packages.gz
  7bda4b1d8cb5434fa33eb5dcc655db8a10cdac8906d9a44f379feae9f16ba1c2 1041 hw-lenovo-thinkpad/binary-amd64/Packages
  12ca79be2d7d2e2423be2d61074bece805d3307e69930889700046d261fdf21f 670 hw-lenovo-thinkpad/binary-amd64/Packages.gz
- 07fbad7186706ec0dd7598f56212583a9166d3e88993f2038403b4fb16b935b4 1550643 main/binary-amd64/Packages
- 9c9aa9e04d4cf7f2e0172eadc8a685542f1495e63027d153de4e4a7c9c9206f2 568409 main/binary-amd64/Packages.gz
+ a305abd25c2ef09e10ccdb75099c2083c5c737b98b46f0f44a1b0c49e1d4338a 1551615 main/binary-amd64/Packages
+ 06a8350e42d4e82205d193994ac3d83125e1cb30c81ac6196588a4b390859ef1 568500 main/binary-amd64/Packages.gz

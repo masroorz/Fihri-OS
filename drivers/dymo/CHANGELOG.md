@@ -1,3 +1,11 @@
+fihri-printer-setup (1.1.1) stable; urgency=medium
+
+  * Repair an existing queue that points to a DYMO URI with the wrong PPD.
+  * Preserve the existing queue name and system default during repair.
+  * Wait for the active dpkg lock before the post-install hotplug sweep.
+
+ -- Fihri OS packaging <support@abisinaai.com>  Wed, 30 Dec 2026 15:20:00 +0000
+
 fihri-printer-setup (1.1.0) stable; urgency=medium
 
   * Correct DYMO mapping to printer-driver-dymo.

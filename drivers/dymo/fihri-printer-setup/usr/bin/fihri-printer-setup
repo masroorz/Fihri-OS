@@ -8,6 +8,7 @@ LPADMIN=${FIHRI_PRINTER_LPADMIN:-lpadmin}
 APT_GET=${FIHRI_PRINTER_APT_GET:-apt-get}
 APT_CACHE=${FIHRI_PRINTER_APT_CACHE:-apt-cache}
 DYMO_DRIVER=${FIHRI_PRINTER_DYMO_DRIVER:-/usr/lib/cups/driver/dymo}
+PPD_DIR=${FIHRI_PRINTER_PPD_DIR:-/etc/cups/ppd}
 
 say() {
     echo "[printer-setup] $*"
@@ -144,18 +145,26 @@ else:
 PY
 }
 
-configured_uri() {
+queue_for_uri() {
     local wanted=$1 line rest uri
     while IFS= read -r line; do
         case "$line" in
             "device for "*)
                 rest=${line#device for }
                 uri=${rest#*: }
-                [ "$uri" = "$wanted" ] && return 0
+                if [ "$uri" = "$wanted" ]; then
+                    printf '%s\n' "${rest%%: *}"
+                    return 0
+                fi
                 ;;
         esac
     done < <("$LPSTAT" -v 2>/dev/null || true)
     return 1
+}
+
+queue_driver_matches() {
+    local queue=$1 model=$2
+    [ -f "$PPD_DIR/$queue.ppd" ] && grep -Fq "$model" "$PPD_DIR/$queue.ppd"
 }
 
 queue_exists() {
@@ -182,13 +191,9 @@ auto_dymo() {
     if [ ! -x "$DYMO_DRIVER" ]; then
         install_dymo_driver
     fi
-    local class uri model ppd queue base suffix
+    local class uri model ppd queue base suffix existing action
     while read -r class uri; do
         [ -n "$uri" ] || continue
-        if configured_uri "$uri"; then
-            say "DYMO USB printer is already configured: $uri"
-            continue
-        fi
         model=$(uri_model "$uri") || { say "ERROR: invalid DYMO USB URI"; rc=1; continue; }
         say "selecting the closest exact supported driver for $model"
         if ! ppd=$(select_dymo_ppd "$model"); then
@@ -196,18 +201,29 @@ auto_dymo() {
             rc=1
             continue
         fi
-        base=$(queue_name_for "$model")
-        queue=$base
-        if queue_exists "$queue"; then
-            suffix=$(printf '%s' "$uri" | sha256sum | cut -c1-8)
-            queue="$base-$suffix"
+        existing=$(queue_for_uri "$uri" || true)
+        if [ -n "$existing" ] && queue_driver_matches "$existing" "$model"; then
+            say "DYMO USB printer is already configured with the exact driver: $existing"
+            continue
+        fi
+        if [ -n "$existing" ]; then
+            queue=$existing
+            action=REPAIRED
+        else
+            base=$(queue_name_for "$model")
+            queue=$base
+            action=READY
+            if queue_exists "$queue"; then
+                suffix=$(printf '%s' "$uri" | sha256sum | cut -c1-8)
+                queue="$base-$suffix"
+            fi
         fi
         if ! "$LPADMIN" -p "$queue" -E -v "$uri" -m "$ppd" -D "$model" -o printer-is-shared=false; then
-            say "ERROR: CUPS could not create queue $queue"
+            say "ERROR: CUPS could not update queue $queue"
             rc=1
             continue
         fi
-        say "READY: $model is configured as $queue with $ppd (system default unchanged)"
+        say "$action: $model is configured as $queue with $ppd (system default unchanged)"
     done < <(printf '%s\n' "$devices" | awk '$1 == "direct" && $2 ~ /^usb:\/\/DYMO\// {print $1, $2}')
     return "$rc"
 }

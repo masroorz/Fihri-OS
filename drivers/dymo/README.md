@@ -14,7 +14,7 @@ unknown models fail closed instead of receiving an incompatible PPD.
 
 ## Fihri integration
 
-`fihri-printer-setup/` builds `fihri-printer-setup 1.1.0`. It corrects the old
+`fihri-printer-setup/` builds `fihri-printer-setup 1.1.1`. It corrects the old
 DYMO package mapping, handles CUPS USB permission restrictions, and installs
 an asynchronous vendor-specific udev/systemd hotplug path. The service installs
 `printer-driver-dymo` from Fihri's signed `stable` suite, selects an exact model

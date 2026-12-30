@@ -17,7 +17,7 @@ import sys
 apt, out = map(pathlib.Path, sys.argv[1:])
 wanted = {
     ("printer-driver-dymo", "1.4.0-12build2"): out / "printer-driver-dymo_1.4.0-12build2_amd64.deb",
-    ("fihri-printer-setup", "1.1.0"): out / "fihri-printer-setup_1.1.0_all.deb",
+    ("fihri-printer-setup", "1.1.1"): out / "fihri-printer-setup_1.1.1_all.deb",
 }
 paras = gzip.open(apt / "dists/stable/main/binary-amd64/Packages.gz", "rt").read().split("\n\n")
 found = set()
@@ -49,5 +49,5 @@ opts=(
 apt-get "${opts[@]}" update >/dev/null
 (cd "$T/downloads" && apt-get "${opts[@]}" download printer-driver-dymo fihri-printer-setup >/dev/null 2>&1)
 cmp "$D/out/printer-driver-dymo_1.4.0-12build2_amd64.deb" "$T/downloads/printer-driver-dymo_1.4.0-12build2_amd64.deb"
-cmp "$D/out/fihri-printer-setup_1.1.0_all.deb" "$T/downloads/fihri-printer-setup_1.1.0_all.deb"
+cmp "$D/out/fihri-printer-setup_1.1.1_all.deb" "$T/downloads/fihri-printer-setup_1.1.1_all.deb"
 echo "SIGNED_LOCAL_APT_DOWNLOAD_PASS"

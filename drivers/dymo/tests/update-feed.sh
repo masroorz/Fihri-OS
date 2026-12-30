@@ -7,7 +7,7 @@ KEYID=support@abisinaai.com
 DYMO_POOL="$APT/pool/main/d/dymo-cups-drivers"
 SETUP_POOL="$APT/pool/main/f/fihri-printer-setup"
 install -D -m 0644 "$D/out/printer-driver-dymo_1.4.0-12build2_amd64.deb" "$DYMO_POOL/printer-driver-dymo_1.4.0-12build2_amd64.deb"
-install -D -m 0644 "$D/out/fihri-printer-setup_1.1.0_all.deb" "$SETUP_POOL/fihri-printer-setup_1.1.0_all.deb"
+install -D -m 0644 "$D/out/fihri-printer-setup_1.1.1_all.deb" "$SETUP_POOL/fihri-printer-setup_1.1.1_all.deb"
 for deb in "$DYMO_POOL"/*.deb "$SETUP_POOL"/*.deb; do
     gpg --batch --yes --default-key "$KEYID" -abs --output "$deb.asc" "$deb"
 done

@@ -3,7 +3,7 @@ set -euo pipefail
 D=$(cd "$(dirname "$0")/.." && pwd)
 S="$D/fihri-printer-setup"
 OUT="$D/out"
-PKG="$OUT/fihri-printer-setup_1.1.0_all.deb"
+PKG="$OUT/fihri-printer-setup_1.1.1_all.deb"
 
 find "$S" -type d -exec chmod 0755 {} +
 find "$S" -type f -exec chmod 0644 {} +
