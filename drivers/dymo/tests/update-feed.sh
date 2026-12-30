@@ -6,10 +6,17 @@ APT="$REPO/apt-repo"
 KEYID=support@abisinaai.com
 DYMO_POOL="$APT/pool/main/d/dymo-cups-drivers"
 SETUP_POOL="$APT/pool/main/f/fihri-printer-setup"
+UC_POOL="$APT/pool/main/f/fihri-mod-update-center"
 install -D -m 0644 "$D/out/printer-driver-dymo_1.4.0-12build2_amd64.deb" "$DYMO_POOL/printer-driver-dymo_1.4.0-12build2_amd64.deb"
 install -D -m 0644 "$D/out/fihri-printer-setup_1.1.1_all.deb" "$SETUP_POOL/fihri-printer-setup_1.1.1_all.deb"
-for deb in "$DYMO_POOL"/*.deb "$SETUP_POOL"/*.deb; do
-    gpg --batch --yes --default-key "$KEYID" -abs --output "$deb.asc" "$deb"
+install -D -m 0644 "$D/out/fihri-mod-update-center_1.4.5_all.deb" "$UC_POOL/fihri-mod-update-center_1.4.5_all.deb"
+for deb in \
+    "$DYMO_POOL/printer-driver-dymo_1.4.0-12build2_amd64.deb" \
+    "$SETUP_POOL/fihri-printer-setup_1.1.1_all.deb" \
+    "$UC_POOL/fihri-mod-update-center_1.4.5_all.deb"; do
+    if ! gpg --batch --verify "$deb.asc" "$deb" >/dev/null 2>&1; then
+        gpg --batch --yes --default-key "$KEYID" -abs --output "$deb.asc" "$deb"
+    fi
 done
 BINDIR="$APT/dists/stable/main/binary-amd64"
 mkdir -p "$BINDIR"

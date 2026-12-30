@@ -2170,6 +2170,25 @@ Description: Fihri OS module: update-center
  Installed at its live paths; the upstream originals are kept as dpkg diversions
  (<path>.distrib) and restored automatically when this package is removed.
 
+Package: fihri-mod-update-center
+Version: 1.4.5
+Architecture: all
+Maintainer: Zia Masroor <support@abisinaai.com>
+Depends: fihri-api-gates-1, python3-dbus, python3-gi
+Breaks: fihri-service-pack-1 (<< 1.5.69)
+Replaces: fihri-service-pack-1 (<< 1.5.69)
+Filename: pool/main/f/fihri-mod-update-center/fihri-mod-update-center_1.4.5_all.deb
+Size: 132864
+MD5sum: c3cd51b2329b11740c7cc7cfa284945d
+SHA1: a0103e9277780c416cb91118fb0296cefab17c26
+SHA256: cefa30d82a0dc61a61133c6c19121a31595f2545d5053088db785bdbca8bcf2e
+Section: x11
+Priority: optional
+Description: Fihri OS module: update-center
+ update center: updater, feed refresh, update guard + tray, applier, apt wrappers; session-authorized installs (FIHRI-UPAUTH1)
+ Installed at its live paths; the upstream originals are kept as dpkg diversions
+ (<path>.distrib) and restored automatically when this package is removed.
+
 Package: fihri-printer-setup
 Version: 1.0.0
 Architecture: all
